@@ -13,7 +13,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Stahnout XML
-        run: curl -s -L -A "Mozilla/5.0" "https://plnatlamka.cz/wp-content/uploads/CESTA_K_VASEMU_FEEDU.xml" -o heureka.xml
+        run: curl -s -L -A "Mozilla/5.0" "https://plnatlamka.cz/wp-content/uploads/xml/heureka_1.xml" -o heureka.xml
       - name: Ulozit na GitHub
         run: |
           git config user.name "Feed Bot"
