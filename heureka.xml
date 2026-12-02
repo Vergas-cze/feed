@@ -1313,6 +1313,187 @@
     <MANUFACTURER><![CDATA[Aquael]]></MANUFACTURER>
   </SHOPITEM>
   <SHOPITEM>
+    <ITEM_ID>1990</ITEM_ID>
+    <PRODUCTNAME><![CDATA[HOBBY Nalepovací teploměr]]></PRODUCTNAME>
+    <PRODUCT><![CDATA[HOBBY Nalepovací teploměr]]></PRODUCT>
+    <DESCRIPTION><![CDATA[<p id="p-rc_ab3a3f0f3e6453c4-186" dir="ltr" data-path-to-node="8"><span data-path-to-node="8,0">Chcete mít teplotu v akváriu neustále pod kontrolou, ale nechcete do nádrže vkládat další techniku nebo řešit odlepující se přísavky? <strong>Hobby nalepovací teploměr</strong></span><span data-path-to-node="8,2"> využívá termocitlivé tekuté krystaly (LCD), které barevně zvýrazní aktuální hodnotu teploty přímo na vnějším skle.</span></p>
+<p dir="ltr" data-path-to-node="9"><strong>Hlavní výhody nalepovacího teploměru Hobby:</strong></p>
+
+<ul>
+ 	<li dir="ltr" data-path-to-node="10,0,0"><strong>Žádné přísavky a nulové riziko rozbití:</strong> Teploměr se lepí zvenčí na čisté a suché sklo, takže nepodléhá zanesení řasami a nehrozí jeho rozbití uvnitř nádrže.</li>
+ 	<li dir="ltr" data-path-to-node="10,1,0"><strong>Okamžitá čitelnost:</strong> Barevné rozlišení číslic na tmavém podkladu umožňuje odečíst teplotu vody jedním pohledem v rozsahu <b data-path-to-node="10,1,0" data-index-in-node="120">18–34 °C</b> (krok po 1 °C).</li>
+ 	<li dir="ltr" data-path-to-node="10,2,0"><strong>Nenápadný plochý profil:</strong> Tenký samolepicí proužek neruší celkový dojem z akvária a hodí se i pro malé nano nádrže, vytíračky nebo terária.</li>
+ 	<li dir="ltr" data-path-to-node="10,3,0"><strong>Bezpečné provedení:</strong> Neobsahuje žádné sklo ani rtuť a nepřichází do přímého kontaktu s vodou.</li>
+</ul>
+<p dir="ltr" data-path-to-node="11"><strong>Návod k nalepení a použití:</strong></p>
+
+<ol dir="ltr" start="1" data-path-to-node="12">
+ 	<li>
+<p dir="ltr" data-path-to-node="12,0,0">Vyberte místo na vnější straně předního nebo bočního skla akvária mimo přímý dosah topítka a slunečního záření.</p>
+</li>
+ 	<li>
+<p dir="ltr" data-path-to-node="12,1,0">Sklo důkladně očistěte, odmastěte a osušte.</p>
+</li>
+ 	<li>
+<p dir="ltr" data-path-to-node="12,2,0">Sejměte ochrannou fólii ze zadní strany teploměru a pásek pevně přitlačte ke sklu, aby pod ním nezůstaly vzduchové bubliny.</p>
+</li>
+</ol>
+<p dir="ltr" data-path-to-node="13"><i data-path-to-node="13" data-index-in-node="0">Tip: Aktuální teplotu vody udává číslice zbarvená zeleně (případně modře/hnědě u mezihodnot).</i></p>
+<p dir="ltr" data-path-to-node="14"><strong>Parametry balení:</strong></p>
+
+<ul>
+ 	<li dir="ltr" data-path-to-node="15,0,0"><strong>Rozsah měření:</strong> 18–34 °C</li>
+ 	<li dir="ltr" data-path-to-node="15,1,0"><strong>Způsob uchycení:</strong> samolepicí vrstva (na vnější stěnu akvária)</li>
+ 	<li id="p-rc_ab3a3f0f3e6453c4-188" dir="ltr" data-path-to-node="15,3,0"><span data-path-to-node="15,3,0,0"><strong>Výrobce:</strong> Hobby / Dohse Aquaristik (Německo)</span></li>
+</ul>]]></DESCRIPTION>
+    <URL><![CDATA[https://plnatlamka.cz/obchod/prislusenstvi/teplomery/hobby-nalepovaci-teplomer/]]></URL>
+    <PRICE_VAT>69</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <EAN>4011444605009</EAN>
+    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/11/Hobby-nalepovaci-teplomer-na-vnejsi-sklo-akvaria-18-az-34-°C.jpeg]]></IMGURL>
+    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvaristické potřeby]]></CATEGORYTEXT>
+    <PARAM>
+      <PARAM_NAME><![CDATA[typ-teplomeru]]></PARAM_NAME>
+      <VAL><![CDATA[Nalepovací LCD (tekuté krystaly)]]></VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME><![CDATA[rozsah-mereni]]></PARAM_NAME>
+      <VAL><![CDATA[18–34 °C]]></VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME><![CDATA[umisteni]]></PARAM_NAME>
+      <VAL><![CDATA[Vnější stěna akvária]]></VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME><![CDATA[vhodne-pro]]></PARAM_NAME>
+      <VAL><![CDATA[Sladkovodní i mořská akvária | Nano akvária | Terária]]></VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME><![CDATA[zeme-puvodu]]></PARAM_NAME>
+      <VAL><![CDATA[Německo]]></VAL>
+    </PARAM>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>67</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+      <DELIVERY_PRICE>65</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>90</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
+      <DELIVERY_PRICE>79</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>78</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
+      <DELIVERY_PRICE>109</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
+      <DELIVERY_PRICE>119</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <MANUFACTURER><![CDATA[Hobby / Dohse Aquaristik]]></MANUFACTURER>
+  </SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>1991</ITEM_ID>
+    <PRODUCTNAME><![CDATA[HOBBY Přísavka univerzální 1 ks]]></PRODUCTNAME>
+    <PRODUCT><![CDATA[HOBBY Přísavka univerzální 1 ks]]></PRODUCT>
+    <DESCRIPTION><![CDATA[<p id="p-rc_0bef9d76b53f9ba9-160" dir="ltr" data-path-to-node="9"><span data-path-to-node="9,0">Hledáte úchyt, který se přizpůsobí přesně tomu, co zrovna potřebujete v akváriu upevnit? <strong>Hobby přísavka univerzální</strong></span><span data-path-to-node="9,2"> kombinuje přilnavou transparentní přísavku</span><span data-path-to-node="9,4"> s pružným ozubeným páskem, díky kterému snadno vytvoříte smyčku přesně na míru.</span></p>
+<p dir="ltr" data-path-to-node="10"><strong>Hlavní výhody přísavky s nastavitelným páskem:</strong></p>
+
+<ul>
+ 	<li dir="ltr" data-path-to-node="11,0,0"><strong>Univerzální nastavitelný průměr:</strong> Ozubený pásek provléknete očkem a utáhnete přesně podle tloušťky hadice, filtrační trubice, menšího topítka, teploměru nebo kabelu od čerpadla.</li>
+ 	<li id="p-rc_0bef9d76b53f9ba9-161" dir="ltr" data-path-to-node="11,1,0"><span data-path-to-node="11,1,0,0"><strong>Nenápadné čiré provedení:</strong> Průhledný materiál</span><span data-path-to-node="11,1,0,2"> na skle akvária splývá s okolím a neruší přirozený vzhled nádrže.</span></li>
+ 	<li dir="ltr" data-path-to-node="11,2,0"><strong>Bezpečný materiál:</strong> Vyrobeno ze zdravotně nezávadného čirého plastu/silikonu bez škodlivých látek – zcela bezpečné pro ryby, krevety i rostliny.</li>
+ 	<li dir="ltr" data-path-to-node="11,3,0"><strong>Široké využití:</strong> Vhodná pro sladkovodní i mořská akvária, paludária i terária (např. k uchycení rozvodů rosení).</li>
+</ul>
+<p dir="ltr" data-path-to-node="12"><strong>Tip pro použití:</strong> Před připevněním očistěte vnitřní sklo akvária od řas a povlaku. Pásek provlékněte kolem hadice či trubice, zacvakněte na požadovaný zub a přísavku přitlačte kolmo ke sklu, aby se vytlačil vzduch.</p>
+<p dir="ltr" data-path-to-node="13"><strong>Parametry balení:</strong></p>
+
+<ul>
+ 	<li id="p-rc_0bef9d76b53f9ba9-162" dir="ltr" data-path-to-node="14,0,0"><strong>Provedení:</strong> transparentní (čirá) s nastavitelným stahovacím páskem</li>
+ 	<li id="p-rc_0bef9d76b53f9ba9-163" dir="ltr" data-path-to-node="14,1,0"><strong>Obsah balení:</strong> 1 ks</li>
+ 	<li id="p-rc_0bef9d76b53f9ba9-165" dir="ltr" data-path-to-node="14,3,0"><strong>Výrobce:</strong> Hobby / Dohse Aquaristik (Německo)</li>
+</ul>]]></DESCRIPTION>
+    <URL><![CDATA[https://plnatlamka.cz/obchod/technika/prislusenstvi-k-filtrum-a-vzduchovani/hobby-prisavka-univerzalni/]]></URL>
+    <PRICE_VAT>20</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <EAN>4011444619501</EAN>
+    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/11/Hobby-prisavka-univerzalni-transparentni-s-nastavitelnym-paskem.jpeg]]></IMGURL>
+    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvaristické potřeby]]></CATEGORYTEXT>
+    <PARAM>
+      <PARAM_NAME><![CDATA[barva]]></PARAM_NAME>
+      <VAL><![CDATA[Transparentní (čirá)]]></VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME><![CDATA[provedeni]]></PARAM_NAME>
+      <VAL><![CDATA[S nastavitelným stahovacím páskem]]></VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME><![CDATA[urceno-pro]]></PARAM_NAME>
+      <VAL><![CDATA[Hadice | Filtrační trubice | Teploměry | Kabely a drobné příslušenství]]></VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME><![CDATA[vhodne-pro]]></PARAM_NAME>
+      <VAL><![CDATA[Sladkovodní i mořská akvária | Terária]]></VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME><![CDATA[zeme-puvodu]]></PARAM_NAME>
+      <VAL><![CDATA[Německo]]></VAL>
+    </PARAM>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>67</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+      <DELIVERY_PRICE>65</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>90</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
+      <DELIVERY_PRICE>79</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>78</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
+      <DELIVERY_PRICE>109</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
+      <DELIVERY_PRICE>119</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <MANUFACTURER><![CDATA[Hobby / Dohse Aquaristik]]></MANUFACTURER>
+  </SHOPITEM>
+  <SHOPITEM>
     <ITEM_ID>1992</ITEM_ID>
     <PRODUCTNAME><![CDATA[HOBBY Univerzální přísavka, transparentní, 2 ks]]></PRODUCTNAME>
     <PRODUCT><![CDATA[HOBBY Univerzální přísavka, transparentní, 2 ks]]></PRODUCT>
@@ -1650,187 +1831,6 @@
       <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
     </DELIVERY>
     <MANUFACTURER><![CDATA[DENNERLE]]></MANUFACTURER>
-  </SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>1990</ITEM_ID>
-    <PRODUCTNAME><![CDATA[HOBBY Nalepovací teploměr]]></PRODUCTNAME>
-    <PRODUCT><![CDATA[HOBBY Nalepovací teploměr]]></PRODUCT>
-    <DESCRIPTION><![CDATA[<p id="p-rc_ab3a3f0f3e6453c4-186" dir="ltr" data-path-to-node="8"><span data-path-to-node="8,0">Chcete mít teplotu v akváriu neustále pod kontrolou, ale nechcete do nádrže vkládat další techniku nebo řešit odlepující se přísavky? <strong>Hobby nalepovací teploměr</strong></span><span data-path-to-node="8,2"> využívá termocitlivé tekuté krystaly (LCD), které barevně zvýrazní aktuální hodnotu teploty přímo na vnějším skle.</span></p>
-<p dir="ltr" data-path-to-node="9"><strong>Hlavní výhody nalepovacího teploměru Hobby:</strong></p>
-
-<ul>
- 	<li dir="ltr" data-path-to-node="10,0,0"><strong>Žádné přísavky a nulové riziko rozbití:</strong> Teploměr se lepí zvenčí na čisté a suché sklo, takže nepodléhá zanesení řasami a nehrozí jeho rozbití uvnitř nádrže.</li>
- 	<li dir="ltr" data-path-to-node="10,1,0"><strong>Okamžitá čitelnost:</strong> Barevné rozlišení číslic na tmavém podkladu umožňuje odečíst teplotu vody jedním pohledem v rozsahu <b data-path-to-node="10,1,0" data-index-in-node="120">18–34 °C</b> (krok po 1 °C).</li>
- 	<li dir="ltr" data-path-to-node="10,2,0"><strong>Nenápadný plochý profil:</strong> Tenký samolepicí proužek neruší celkový dojem z akvária a hodí se i pro malé nano nádrže, vytíračky nebo terária.</li>
- 	<li dir="ltr" data-path-to-node="10,3,0"><strong>Bezpečné provedení:</strong> Neobsahuje žádné sklo ani rtuť a nepřichází do přímého kontaktu s vodou.</li>
-</ul>
-<p dir="ltr" data-path-to-node="11"><strong>Návod k nalepení a použití:</strong></p>
-
-<ol dir="ltr" start="1" data-path-to-node="12">
- 	<li>
-<p dir="ltr" data-path-to-node="12,0,0">Vyberte místo na vnější straně předního nebo bočního skla akvária mimo přímý dosah topítka a slunečního záření.</p>
-</li>
- 	<li>
-<p dir="ltr" data-path-to-node="12,1,0">Sklo důkladně očistěte, odmastěte a osušte.</p>
-</li>
- 	<li>
-<p dir="ltr" data-path-to-node="12,2,0">Sejměte ochrannou fólii ze zadní strany teploměru a pásek pevně přitlačte ke sklu, aby pod ním nezůstaly vzduchové bubliny.</p>
-</li>
-</ol>
-<p dir="ltr" data-path-to-node="13"><i data-path-to-node="13" data-index-in-node="0">Tip: Aktuální teplotu vody udává číslice zbarvená zeleně (případně modře/hnědě u mezihodnot).</i></p>
-<p dir="ltr" data-path-to-node="14"><strong>Parametry balení:</strong></p>
-
-<ul>
- 	<li dir="ltr" data-path-to-node="15,0,0"><strong>Rozsah měření:</strong> 18–34 °C</li>
- 	<li dir="ltr" data-path-to-node="15,1,0"><strong>Způsob uchycení:</strong> samolepicí vrstva (na vnější stěnu akvária)</li>
- 	<li id="p-rc_ab3a3f0f3e6453c4-188" dir="ltr" data-path-to-node="15,3,0"><span data-path-to-node="15,3,0,0"><strong>Výrobce:</strong> Hobby / Dohse Aquaristik (Německo)</span></li>
-</ul>]]></DESCRIPTION>
-    <URL><![CDATA[https://plnatlamka.cz/obchod/prislusenstvi/teplomery/hobby-nalepovaci-teplomer/]]></URL>
-    <PRICE_VAT>69</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <EAN>4011444605009</EAN>
-    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/11/Hobby-nalepovaci-teplomer-na-vnejsi-sklo-akvaria-18-az-34-°C.jpeg]]></IMGURL>
-    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvaristické potřeby]]></CATEGORYTEXT>
-    <PARAM>
-      <PARAM_NAME><![CDATA[typ-teplomeru]]></PARAM_NAME>
-      <VAL><![CDATA[Nalepovací LCD (tekuté krystaly)]]></VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME><![CDATA[rozsah-mereni]]></PARAM_NAME>
-      <VAL><![CDATA[18–34 °C]]></VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME><![CDATA[umisteni]]></PARAM_NAME>
-      <VAL><![CDATA[Vnější stěna akvária]]></VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME><![CDATA[vhodne-pro]]></PARAM_NAME>
-      <VAL><![CDATA[Sladkovodní i mořská akvária | Nano akvária | Terária]]></VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME><![CDATA[zeme-puvodu]]></PARAM_NAME>
-      <VAL><![CDATA[Německo]]></VAL>
-    </PARAM>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>67</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-      <DELIVERY_PRICE>65</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>90</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
-      <DELIVERY_PRICE>79</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>78</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
-      <DELIVERY_PRICE>109</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
-      <DELIVERY_PRICE>119</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <MANUFACTURER><![CDATA[Hobby / Dohse Aquaristik]]></MANUFACTURER>
-  </SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>1991</ITEM_ID>
-    <PRODUCTNAME><![CDATA[HOBBY Přísavka univerzální 1 ks]]></PRODUCTNAME>
-    <PRODUCT><![CDATA[HOBBY Přísavka univerzální 1 ks]]></PRODUCT>
-    <DESCRIPTION><![CDATA[<p id="p-rc_0bef9d76b53f9ba9-160" dir="ltr" data-path-to-node="9"><span data-path-to-node="9,0">Hledáte úchyt, který se přizpůsobí přesně tomu, co zrovna potřebujete v akváriu upevnit? <strong>Hobby přísavka univerzální</strong></span><span data-path-to-node="9,2"> kombinuje přilnavou transparentní přísavku</span><span data-path-to-node="9,4"> s pružným ozubeným páskem, díky kterému snadno vytvoříte smyčku přesně na míru.</span></p>
-<p dir="ltr" data-path-to-node="10"><strong>Hlavní výhody přísavky s nastavitelným páskem:</strong></p>
-
-<ul>
- 	<li dir="ltr" data-path-to-node="11,0,0"><strong>Univerzální nastavitelný průměr:</strong> Ozubený pásek provléknete očkem a utáhnete přesně podle tloušťky hadice, filtrační trubice, menšího topítka, teploměru nebo kabelu od čerpadla.</li>
- 	<li id="p-rc_0bef9d76b53f9ba9-161" dir="ltr" data-path-to-node="11,1,0"><span data-path-to-node="11,1,0,0"><strong>Nenápadné čiré provedení:</strong> Průhledný materiál</span><span data-path-to-node="11,1,0,2"> na skle akvária splývá s okolím a neruší přirozený vzhled nádrže.</span></li>
- 	<li dir="ltr" data-path-to-node="11,2,0"><strong>Bezpečný materiál:</strong> Vyrobeno ze zdravotně nezávadného čirého plastu/silikonu bez škodlivých látek – zcela bezpečné pro ryby, krevety i rostliny.</li>
- 	<li dir="ltr" data-path-to-node="11,3,0"><strong>Široké využití:</strong> Vhodná pro sladkovodní i mořská akvária, paludária i terária (např. k uchycení rozvodů rosení).</li>
-</ul>
-<p dir="ltr" data-path-to-node="12"><strong>Tip pro použití:</strong> Před připevněním očistěte vnitřní sklo akvária od řas a povlaku. Pásek provlékněte kolem hadice či trubice, zacvakněte na požadovaný zub a přísavku přitlačte kolmo ke sklu, aby se vytlačil vzduch.</p>
-<p dir="ltr" data-path-to-node="13"><strong>Parametry balení:</strong></p>
-
-<ul>
- 	<li id="p-rc_0bef9d76b53f9ba9-162" dir="ltr" data-path-to-node="14,0,0"><strong>Provedení:</strong> transparentní (čirá) s nastavitelným stahovacím páskem</li>
- 	<li id="p-rc_0bef9d76b53f9ba9-163" dir="ltr" data-path-to-node="14,1,0"><strong>Obsah balení:</strong> 1 ks</li>
- 	<li id="p-rc_0bef9d76b53f9ba9-165" dir="ltr" data-path-to-node="14,3,0"><strong>Výrobce:</strong> Hobby / Dohse Aquaristik (Německo)</li>
-</ul>]]></DESCRIPTION>
-    <URL><![CDATA[https://plnatlamka.cz/obchod/technika/prislusenstvi-k-filtrum-a-vzduchovani/hobby-prisavka-univerzalni/]]></URL>
-    <PRICE_VAT>20</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <EAN>4011444619501</EAN>
-    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/11/Hobby-prisavka-univerzalni-transparentni-s-nastavitelnym-paskem.jpeg]]></IMGURL>
-    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvaristické potřeby]]></CATEGORYTEXT>
-    <PARAM>
-      <PARAM_NAME><![CDATA[barva]]></PARAM_NAME>
-      <VAL><![CDATA[Transparentní (čirá)]]></VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME><![CDATA[provedeni]]></PARAM_NAME>
-      <VAL><![CDATA[S nastavitelným stahovacím páskem]]></VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME><![CDATA[urceno-pro]]></PARAM_NAME>
-      <VAL><![CDATA[Hadice | Filtrační trubice | Teploměry | Kabely a drobné příslušenství]]></VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME><![CDATA[vhodne-pro]]></PARAM_NAME>
-      <VAL><![CDATA[Sladkovodní i mořská akvária | Terária]]></VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME><![CDATA[zeme-puvodu]]></PARAM_NAME>
-      <VAL><![CDATA[Německo]]></VAL>
-    </PARAM>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>67</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-      <DELIVERY_PRICE>65</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>90</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
-      <DELIVERY_PRICE>79</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>78</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
-      <DELIVERY_PRICE>109</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
-      <DELIVERY_PRICE>119</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <MANUFACTURER><![CDATA[Hobby / Dohse Aquaristik]]></MANUFACTURER>
   </SHOPITEM>
   <SHOPITEM>
     <ITEM_ID>1044</ITEM_ID>
@@ -2642,6 +2642,139 @@
     <MANUFACTURER><![CDATA[JBL]]></MANUFACTURER>
   </SHOPITEM>
   <SHOPITEM>
+    <ITEM_ID>1074</ITEM_ID>
+    <PRODUCTNAME><![CDATA[JBL Síťka na ryby 10 cm hrubá]]></PRODUCTNAME>
+    <PRODUCT><![CDATA[JBL Síťka na ryby 10 cm hrubá]]></PRODUCT>
+    <DESCRIPTION><![CDATA[<p data-path-to-node="4">Prémiový akvarijní podběrák <b data-path-to-node="4" data-index-in-node="28">JBL Síťka na ryby (10 cm, hrubá)</b> je navržen pro šetrný, rychlý a bezpečný odchyt akvarijních ryb v malých a středně velkých nádržích.</p>
+
+<h3 data-path-to-node="5">Hlavní přednosti produktu</h3>
+<ul data-path-to-node="6">
+ 	<li>
+<p data-path-to-node="6,0,0"><b data-path-to-node="6,0,0" data-index-in-node="0">Bezstresový odchyt ryb:</b> Černá nylonová síťovina je ve vodě pro ryby téměř neviditelná, zbytečně je neplaší a výrazně usnadňuje jejich odchyt.</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,1,0"><b data-path-to-node="6,1,0" data-index-in-node="0">Minimální odpor vody:</b> Široká hrubá oka síťky kladou při pohybu pod hladinou jen minimální odpor. Umožňuje tak bleskurychlou reakci a snadné manévrování.</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,2,0"><b data-path-to-node="6,2,0" data-index-in-node="0">Zesílená rukojeť pro každodenní použití:</b> Odolné kovové jádro je potažené plastovou vrstvou, která chrání povrch před korozí a zároveň brání poranění jemného slizu ryb.</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,3,0"><b data-path-to-node="6,3,0" data-index-in-node="0">Praktické rozměry:</b> Šířka síťky 10 cm a celková délka 33 cm představují ideální velikost pro většinu běžných akvarijních rybek.</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,4,0"><b data-path-to-node="6,4,0" data-index-in-node="0">Univerzální použití:</b> Vhodná pro sladkovodní i mořská akvária.</p>
+</li>
+</ul>]]></DESCRIPTION>
+    <URL><![CDATA[https://plnatlamka.cz/obchod/prislusenstvi/akvarijni-sitky/jbl-sitka-na-ryby-10-cm-hruba/]]></URL>
+    <PRICE_VAT>58</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <EAN>4014162610348</EAN>
+    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/ProductDetailZoom-12.jpg]]></IMGURL>
+    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvaristické potřeby]]></CATEGORYTEXT>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>67</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+      <DELIVERY_PRICE>65</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>90</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
+      <DELIVERY_PRICE>79</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>78</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
+      <DELIVERY_PRICE>109</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
+      <DELIVERY_PRICE>119</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <MANUFACTURER><![CDATA[JBL]]></MANUFACTURER>
+  </SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>1076</ITEM_ID>
+    <PRODUCTNAME><![CDATA[JBL Síťka na ryby 15 cm hrubá]]></PRODUCTNAME>
+    <PRODUCT><![CDATA[JBL Síťka na ryby 15 cm hrubá]]></PRODUCT>
+    <DESCRIPTION><![CDATA[<p data-path-to-node="4">Prémiový akvarijní podběrák <b data-path-to-node="4" data-index-in-node="28">JBL Síťka na ryby (15 cm, hrubá)</b> je navržen pro rychlý, bezpečný a šetrný odchyt akvarijních ryb ve středně velkých a větších nádržích.</p>
+
+<h3 data-path-to-node="5">Hlavní přednosti produktu</h3>
+<ul data-path-to-node="6">
+ 	<li>
+<p data-path-to-node="6,0,0"><b data-path-to-node="6,0,0" data-index-in-node="0">Bezstresový odchyt ryb:</b> Černá nylonová síťovina je ve vodě pro ryby téměř neviditelná. Ryby zbytečně neplaší a odchyt je tak výrazně rychlejší a bezpečnější.</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,1,0"><b data-path-to-node="6,1,0" data-index-in-node="0">Minimální odpor vody:</b> Široká hrubá oka síťky kladou při pohybu pod hladinou jen minimální odpor. Umožňuje tak snadné a pohotové manévrování v akváriu.</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,2,0"><b data-path-to-node="6,2,0" data-index-in-node="0">Odolná a bezpečná konstrukce:</b> Pevné kovové jádro rukojeti a rámu je potaženo ochrannou plastovou vrstvou. Ta brání korozi a zároveň chrání ryby před poškrábáním sliznice nebo poškozením ploutví.</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,3,0"><b data-path-to-node="6,3,0" data-index-in-node="0">Praktická délka:</b> Šířka síťky 15 cm a celková délka 43 cm poskytují skvělý dosah i do hlubších nádrží.</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,4,0"><b data-path-to-node="6,4,0" data-index-in-node="0">Univerzální použití:</b> Ideální pro sladkovodní i mořská akvária.</p>
+</li>
+</ul>]]></DESCRIPTION>
+    <URL><![CDATA[https://plnatlamka.cz/obchod/prislusenstvi/akvarijni-sitky/jbl-sitka-na-ryby-15-cm-hruba/]]></URL>
+    <PRICE_VAT>74</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <EAN>4014162610362</EAN>
+    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/ProductDetailZoom-13.jpg]]></IMGURL>
+    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvaristické potřeby]]></CATEGORYTEXT>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>67</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+      <DELIVERY_PRICE>65</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>90</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
+      <DELIVERY_PRICE>79</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>78</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
+      <DELIVERY_PRICE>109</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
+      <DELIVERY_PRICE>119</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
+    </DELIVERY>
+  </SHOPITEM>
+  <SHOPITEM>
     <ITEM_ID>1078</ITEM_ID>
     <PRODUCTNAME><![CDATA[JBL Čisticí houbička]]></PRODUCTNAME>
     <PRODUCT><![CDATA[JBL Čisticí houbička]]></PRODUCT>
@@ -2805,139 +2938,6 @@
     <DELIVERY_DATE>0</DELIVERY_DATE>
     <EAN>4014162610386</EAN>
     <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/ProductDetail.jpg]]></IMGURL>
-    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvaristické potřeby]]></CATEGORYTEXT>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>67</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-      <DELIVERY_PRICE>65</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>90</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
-      <DELIVERY_PRICE>79</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>78</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
-      <DELIVERY_PRICE>109</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
-      <DELIVERY_PRICE>119</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
-    </DELIVERY>
-  </SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>1074</ITEM_ID>
-    <PRODUCTNAME><![CDATA[JBL Síťka na ryby 10 cm hrubá]]></PRODUCTNAME>
-    <PRODUCT><![CDATA[JBL Síťka na ryby 10 cm hrubá]]></PRODUCT>
-    <DESCRIPTION><![CDATA[<p data-path-to-node="4">Prémiový akvarijní podběrák <b data-path-to-node="4" data-index-in-node="28">JBL Síťka na ryby (10 cm, hrubá)</b> je navržen pro šetrný, rychlý a bezpečný odchyt akvarijních ryb v malých a středně velkých nádržích.</p>
-
-<h3 data-path-to-node="5">Hlavní přednosti produktu</h3>
-<ul data-path-to-node="6">
- 	<li>
-<p data-path-to-node="6,0,0"><b data-path-to-node="6,0,0" data-index-in-node="0">Bezstresový odchyt ryb:</b> Černá nylonová síťovina je ve vodě pro ryby téměř neviditelná, zbytečně je neplaší a výrazně usnadňuje jejich odchyt.</p>
-</li>
- 	<li>
-<p data-path-to-node="6,1,0"><b data-path-to-node="6,1,0" data-index-in-node="0">Minimální odpor vody:</b> Široká hrubá oka síťky kladou při pohybu pod hladinou jen minimální odpor. Umožňuje tak bleskurychlou reakci a snadné manévrování.</p>
-</li>
- 	<li>
-<p data-path-to-node="6,2,0"><b data-path-to-node="6,2,0" data-index-in-node="0">Zesílená rukojeť pro každodenní použití:</b> Odolné kovové jádro je potažené plastovou vrstvou, která chrání povrch před korozí a zároveň brání poranění jemného slizu ryb.</p>
-</li>
- 	<li>
-<p data-path-to-node="6,3,0"><b data-path-to-node="6,3,0" data-index-in-node="0">Praktické rozměry:</b> Šířka síťky 10 cm a celková délka 33 cm představují ideální velikost pro většinu běžných akvarijních rybek.</p>
-</li>
- 	<li>
-<p data-path-to-node="6,4,0"><b data-path-to-node="6,4,0" data-index-in-node="0">Univerzální použití:</b> Vhodná pro sladkovodní i mořská akvária.</p>
-</li>
-</ul>]]></DESCRIPTION>
-    <URL><![CDATA[https://plnatlamka.cz/obchod/prislusenstvi/akvarijni-sitky/jbl-sitka-na-ryby-10-cm-hruba/]]></URL>
-    <PRICE_VAT>58</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <EAN>4014162610348</EAN>
-    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/ProductDetailZoom-12.jpg]]></IMGURL>
-    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvaristické potřeby]]></CATEGORYTEXT>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>67</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-      <DELIVERY_PRICE>65</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>90</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
-      <DELIVERY_PRICE>79</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>78</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
-      <DELIVERY_PRICE>109</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
-      <DELIVERY_PRICE>119</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <MANUFACTURER><![CDATA[JBL]]></MANUFACTURER>
-  </SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>1076</ITEM_ID>
-    <PRODUCTNAME><![CDATA[JBL Síťka na ryby 15 cm hrubá]]></PRODUCTNAME>
-    <PRODUCT><![CDATA[JBL Síťka na ryby 15 cm hrubá]]></PRODUCT>
-    <DESCRIPTION><![CDATA[<p data-path-to-node="4">Prémiový akvarijní podběrák <b data-path-to-node="4" data-index-in-node="28">JBL Síťka na ryby (15 cm, hrubá)</b> je navržen pro rychlý, bezpečný a šetrný odchyt akvarijních ryb ve středně velkých a větších nádržích.</p>
-
-<h3 data-path-to-node="5">Hlavní přednosti produktu</h3>
-<ul data-path-to-node="6">
- 	<li>
-<p data-path-to-node="6,0,0"><b data-path-to-node="6,0,0" data-index-in-node="0">Bezstresový odchyt ryb:</b> Černá nylonová síťovina je ve vodě pro ryby téměř neviditelná. Ryby zbytečně neplaší a odchyt je tak výrazně rychlejší a bezpečnější.</p>
-</li>
- 	<li>
-<p data-path-to-node="6,1,0"><b data-path-to-node="6,1,0" data-index-in-node="0">Minimální odpor vody:</b> Široká hrubá oka síťky kladou při pohybu pod hladinou jen minimální odpor. Umožňuje tak snadné a pohotové manévrování v akváriu.</p>
-</li>
- 	<li>
-<p data-path-to-node="6,2,0"><b data-path-to-node="6,2,0" data-index-in-node="0">Odolná a bezpečná konstrukce:</b> Pevné kovové jádro rukojeti a rámu je potaženo ochrannou plastovou vrstvou. Ta brání korozi a zároveň chrání ryby před poškrábáním sliznice nebo poškozením ploutví.</p>
-</li>
- 	<li>
-<p data-path-to-node="6,3,0"><b data-path-to-node="6,3,0" data-index-in-node="0">Praktická délka:</b> Šířka síťky 15 cm a celková délka 43 cm poskytují skvělý dosah i do hlubších nádrží.</p>
-</li>
- 	<li>
-<p data-path-to-node="6,4,0"><b data-path-to-node="6,4,0" data-index-in-node="0">Univerzální použití:</b> Ideální pro sladkovodní i mořská akvária.</p>
-</li>
-</ul>]]></DESCRIPTION>
-    <URL><![CDATA[https://plnatlamka.cz/obchod/prislusenstvi/akvarijni-sitky/jbl-sitka-na-ryby-15-cm-hruba/]]></URL>
-    <PRICE_VAT>74</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <EAN>4014162610362</EAN>
-    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/ProductDetailZoom-13.jpg]]></IMGURL>
     <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvaristické potřeby]]></CATEGORYTEXT>
     <DELIVERY>
       <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
