@@ -1313,86 +1313,6 @@
     <MANUFACTURER><![CDATA[Aquael]]></MANUFACTURER>
   </SHOPITEM>
   <SHOPITEM>
-    <ITEM_ID>1992</ITEM_ID>
-    <PRODUCTNAME><![CDATA[HOBBY Univerzální přísavka, transparentní, 2 ks]]></PRODUCTNAME>
-    <PRODUCT><![CDATA[HOBBY Univerzální přísavka, transparentní, 2 ks]]></PRODUCT>
-    <DESCRIPTION><![CDATA[<p id="p-rc_596878ec9bf55714-161" dir="ltr" data-path-to-node="8"><span data-path-to-node="8,0">Černé přísavky mohou v čistě zařízených nebo otevřených akváriích působit rušivě. <strong>Hobby univerzální přísavka, transparentní</strong></span><span data-path-to-node="8,2"> v průhledném provedení zajišťuje spolehlivé uchycení techniky na skle, aniž by narušovala přirozený vzhled nádrže.</span></p>
-<p dir="ltr" data-path-to-node="9"><strong>Hlavní výhody přísavky Hobby:</strong></p>
-
-<ul>
- 	<li dir="ltr" data-path-to-node="10,0,0"><strong>Nenápadný průhledný design:</strong> Čiré provedení na skle minimalizuje viditelnost úchytů – ideální pro aquascaping a přírodní akvária.</li>
- 	<li dir="ltr" data-path-to-node="10,1,0"><strong>Univerzální využití:</strong> Vhodná pro upevnění akvarijních teploměrů, vzduchovacích a CO2 hadiček (4/6 mm), skleněných či plastových difuzorů, počítadel bublin nebo drobných krmítek.</li>
- 	<li dir="ltr" data-path-to-node="10,2,0"><strong>Pružný a bezpečný materiál:</strong> Kvalitní čirý silikon/měkčené PVC bez škodlivých změkčovadel neuvolňuje do vody žádné nežádoucí látky a je zcela bezpečný pro ryby, krevety i rostliny.</li>
- 	<li dir="ltr" data-path-to-node="10,3,0"><strong>Spolehlivý stisk:</strong> Přísavka dobře přilne k hladkému sklu a drží stabilně na svém místě.</li>
-</ul>
-<p dir="ltr" data-path-to-node="11"><strong>Tip pro maximální přilnavost:</strong> Před přitlačením očistěte vnitřní sklo akvária od řas a povlaku. Přísavku přitlačte kolmo ke sklu, aby se vytlačil veškerý vzduch i voda.</p>
-<p dir="ltr" data-path-to-node="12"><strong>Parametry balení:</strong></p>
-
-<ul>
- 	<li id="p-rc_596878ec9bf55714-162" dir="ltr" data-path-to-node="13,0,0"><span data-path-to-node="13,0,0,0"><strong>Provedení:</strong> transparentní (čirá)</span></li>
- 	<li id="p-rc_596878ec9bf55714-163" dir="ltr" data-path-to-node="13,1,0"><span data-path-to-node="13,1,0,0"><strong>Obsah balení:</strong> 2 ks</span></li>
- 	<li id="p-rc_596878ec9bf55714-164" dir="ltr" data-path-to-node="13,2,0"><span data-path-to-node="13,2,0,0"><strong>Výrobce:</strong> Hobby / Dohse Aquaristik (Německo)</span></li>
-</ul>]]></DESCRIPTION>
-    <URL><![CDATA[https://plnatlamka.cz/obchod/technika/prislusenstvi-k-filtrum-a-vzduchovani/hobby-univerzalni-prisavka-transparentni-2-ks/]]></URL>
-    <PRICE_VAT>39</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <EAN>4011444619518</EAN>
-    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/11/Hobby-univerzalni-prisavka-transparentni-2-ks-pro-akvarium.jpeg]]></IMGURL>
-    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvaristické potřeby]]></CATEGORYTEXT>
-    <PARAM>
-      <PARAM_NAME><![CDATA[barva]]></PARAM_NAME>
-      <VAL><![CDATA[Transparentní (čirá)]]></VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME><![CDATA[urceno-pro]]></PARAM_NAME>
-      <VAL><![CDATA[Teploměry | Vzduchovací a CO2 hadičky | Difuzory a drobné příslušenství]]></VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME><![CDATA[vhodne-pro]]></PARAM_NAME>
-      <VAL><![CDATA[Sladkovodní i mořská akvária]]></VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME><![CDATA[zeme-puvodu]]></PARAM_NAME>
-      <VAL><![CDATA[Německo]]></VAL>
-    </PARAM>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>67</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-      <DELIVERY_PRICE>65</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>90</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
-      <DELIVERY_PRICE>79</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>78</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
-      <DELIVERY_PRICE>109</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
-      <DELIVERY_PRICE>119</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <MANUFACTURER><![CDATA[Hobby / Dohse Aquaristik]]></MANUFACTURER>
-  </SHOPITEM>
-  <SHOPITEM>
     <ITEM_ID>1993</ITEM_ID>
     <PRODUCTNAME><![CDATA[AQUAEL Teploměr závěsný 10 mm]]></PRODUCTNAME>
     <PRODUCT><![CDATA[AQUAEL Teploměr závěsný 10 mm]]></PRODUCT>
@@ -1790,6 +1710,86 @@
     <PARAM>
       <PARAM_NAME><![CDATA[vhodne-pro]]></PARAM_NAME>
       <VAL><![CDATA[Sladkovodní i mořská akvária | Terária]]></VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME><![CDATA[zeme-puvodu]]></PARAM_NAME>
+      <VAL><![CDATA[Německo]]></VAL>
+    </PARAM>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>67</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+      <DELIVERY_PRICE>65</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>90</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
+      <DELIVERY_PRICE>79</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>78</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
+      <DELIVERY_PRICE>109</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
+      <DELIVERY_PRICE>119</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <MANUFACTURER><![CDATA[Hobby / Dohse Aquaristik]]></MANUFACTURER>
+  </SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>1992</ITEM_ID>
+    <PRODUCTNAME><![CDATA[HOBBY Univerzální přísavka, transparentní, 2 ks]]></PRODUCTNAME>
+    <PRODUCT><![CDATA[HOBBY Univerzální přísavka, transparentní, 2 ks]]></PRODUCT>
+    <DESCRIPTION><![CDATA[<p id="p-rc_596878ec9bf55714-161" dir="ltr" data-path-to-node="8"><span data-path-to-node="8,0">Černé přísavky mohou v čistě zařízených nebo otevřených akváriích působit rušivě. <strong>Hobby univerzální přísavka, transparentní</strong></span><span data-path-to-node="8,2"> v průhledném provedení zajišťuje spolehlivé uchycení techniky na skle, aniž by narušovala přirozený vzhled nádrže.</span></p>
+<p dir="ltr" data-path-to-node="9"><strong>Hlavní výhody přísavky Hobby:</strong></p>
+
+<ul>
+ 	<li dir="ltr" data-path-to-node="10,0,0"><strong>Nenápadný průhledný design:</strong> Čiré provedení na skle minimalizuje viditelnost úchytů – ideální pro aquascaping a přírodní akvária.</li>
+ 	<li dir="ltr" data-path-to-node="10,1,0"><strong>Univerzální využití:</strong> Vhodná pro upevnění akvarijních teploměrů, vzduchovacích a CO2 hadiček (4/6 mm), skleněných či plastových difuzorů, počítadel bublin nebo drobných krmítek.</li>
+ 	<li dir="ltr" data-path-to-node="10,2,0"><strong>Pružný a bezpečný materiál:</strong> Kvalitní čirý silikon/měkčené PVC bez škodlivých změkčovadel neuvolňuje do vody žádné nežádoucí látky a je zcela bezpečný pro ryby, krevety i rostliny.</li>
+ 	<li dir="ltr" data-path-to-node="10,3,0"><strong>Spolehlivý stisk:</strong> Přísavka dobře přilne k hladkému sklu a drží stabilně na svém místě.</li>
+</ul>
+<p dir="ltr" data-path-to-node="11"><strong>Tip pro maximální přilnavost:</strong> Před přitlačením očistěte vnitřní sklo akvária od řas a povlaku. Přísavku přitlačte kolmo ke sklu, aby se vytlačil veškerý vzduch i voda.</p>
+<p dir="ltr" data-path-to-node="12"><strong>Parametry balení:</strong></p>
+
+<ul>
+ 	<li id="p-rc_596878ec9bf55714-162" dir="ltr" data-path-to-node="13,0,0"><span data-path-to-node="13,0,0,0"><strong>Provedení:</strong> transparentní (čirá)</span></li>
+ 	<li id="p-rc_596878ec9bf55714-163" dir="ltr" data-path-to-node="13,1,0"><span data-path-to-node="13,1,0,0"><strong>Obsah balení:</strong> 2 ks</span></li>
+ 	<li id="p-rc_596878ec9bf55714-164" dir="ltr" data-path-to-node="13,2,0"><span data-path-to-node="13,2,0,0"><strong>Výrobce:</strong> Hobby / Dohse Aquaristik (Německo)</span></li>
+</ul>]]></DESCRIPTION>
+    <URL><![CDATA[https://plnatlamka.cz/obchod/technika/prislusenstvi-k-filtrum-a-vzduchovani/hobby-univerzalni-prisavka-transparentni-2-ks/]]></URL>
+    <PRICE_VAT>39</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <EAN>4011444619518</EAN>
+    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/11/Hobby-univerzalni-prisavka-transparentni-2-ks-pro-akvarium.jpeg]]></IMGURL>
+    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvaristické potřeby]]></CATEGORYTEXT>
+    <PARAM>
+      <PARAM_NAME><![CDATA[barva]]></PARAM_NAME>
+      <VAL><![CDATA[Transparentní (čirá)]]></VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME><![CDATA[urceno-pro]]></PARAM_NAME>
+      <VAL><![CDATA[Teploměry | Vzduchovací a CO2 hadičky | Difuzory a drobné příslušenství]]></VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME><![CDATA[vhodne-pro]]></PARAM_NAME>
+      <VAL><![CDATA[Sladkovodní i mořská akvária]]></VAL>
     </PARAM>
     <PARAM>
       <PARAM_NAME><![CDATA[zeme-puvodu]]></PARAM_NAME>
@@ -2642,72 +2642,6 @@
     <MANUFACTURER><![CDATA[JBL]]></MANUFACTURER>
   </SHOPITEM>
   <SHOPITEM>
-    <ITEM_ID>1078</ITEM_ID>
-    <PRODUCTNAME><![CDATA[JBL Čisticí houbička]]></PRODUCTNAME>
-    <PRODUCT><![CDATA[JBL Čisticí houbička]]></PRODUCT>
-    <DESCRIPTION><![CDATA[<p data-path-to-node="4"><b data-path-to-node="4" data-index-in-node="0">JBL Čisticí houbička</b> je praktický a efektivní pomocník určený pro snadné odstraňování řas, povlaků a nečistot ze skleněných stěn akvárií a terárií.</p>
-
-<h3 data-path-to-node="5">Hlavní vlastnosti a výhody</h3>
-<ul data-path-to-node="6">
- 	<li>
-<p data-path-to-node="6,0,0"><b data-path-to-node="6,0,0" data-index-in-node="0">Šetrné a důkladné čištění:</b> Robustní struktura houby účinně stírá nečistoty a řasy ze skla bez nutnosti použití jakékoliv chemie.</p>
-</li>
- 	<li>
-<p data-path-to-node="6,1,0"><b data-path-to-node="6,1,0" data-index-in-node="0">100% bezpečný materiál:</b> Vyrobena ze zcela neutrálního materiálu, ze kterého se do vody neuvolňují žádné škodlivé látky. Je naprosto bezpečná pro ryby, krevety, plže i akvarijní rostliny.</p>
-</li>
- 	<li>
-<p data-path-to-node="6,2,0"><b data-path-to-node="6,2,0" data-index-in-node="0">Snadná manipulace:</b> Houbička se velmi dobře drží a umožňuje pohodlné vedení po vnitřní i vnější straně stěn nádrže.</p>
-</li>
- 	<li>
-<p data-path-to-node="6,3,0"><b data-path-to-node="6,3,0" data-index-in-node="0">Všestranné použití:</b> Vhodná pro sladkovodní akvária, mořská akvária i terária.</p>
-</li>
-</ul>
-<h3 data-path-to-node="7">Použití</h3>
-<p data-path-to-node="8">Přejíždějte houbičkou po znečištěných skleněných plochách akvária. Po dokončení údržby houbičku důkladně opláchněte pod čistou tekoucí vodou (nikdy nepoužívejte mýdla ani jiné čisticí prostředky).</p>]]></DESCRIPTION>
-    <URL><![CDATA[https://plnatlamka.cz/obchod/prislusenstvi/sterky-na-rasy/jbl-cistici-houbicka/]]></URL>
-    <PRICE_VAT>60</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <EAN>4014162613806</EAN>
-    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/ProductDetailZoom-14.jpg]]></IMGURL>
-    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvaristické potřeby]]></CATEGORYTEXT>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>67</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-      <DELIVERY_PRICE>65</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>90</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
-      <DELIVERY_PRICE>79</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>78</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
-      <DELIVERY_PRICE>109</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
-      <DELIVERY_PRICE>119</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <MANUFACTURER><![CDATA[JBL]]></MANUFACTURER>
-  </SHOPITEM>
-  <SHOPITEM>
     <ITEM_ID>1068</ITEM_ID>
     <PRODUCTNAME><![CDATA[JBL Dvojitý kartáč na hadice Cleany 160 cm]]></PRODUCTNAME>
     <PRODUCT><![CDATA[JBL Dvojitý kartáč na hadice Cleany 160 cm]]></PRODUCT>
@@ -2974,6 +2908,72 @@
       <DELIVERY_PRICE>119</DELIVERY_PRICE>
       <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
     </DELIVERY>
+  </SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>1078</ITEM_ID>
+    <PRODUCTNAME><![CDATA[JBL Čisticí houbička]]></PRODUCTNAME>
+    <PRODUCT><![CDATA[JBL Čisticí houbička]]></PRODUCT>
+    <DESCRIPTION><![CDATA[<p data-path-to-node="4"><b data-path-to-node="4" data-index-in-node="0">JBL Čisticí houbička</b> je praktický a efektivní pomocník určený pro snadné odstraňování řas, povlaků a nečistot ze skleněných stěn akvárií a terárií.</p>
+
+<h3 data-path-to-node="5">Hlavní vlastnosti a výhody</h3>
+<ul data-path-to-node="6">
+ 	<li>
+<p data-path-to-node="6,0,0"><b data-path-to-node="6,0,0" data-index-in-node="0">Šetrné a důkladné čištění:</b> Robustní struktura houby účinně stírá nečistoty a řasy ze skla bez nutnosti použití jakékoliv chemie.</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,1,0"><b data-path-to-node="6,1,0" data-index-in-node="0">100% bezpečný materiál:</b> Vyrobena ze zcela neutrálního materiálu, ze kterého se do vody neuvolňují žádné škodlivé látky. Je naprosto bezpečná pro ryby, krevety, plže i akvarijní rostliny.</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,2,0"><b data-path-to-node="6,2,0" data-index-in-node="0">Snadná manipulace:</b> Houbička se velmi dobře drží a umožňuje pohodlné vedení po vnitřní i vnější straně stěn nádrže.</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,3,0"><b data-path-to-node="6,3,0" data-index-in-node="0">Všestranné použití:</b> Vhodná pro sladkovodní akvária, mořská akvária i terária.</p>
+</li>
+</ul>
+<h3 data-path-to-node="7">Použití</h3>
+<p data-path-to-node="8">Přejíždějte houbičkou po znečištěných skleněných plochách akvária. Po dokončení údržby houbičku důkladně opláchněte pod čistou tekoucí vodou (nikdy nepoužívejte mýdla ani jiné čisticí prostředky).</p>]]></DESCRIPTION>
+    <URL><![CDATA[https://plnatlamka.cz/obchod/prislusenstvi/sterky-na-rasy/jbl-cistici-houbicka/]]></URL>
+    <PRICE_VAT>60</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <EAN>4014162613806</EAN>
+    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/ProductDetailZoom-14.jpg]]></IMGURL>
+    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvaristické potřeby]]></CATEGORYTEXT>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>67</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+      <DELIVERY_PRICE>65</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>90</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
+      <DELIVERY_PRICE>79</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>78</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
+      <DELIVERY_PRICE>109</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
+      <DELIVERY_PRICE>119</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <MANUFACTURER><![CDATA[JBL]]></MANUFACTURER>
   </SHOPITEM>
   <SHOPITEM>
     <ITEM_ID>1080</ITEM_ID>
@@ -5328,6 +5328,90 @@ Výsledkem je <strong>čistá, průzračná voda</strong>, zdravé ryby a dlouh
     <ITEMGROUP_ID>765</ITEMGROUP_ID>
   </SHOPITEM>
   <SHOPITEM>
+    <ITEM_ID>621</ITEM_ID>
+    <PRODUCTNAME><![CDATA[BIO keramické kuličky 1 L]]></PRODUCTNAME>
+    <PRODUCT><![CDATA[BIO keramické kuličky 1 L]]></PRODUCT>
+    <DESCRIPTION><![CDATA[<div class="container">
+<div id="model-response-message-contentr_5dd603db216263b3" class="markdown markdown-main-panel enable-updated-hr-color" dir="ltr" aria-live="polite" aria-busy="false">
+<h2 data-path-to-node="2">Bio Beads – Bacteria House</h2>
+<p data-path-to-node="3"><b data-path-to-node="3" data-index-in-node="0">Bio Beads – Bacteria House</b> je inovativní a patentované médium s dutým středem, které poskytuje hluboké anaerobní zóny pro denitrifikaci. Účinněji snižuje hladinu dusičnanů, dusitanů a amoniaku bez poškození životního prostředí. Skládá se z inertní keramiky ve tvaru perel. Jeho bezkonkurenční formát s velmi velkým specifickým povrchem poskytuje obrovskou strukturu pro zajištění optimální bakteriální kolonizace (aerobní i anaerobní) a zpomaluje ucpávání pórů (což umožňuje výrazně delší intervaly mezi čištěními). Dutá dutina vytváří rozdíl v koncentraci iontů, čímž aktivně absorbuje <span class="math-inline" data-math="NH_4^+" data-index-in-node="587"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mord mathnormal">N</span><span class="mord"><span class="mord mathnormal">H</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist"><span class=""><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">4</span></span></span><span class=""><span class="sizing reset-size6 size3 mtight"><span class="mbin mtight">+</span></span></span></span><span class="vlist-s">​</span></span></span></span></span></span></span></span></span> a <span class="math-inline" data-math="NO_2^-" data-index-in-node="596"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mord mathnormal">N</span><span class="mord"><span class="mord mathnormal">O</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist"><span class=""><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span><span class=""><span class="sizing reset-size6 size3 mtight"><span class="mbin mtight">−</span></span></span></span><span class="vlist-s">​</span></span></span></span></span></span></span></span></span>. Díky vysoké koncentraci bakterií se snadněji snižují špičkové hodnoty zatížení amoniakem a dusitany. Biofiltrační médium Bio Beads je vhodné pro sladkou i mořskou vodu a zahradní jezírka a je opakovaně použitelné. Médium je bohaté na stopové prvky, které zlepšují metabolismus vodních organismů a urychlují jejich růst a vývoj biologické stavby těla.</p>
+
+<h3 data-path-to-node="4">Bio Beads zaručuje:</h3>
+<ul data-path-to-node="5">
+ 	<li>
+<p data-path-to-node="5,0,0"><b data-path-to-node="5,0,0" data-index-in-node="0">Garantovanou absenci</b> škodlivých látek</p>
+</li>
+ 	<li>
+<p data-path-to-node="5,1,0"><b data-path-to-node="5,1,0" data-index-in-node="0">Ideální řešení</b> pro odstraňování amoniaku, dusitanů a dusičnanů</p>
+</li>
+ 	<li>
+<p data-path-to-node="5,2,0"><b data-path-to-node="5,2,0" data-index-in-node="0">Stabilní hodnoty vody</b>, pH neutrální</p>
+</li>
+ 	<li>
+<p data-path-to-node="5,3,0"><b data-path-to-node="5,3,0" data-index-in-node="0">Snadný a rychlý</b> průtok vody</p>
+</li>
+ 	<li>
+<p data-path-to-node="5,4,0"><b data-path-to-node="5,4,0" data-index-in-node="0">Výrazné snížení spotřeby vody</b> v nádrži, prodlužuje životnost ekosystému</p>
+</li>
+ 	<li>
+<p data-path-to-node="5,5,0"><b data-path-to-node="5,5,0" data-index-in-node="0">Omyvatelnost a opakovanou použitelnost</b> (POZOR: vždy propírejte v akvarijní vodě)</p>
+</li>
+ 	<li>
+<p data-path-to-node="5,6,0"><b data-path-to-node="5,6,0" data-index-in-node="0">Vhodnost pro sladkou i mořskou vodu</b>, stejně jako pro jezírka</p>
+</li>
+</ul>
+<h3 data-path-to-node="6">Dávkování a použití</h3>
+<p data-path-to-node="7">Doporučená dávka je <b data-path-to-node="7" data-index-in-node="20">1 litr na 100 litrů vody</b>. Pokud chováte velmi náročné ryby, jako jsou například terčovci, doporučuje se zvýšit dávku alespoň o 50 %.</p>
+
+<blockquote data-path-to-node="8">
+<p data-path-to-node="8,0"><b data-path-to-node="8,0" data-index-in-node="0">Poznámka:</b> Před použitím médium dobře propláchněte pod tekoucí nebo akvarijní vodou.</p>
+</blockquote>
+</div>
+</div>]]></DESCRIPTION>
+    <URL><![CDATA[https://plnatlamka.cz/obchod/technika/filtracni-media/produkt-2/]]></URL>
+    <PRICE_VAT>378</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <EAN>5905204468487</EAN>
+    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/05/bio-beads-bacteria-house-1litr.jpg]]></IMGURL>
+    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Akvarijní technika | Akvarijní filtry]]></CATEGORYTEXT>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>67</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+      <DELIVERY_PRICE>65</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>90</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
+      <DELIVERY_PRICE>79</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>78</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
+      <DELIVERY_PRICE>109</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
+      <DELIVERY_PRICE>119</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <MANUFACTURER><![CDATA[Discus Hobby]]></MANUFACTURER>
+  </SHOPITEM>
+  <SHOPITEM>
     <ITEM_ID>620</ITEM_ID>
     <PRODUCTNAME><![CDATA[3D BIO Media 1 L]]></PRODUCTNAME>
     <PRODUCT><![CDATA[3D BIO Media 1 L]]></PRODUCT>
@@ -5376,90 +5460,6 @@ Výsledkem je <strong>čistá, průzračná voda</strong>, zdravé ryby a dlouh
     <DELIVERY_DATE>0</DELIVERY_DATE>
     <EAN>5905204468494</EAN>
     <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/05/3d-bio-media-bacteria-house-1litr.jpg]]></IMGURL>
-    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Akvarijní technika | Akvarijní filtry]]></CATEGORYTEXT>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>67</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-      <DELIVERY_PRICE>65</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>90</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
-      <DELIVERY_PRICE>79</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>78</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
-      <DELIVERY_PRICE>109</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
-      <DELIVERY_PRICE>119</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <MANUFACTURER><![CDATA[Discus Hobby]]></MANUFACTURER>
-  </SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>621</ITEM_ID>
-    <PRODUCTNAME><![CDATA[BIO keramické kuličky 1 L]]></PRODUCTNAME>
-    <PRODUCT><![CDATA[BIO keramické kuličky 1 L]]></PRODUCT>
-    <DESCRIPTION><![CDATA[<div class="container">
-<div id="model-response-message-contentr_5dd603db216263b3" class="markdown markdown-main-panel enable-updated-hr-color" dir="ltr" aria-live="polite" aria-busy="false">
-<h2 data-path-to-node="2">Bio Beads – Bacteria House</h2>
-<p data-path-to-node="3"><b data-path-to-node="3" data-index-in-node="0">Bio Beads – Bacteria House</b> je inovativní a patentované médium s dutým středem, které poskytuje hluboké anaerobní zóny pro denitrifikaci. Účinněji snižuje hladinu dusičnanů, dusitanů a amoniaku bez poškození životního prostředí. Skládá se z inertní keramiky ve tvaru perel. Jeho bezkonkurenční formát s velmi velkým specifickým povrchem poskytuje obrovskou strukturu pro zajištění optimální bakteriální kolonizace (aerobní i anaerobní) a zpomaluje ucpávání pórů (což umožňuje výrazně delší intervaly mezi čištěními). Dutá dutina vytváří rozdíl v koncentraci iontů, čímž aktivně absorbuje <span class="math-inline" data-math="NH_4^+" data-index-in-node="587"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mord mathnormal">N</span><span class="mord"><span class="mord mathnormal">H</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist"><span class=""><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">4</span></span></span><span class=""><span class="sizing reset-size6 size3 mtight"><span class="mbin mtight">+</span></span></span></span><span class="vlist-s">​</span></span></span></span></span></span></span></span></span> a <span class="math-inline" data-math="NO_2^-" data-index-in-node="596"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mord mathnormal">N</span><span class="mord"><span class="mord mathnormal">O</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist"><span class=""><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span><span class=""><span class="sizing reset-size6 size3 mtight"><span class="mbin mtight">−</span></span></span></span><span class="vlist-s">​</span></span></span></span></span></span></span></span></span>. Díky vysoké koncentraci bakterií se snadněji snižují špičkové hodnoty zatížení amoniakem a dusitany. Biofiltrační médium Bio Beads je vhodné pro sladkou i mořskou vodu a zahradní jezírka a je opakovaně použitelné. Médium je bohaté na stopové prvky, které zlepšují metabolismus vodních organismů a urychlují jejich růst a vývoj biologické stavby těla.</p>
-
-<h3 data-path-to-node="4">Bio Beads zaručuje:</h3>
-<ul data-path-to-node="5">
- 	<li>
-<p data-path-to-node="5,0,0"><b data-path-to-node="5,0,0" data-index-in-node="0">Garantovanou absenci</b> škodlivých látek</p>
-</li>
- 	<li>
-<p data-path-to-node="5,1,0"><b data-path-to-node="5,1,0" data-index-in-node="0">Ideální řešení</b> pro odstraňování amoniaku, dusitanů a dusičnanů</p>
-</li>
- 	<li>
-<p data-path-to-node="5,2,0"><b data-path-to-node="5,2,0" data-index-in-node="0">Stabilní hodnoty vody</b>, pH neutrální</p>
-</li>
- 	<li>
-<p data-path-to-node="5,3,0"><b data-path-to-node="5,3,0" data-index-in-node="0">Snadný a rychlý</b> průtok vody</p>
-</li>
- 	<li>
-<p data-path-to-node="5,4,0"><b data-path-to-node="5,4,0" data-index-in-node="0">Výrazné snížení spotřeby vody</b> v nádrži, prodlužuje životnost ekosystému</p>
-</li>
- 	<li>
-<p data-path-to-node="5,5,0"><b data-path-to-node="5,5,0" data-index-in-node="0">Omyvatelnost a opakovanou použitelnost</b> (POZOR: vždy propírejte v akvarijní vodě)</p>
-</li>
- 	<li>
-<p data-path-to-node="5,6,0"><b data-path-to-node="5,6,0" data-index-in-node="0">Vhodnost pro sladkou i mořskou vodu</b>, stejně jako pro jezírka</p>
-</li>
-</ul>
-<h3 data-path-to-node="6">Dávkování a použití</h3>
-<p data-path-to-node="7">Doporučená dávka je <b data-path-to-node="7" data-index-in-node="20">1 litr na 100 litrů vody</b>. Pokud chováte velmi náročné ryby, jako jsou například terčovci, doporučuje se zvýšit dávku alespoň o 50 %.</p>
-
-<blockquote data-path-to-node="8">
-<p data-path-to-node="8,0"><b data-path-to-node="8,0" data-index-in-node="0">Poznámka:</b> Před použitím médium dobře propláchněte pod tekoucí nebo akvarijní vodou.</p>
-</blockquote>
-</div>
-</div>]]></DESCRIPTION>
-    <URL><![CDATA[https://plnatlamka.cz/obchod/technika/filtracni-media/produkt-2/]]></URL>
-    <PRICE_VAT>378</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <EAN>5905204468487</EAN>
-    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/05/bio-beads-bacteria-house-1litr.jpg]]></IMGURL>
     <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Akvarijní technika | Akvarijní filtry]]></CATEGORYTEXT>
     <DELIVERY>
       <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
