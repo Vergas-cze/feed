@@ -1313,265 +1313,6 @@
     <MANUFACTURER><![CDATA[Aquael]]></MANUFACTURER>
   </SHOPITEM>
   <SHOPITEM>
-    <ITEM_ID>1993</ITEM_ID>
-    <PRODUCTNAME><![CDATA[AQUAEL Teploměr závěsný 10 mm]]></PRODUCTNAME>
-    <PRODUCT><![CDATA[AQUAEL Teploměr závěsný 10 mm]]></PRODUCT>
-    <DESCRIPTION><![CDATA[<p id="p-rc_91ae7a296ce51207-144" dir="ltr" data-path-to-node="8"><span data-path-to-node="8,0">Klasické přísavky u teploměrů časem tvrdnou a odlepují se od skla. <strong>Aquael teploměr závěsný 10 mm</strong> tento problém zcela řeší chytrým zahnutým horním koncem, kterým teploměr pevně zavěsíte přes okraj akvarijní stěny</span><span data-path-to-node="8,2">.</span></p>
-<p dir="ltr" data-path-to-node="9"><strong>Hlavní výhody závěsného teploměru Aquael:</strong></p>
-
-<ul>
- 	<li id="p-rc_91ae7a296ce51207-145" dir="ltr" data-path-to-node="10,0,0"><span data-path-to-node="10,0,0,0"><strong>Uchycení bez přísavek:</strong> Speciální háček z čirého skla bezpečně drží na stěně akvária o tloušťce skla až 10 mm</span><span data-path-to-node="10,0,0,2">, aniž by se časem uvolnil.</span></li>
- 	<li dir="ltr" data-path-to-node="10,1,0"><strong>Nenápadný a čistý design:</strong> Tenké celoskleněné provedení splývá se sklem nádrže a ideálně se hodí pro otevřená akvária, aquascaping a nano nádrže.</li>
- 	<li dir="ltr" data-path-to-node="10,2,0"><strong>Přesné a bezpečné měření:</strong> Teploměr neobsahuje rtuť (je plněn bezpečnou lihovou náplní) a nabízí přehlednou, dobře čitelnou stupnici ve stupních Celsia (0 až 40 °C).</li>
- 	<li dir="ltr" data-path-to-node="10,3,0"><strong>Odolnost: </strong>Skleněné tělo nepodléhá zmatnění ani stárnutí a snadno se čistí od případného povlaku řas.</li>
-</ul>
-<p dir="ltr" data-path-to-node="11"><strong>Použití:</strong> Teploměr jednoduše zavěste za zahnutý konec na boční nebo čelní sklo otevřeného akvária (bez krytu). Umístěte jej mimo přímý proud teplé vody z topítka, aby naměřená teplota odpovídala skutečné teplotě v celé nádrži.</p>
-<p dir="ltr" data-path-to-node="12"><strong>Parametry balení:</strong></p>
-
-<ul>
- 	<li id="p-rc_91ae7a296ce51207-146" dir="ltr" data-path-to-node="13,0,0"><span data-path-to-node="13,0,0,0"><strong>Maximální tloušťka skla:</strong> 10 mm</span></li>
- 	<li dir="ltr" data-path-to-node="13,1,0"><strong>Materiál:</strong> čiré sklo (náplň bez rtuti)</li>
- 	<li dir="ltr" data-path-to-node="13,2,0"><strong>Rozsah měření: </strong>0–40 °C</li>
- 	<li id="p-rc_91ae7a296ce51207-147" dir="ltr" data-path-to-node="13,3,0"><span data-path-to-node="13,3,0,0"><strong>Výrobce:</strong> Aquael (Polsko)</span></li>
-</ul>]]></DESCRIPTION>
-    <URL><![CDATA[https://plnatlamka.cz/obchod/prislusenstvi/teplomery/aquael-teplomer-zavesny-10-mm/]]></URL>
-    <PRICE_VAT>47</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <EAN>5905546209823</EAN>
-    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/11/Aquael-teplomer-zavesny-10-mm-skleneny-akvarijni-teplomer.jpeg]]></IMGURL>
-    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvaristické potřeby]]></CATEGORYTEXT>
-    <PARAM>
-      <PARAM_NAME><![CDATA[pro-tloustku-skla]]></PARAM_NAME>
-      <VAL><![CDATA[Do 10 mm]]></VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME><![CDATA[typ-teplomeru]]></PARAM_NAME>
-      <VAL><![CDATA[Skleněný kapalinový (bez rtuti)]]></VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME><![CDATA[rozsah-mereni]]></PARAM_NAME>
-      <VAL><![CDATA[0–40 °C]]></VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME><![CDATA[vhodne-pro]]></PARAM_NAME>
-      <VAL><![CDATA[Otevřená akvária | Aquascaping | Sladkovodní i mořská akvária]]></VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME><![CDATA[zeme-puvodu]]></PARAM_NAME>
-      <VAL><![CDATA[Polsko]]></VAL>
-    </PARAM>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>67</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-      <DELIVERY_PRICE>65</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>90</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
-      <DELIVERY_PRICE>79</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>78</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
-      <DELIVERY_PRICE>109</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
-      <DELIVERY_PRICE>119</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <MANUFACTURER><![CDATA[Aquael]]></MANUFACTURER>
-  </SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>1994</ITEM_ID>
-    <PRODUCTNAME><![CDATA[JBL Třecí kužel DisCon]]></PRODUCTNAME>
-    <PRODUCT><![CDATA[JBL Třecí kužel DisCon]]></PRODUCT>
-    <DESCRIPTION><![CDATA[<p dir="ltr" data-path-to-node="8">Chovné páry terčovců (<i data-path-to-node="8" data-index-in-node="22">Symphysodon</i>) a skalár (<i data-path-to-node="8" data-index-in-node="45">Pterophyllum</i>) vyhledávají pro kladení jiker šikmé, pevné a mírně drsné plochy. <strong>JBL Třecí kužel DisCon</strong> poskytuje ideální úhel sklonu a texturu povrchu, které chovné ryby přirozeně stimulují ke tření a usnadňují následnou péči o snůšku.</p>
-<p dir="ltr" data-path-to-node="9"><strong>Hlavní výhody třecího kužele JBL DisCon:</strong></p>
-
-<ul>
- 	<li dir="ltr" data-path-to-node="10,0,0"><strong>Ideální struktura povrchu:</strong> Pískovaný (zdrsněný) povrch zabraňuje sklouzávání nakladených jiker a poskytuje pevný bod pro přichycení čerstvě vykuleného potěru.</li>
- 	<li dir="ltr" data-path-to-node="10,1,0"><strong>Nerozbitný a bezpečný materiál:</strong> Na rozdíl od klasických pálených hliněných kuželů se při manipulaci v akváriu nerozbije, neovlivňuje chemismus vody a velmi snadno se dezinfikuje.</li>
- 	<li dir="ltr" data-path-to-node="10,2,0"><strong>Perfektní viditelnost jiker: </strong>Tmavě hnědý / terakotový odstín umožňuje chovateli okamžitě kontrolovat oplozenost jiker a případně včas odstranit zaplísněné kusy.</li>
- 	<li dir="ltr" data-path-to-node="10,3,0"><strong>Vysoká stabilita:</strong> Široká základna zajišťuje, že kužel pevně stojí na dně vytíračky i při prudších pohybech rodičů při ovívání snůšky.</li>
-</ul>
-<p dir="ltr" data-path-to-node="11"><strong>Použití a údržba:</strong> Kužel před vložením do vytírací nádrže opláchněte teplou vodou. Umístěte jej na klidné místo v akváriu s mírným prouděním vody. Po odchovu lze povrch jednoduše očistit kartáčkem a vydezinfikovat.</p>
-<p dir="ltr" data-path-to-node="12"><strong>Parametry balení:</strong></p>
-
-<ul>
- 	<li dir="ltr" data-path-to-node="13,0,0"><strong>Rozměry:</strong> výška cca 25 cm, průměr základny cca 11,5 cm</li>
- 	<li dir="ltr" data-path-to-node="13,1,0"><strong>Materiál:</strong> nerozbitný potravinářský plast (terakotový vzhled)</li>
- 	<li id="p-rc_fe8c1332bcf5965e-135" dir="ltr" data-path-to-node="13,2,0"><span data-path-to-node="13,2,0,0"><strong>Výrobce:</strong> JBL (Německo)</span></li>
-</ul>]]></DESCRIPTION>
-    <URL><![CDATA[https://plnatlamka.cz/obchod/prislusenstvi/jbl-treci-kuzel-discon/]]></URL>
-    <PRICE_VAT>222</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <EAN>4014162613660</EAN>
-    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/11/JBL-Treci-kuzel-DisCon-pro-odchov-tercovcu-a-skalar-v-akvariu.jpeg]]></IMGURL>
-    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvaristické potřeby]]></CATEGORYTEXT>
-    <PARAM>
-      <PARAM_NAME><![CDATA[vyska]]></PARAM_NAME>
-      <VAL><![CDATA[25 cm]]></VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME><![CDATA[prumer-zakladny]]></PARAM_NAME>
-      <VAL><![CDATA[11,5 cm]]></VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME><![CDATA[material]]></PARAM_NAME>
-      <VAL><![CDATA[Nerozbitný plast (zdrsněný povrch)]]></VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME><![CDATA[vhodne-pro]]></PARAM_NAME>
-      <VAL><![CDATA[Terčovci (Symphysodon) | Skalára amazonská (Pterophyllum) | Jiné cichlidy]]></VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME><![CDATA[zeme-puvodu]]></PARAM_NAME>
-      <VAL><![CDATA[Německo]]></VAL>
-    </PARAM>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>67</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-      <DELIVERY_PRICE>65</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>90</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
-      <DELIVERY_PRICE>79</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>78</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
-      <DELIVERY_PRICE>109</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
-      <DELIVERY_PRICE>119</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <MANUFACTURER><![CDATA[JBL]]></MANUFACTURER>
-  </SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>1989</ITEM_ID>
-    <PRODUCTNAME><![CDATA[DENNERLE PowerTabs 30 tablet]]></PRODUCTNAME>
-    <PRODUCT><![CDATA[DENNERLE PowerTabs 30 tablet]]></PRODUCT>
-    <DESCRIPTION><![CDATA[<p dir="ltr" data-path-to-node="8"><strong>POZOR PRODUKT MÁ DATUM SPOTŘEBY LEDEN 2027</strong></p>
-<p dir="ltr" data-path-to-node="8">Ve starších, dlouhodobě zaběhlých akváriích se zásoba živin v substrátu postupně vyčerpá a rostliny se silným kořenovým systémem začnou chřadnout. <b data-path-to-node="8" data-index-in-node="147">Dennerle PowerTabs</b> dodávají kořenům nejen okamžitou zásobu železa, manganu a dalších stopových prvků, ale díky přírodnímu jílu také obnovují schopnost dna vázat a postupně uvolňovat živiny.</p>
-<p dir="ltr" data-path-to-node="9"><strong>Hlavní výhody tablet Dennerle PowerTabs:</strong></p>
-
-<ul>
- 	<li dir="ltr" data-path-to-node="10,0,0"><strong>Přírodní jílový základ:</strong> Jílové minerály fungují jako přirozený zásobník živin – brání jejich rychlému vyplavení do vody a postupně je předávají kořenům.</li>
- 	<li dir="ltr" data-path-to-node="10,1,0"><strong>Syté zbarvení a silné kořeny:</strong> Vysoký podíl dostupného železa a stopových prvků podporuje zdravý růst nových listů a sytou zeleň bez příznaků nedostatku živin.</li>
- 	<li dir="ltr" data-path-to-node="10,2,0"><strong>Bez dusičnanů a fosforečnanů:</strong> Nezatěžují vodu a nepodporují bujení řas. Bezpečné pro všechny ryby, krevety, plže i filtrační bakterie.</li>
- 	<li dir="ltr" data-path-to-node="10,3,0"><strong>Ideální pro silně kořenící rostliny:</strong> Perfektní volba pro druhy jako <i data-path-to-node="10,3,0" data-index-in-node="68">Echinodorus</i>, <i data-path-to-node="10,3,0" data-index-in-node="81">Cryptocoryne</i>, <i data-path-to-node="10,3,0" data-index-in-node="95">Vallisneria</i>, <i data-path-to-node="10,3,0" data-index-in-node="108">Aponogeton</i> nebo <i data-path-to-node="10,3,0" data-index-in-node="124">Sagittaria</i>.</li>
-</ul>
-<p dir="ltr" data-path-to-node="11"><strong>Dávkování a použití:</strong> Zatlačte tabletu pinzetou nebo prsty hluboko do substrátu (ideálně 3–5 cm) přímo do kořenové zóny rostliny.</p>
-
-<ul>
- 	<li dir="ltr" data-path-to-node="12,0,0"><strong>Menší rostliny a trsy:</strong> 1 tableta ke kořenům.</li>
- 	<li dir="ltr" data-path-to-node="12,1,0"><strong>Velké solitérní rostliny (např. vzrostlé echinodory):</strong> 2 tablety rovnoměrně kolem rostliny.</li>
- 	<li dir="ltr" data-path-to-node="12,2,0"><strong>Obnova účinku:</strong> Podle velikosti a náročnosti rostlin opakujte aplikaci každých 6 až 12 měsíců.</li>
-</ul>
-<p dir="ltr" data-path-to-node="13"><strong>Parametry balení:</strong></p>
-
-<ul>
- 	<li id="p-rc_594bb7e55f515c32-195" dir="ltr" data-path-to-node="14,0,0"><span data-path-to-node="14,0,0,0"><strong>Obsah balení:</strong> 30 ks tablet</span></li>
- 	<li id="p-rc_594bb7e55f515c32-196" dir="ltr" data-path-to-node="14,1,0"><span data-path-to-node="14,1,0,0"><strong>Výrobce:</strong> Dennerle (Německo)</span></li>
-</ul>]]></DESCRIPTION>
-    <URL><![CDATA[https://plnatlamka.cz/obchod/pece-o-vodu/hnojivo-pro-akvarijni-rostilny/dennerle-powertabs-30-tablet/]]></URL>
-    <PRICE_VAT>287</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <EAN>4001615044775</EAN>
-    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/11/Dennerle-PowerTabs-30-tablet-korenove-hnojivo-do-substratu.jpeg]]></IMGURL>
-    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvarijní rostliny]]></CATEGORYTEXT>
-    <PARAM>
-      <PARAM_NAME><![CDATA[zaklad-slozeni]]></PARAM_NAME>
-      <VAL><![CDATA[Přírodní jílové minerály | Železo | Stopové prvky]]></VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME><![CDATA[doba-ucinku]]></PARAM_NAME>
-      <VAL><![CDATA[6–12 měsíců]]></VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME><![CDATA[bez-dusicnanu-a-fosforecnanu]]></PARAM_NAME>
-      <VAL><![CDATA[Ano]]></VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME><![CDATA[bezpecne-pro-krevety]]></PARAM_NAME>
-      <VAL><![CDATA[Ano]]></VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME><![CDATA[zeme-puvodu]]></PARAM_NAME>
-      <VAL><![CDATA[Německo]]></VAL>
-    </PARAM>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>67</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-      <DELIVERY_PRICE>65</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>90</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
-      <DELIVERY_PRICE>79</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>78</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
-      <DELIVERY_PRICE>109</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
-      <DELIVERY_PRICE>119</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <MANUFACTURER><![CDATA[DENNERLE]]></MANUFACTURER>
-  </SHOPITEM>
-  <SHOPITEM>
     <ITEM_ID>1990</ITEM_ID>
     <PRODUCTNAME><![CDATA[HOBBY Nalepovací teploměr]]></PRODUCTNAME>
     <PRODUCT><![CDATA[HOBBY Nalepovací teploměr]]></PRODUCT>
@@ -1831,6 +1572,265 @@
       <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
     </DELIVERY>
     <MANUFACTURER><![CDATA[Hobby / Dohse Aquaristik]]></MANUFACTURER>
+  </SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>1993</ITEM_ID>
+    <PRODUCTNAME><![CDATA[AQUAEL Teploměr závěsný 10 mm]]></PRODUCTNAME>
+    <PRODUCT><![CDATA[AQUAEL Teploměr závěsný 10 mm]]></PRODUCT>
+    <DESCRIPTION><![CDATA[<p id="p-rc_91ae7a296ce51207-144" dir="ltr" data-path-to-node="8"><span data-path-to-node="8,0">Klasické přísavky u teploměrů časem tvrdnou a odlepují se od skla. <strong>Aquael teploměr závěsný 10 mm</strong> tento problém zcela řeší chytrým zahnutým horním koncem, kterým teploměr pevně zavěsíte přes okraj akvarijní stěny</span><span data-path-to-node="8,2">.</span></p>
+<p dir="ltr" data-path-to-node="9"><strong>Hlavní výhody závěsného teploměru Aquael:</strong></p>
+
+<ul>
+ 	<li id="p-rc_91ae7a296ce51207-145" dir="ltr" data-path-to-node="10,0,0"><span data-path-to-node="10,0,0,0"><strong>Uchycení bez přísavek:</strong> Speciální háček z čirého skla bezpečně drží na stěně akvária o tloušťce skla až 10 mm</span><span data-path-to-node="10,0,0,2">, aniž by se časem uvolnil.</span></li>
+ 	<li dir="ltr" data-path-to-node="10,1,0"><strong>Nenápadný a čistý design:</strong> Tenké celoskleněné provedení splývá se sklem nádrže a ideálně se hodí pro otevřená akvária, aquascaping a nano nádrže.</li>
+ 	<li dir="ltr" data-path-to-node="10,2,0"><strong>Přesné a bezpečné měření:</strong> Teploměr neobsahuje rtuť (je plněn bezpečnou lihovou náplní) a nabízí přehlednou, dobře čitelnou stupnici ve stupních Celsia (0 až 40 °C).</li>
+ 	<li dir="ltr" data-path-to-node="10,3,0"><strong>Odolnost: </strong>Skleněné tělo nepodléhá zmatnění ani stárnutí a snadno se čistí od případného povlaku řas.</li>
+</ul>
+<p dir="ltr" data-path-to-node="11"><strong>Použití:</strong> Teploměr jednoduše zavěste za zahnutý konec na boční nebo čelní sklo otevřeného akvária (bez krytu). Umístěte jej mimo přímý proud teplé vody z topítka, aby naměřená teplota odpovídala skutečné teplotě v celé nádrži.</p>
+<p dir="ltr" data-path-to-node="12"><strong>Parametry balení:</strong></p>
+
+<ul>
+ 	<li id="p-rc_91ae7a296ce51207-146" dir="ltr" data-path-to-node="13,0,0"><span data-path-to-node="13,0,0,0"><strong>Maximální tloušťka skla:</strong> 10 mm</span></li>
+ 	<li dir="ltr" data-path-to-node="13,1,0"><strong>Materiál:</strong> čiré sklo (náplň bez rtuti)</li>
+ 	<li dir="ltr" data-path-to-node="13,2,0"><strong>Rozsah měření: </strong>0–40 °C</li>
+ 	<li id="p-rc_91ae7a296ce51207-147" dir="ltr" data-path-to-node="13,3,0"><span data-path-to-node="13,3,0,0"><strong>Výrobce:</strong> Aquael (Polsko)</span></li>
+</ul>]]></DESCRIPTION>
+    <URL><![CDATA[https://plnatlamka.cz/obchod/prislusenstvi/teplomery/aquael-teplomer-zavesny-10-mm/]]></URL>
+    <PRICE_VAT>47</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <EAN>5905546209823</EAN>
+    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/11/Aquael-teplomer-zavesny-10-mm-skleneny-akvarijni-teplomer.jpeg]]></IMGURL>
+    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvaristické potřeby]]></CATEGORYTEXT>
+    <PARAM>
+      <PARAM_NAME><![CDATA[pro-tloustku-skla]]></PARAM_NAME>
+      <VAL><![CDATA[Do 10 mm]]></VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME><![CDATA[typ-teplomeru]]></PARAM_NAME>
+      <VAL><![CDATA[Skleněný kapalinový (bez rtuti)]]></VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME><![CDATA[rozsah-mereni]]></PARAM_NAME>
+      <VAL><![CDATA[0–40 °C]]></VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME><![CDATA[vhodne-pro]]></PARAM_NAME>
+      <VAL><![CDATA[Otevřená akvária | Aquascaping | Sladkovodní i mořská akvária]]></VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME><![CDATA[zeme-puvodu]]></PARAM_NAME>
+      <VAL><![CDATA[Polsko]]></VAL>
+    </PARAM>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>67</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+      <DELIVERY_PRICE>65</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>90</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
+      <DELIVERY_PRICE>79</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>78</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
+      <DELIVERY_PRICE>109</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
+      <DELIVERY_PRICE>119</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <MANUFACTURER><![CDATA[Aquael]]></MANUFACTURER>
+  </SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>1994</ITEM_ID>
+    <PRODUCTNAME><![CDATA[JBL Třecí kužel DisCon]]></PRODUCTNAME>
+    <PRODUCT><![CDATA[JBL Třecí kužel DisCon]]></PRODUCT>
+    <DESCRIPTION><![CDATA[<p dir="ltr" data-path-to-node="8">Chovné páry terčovců (<i data-path-to-node="8" data-index-in-node="22">Symphysodon</i>) a skalár (<i data-path-to-node="8" data-index-in-node="45">Pterophyllum</i>) vyhledávají pro kladení jiker šikmé, pevné a mírně drsné plochy. <strong>JBL Třecí kužel DisCon</strong> poskytuje ideální úhel sklonu a texturu povrchu, které chovné ryby přirozeně stimulují ke tření a usnadňují následnou péči o snůšku.</p>
+<p dir="ltr" data-path-to-node="9"><strong>Hlavní výhody třecího kužele JBL DisCon:</strong></p>
+
+<ul>
+ 	<li dir="ltr" data-path-to-node="10,0,0"><strong>Ideální struktura povrchu:</strong> Pískovaný (zdrsněný) povrch zabraňuje sklouzávání nakladených jiker a poskytuje pevný bod pro přichycení čerstvě vykuleného potěru.</li>
+ 	<li dir="ltr" data-path-to-node="10,1,0"><strong>Nerozbitný a bezpečný materiál:</strong> Na rozdíl od klasických pálených hliněných kuželů se při manipulaci v akváriu nerozbije, neovlivňuje chemismus vody a velmi snadno se dezinfikuje.</li>
+ 	<li dir="ltr" data-path-to-node="10,2,0"><strong>Perfektní viditelnost jiker: </strong>Tmavě hnědý / terakotový odstín umožňuje chovateli okamžitě kontrolovat oplozenost jiker a případně včas odstranit zaplísněné kusy.</li>
+ 	<li dir="ltr" data-path-to-node="10,3,0"><strong>Vysoká stabilita:</strong> Široká základna zajišťuje, že kužel pevně stojí na dně vytíračky i při prudších pohybech rodičů při ovívání snůšky.</li>
+</ul>
+<p dir="ltr" data-path-to-node="11"><strong>Použití a údržba:</strong> Kužel před vložením do vytírací nádrže opláchněte teplou vodou. Umístěte jej na klidné místo v akváriu s mírným prouděním vody. Po odchovu lze povrch jednoduše očistit kartáčkem a vydezinfikovat.</p>
+<p dir="ltr" data-path-to-node="12"><strong>Parametry balení:</strong></p>
+
+<ul>
+ 	<li dir="ltr" data-path-to-node="13,0,0"><strong>Rozměry:</strong> výška cca 25 cm, průměr základny cca 11,5 cm</li>
+ 	<li dir="ltr" data-path-to-node="13,1,0"><strong>Materiál:</strong> nerozbitný potravinářský plast (terakotový vzhled)</li>
+ 	<li id="p-rc_fe8c1332bcf5965e-135" dir="ltr" data-path-to-node="13,2,0"><span data-path-to-node="13,2,0,0"><strong>Výrobce:</strong> JBL (Německo)</span></li>
+</ul>]]></DESCRIPTION>
+    <URL><![CDATA[https://plnatlamka.cz/obchod/prislusenstvi/jbl-treci-kuzel-discon/]]></URL>
+    <PRICE_VAT>222</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <EAN>4014162613660</EAN>
+    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/11/JBL-Treci-kuzel-DisCon-pro-odchov-tercovcu-a-skalar-v-akvariu.jpeg]]></IMGURL>
+    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvaristické potřeby]]></CATEGORYTEXT>
+    <PARAM>
+      <PARAM_NAME><![CDATA[vyska]]></PARAM_NAME>
+      <VAL><![CDATA[25 cm]]></VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME><![CDATA[prumer-zakladny]]></PARAM_NAME>
+      <VAL><![CDATA[11,5 cm]]></VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME><![CDATA[material]]></PARAM_NAME>
+      <VAL><![CDATA[Nerozbitný plast (zdrsněný povrch)]]></VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME><![CDATA[vhodne-pro]]></PARAM_NAME>
+      <VAL><![CDATA[Terčovci (Symphysodon) | Skalára amazonská (Pterophyllum) | Jiné cichlidy]]></VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME><![CDATA[zeme-puvodu]]></PARAM_NAME>
+      <VAL><![CDATA[Německo]]></VAL>
+    </PARAM>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>67</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+      <DELIVERY_PRICE>65</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>90</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
+      <DELIVERY_PRICE>79</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>78</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
+      <DELIVERY_PRICE>109</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
+      <DELIVERY_PRICE>119</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <MANUFACTURER><![CDATA[JBL]]></MANUFACTURER>
+  </SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>1989</ITEM_ID>
+    <PRODUCTNAME><![CDATA[DENNERLE PowerTabs 30 tablet]]></PRODUCTNAME>
+    <PRODUCT><![CDATA[DENNERLE PowerTabs 30 tablet]]></PRODUCT>
+    <DESCRIPTION><![CDATA[<p dir="ltr" data-path-to-node="8"><strong>POZOR PRODUKT MÁ DATUM SPOTŘEBY LEDEN 2027</strong></p>
+<p dir="ltr" data-path-to-node="8">Ve starších, dlouhodobě zaběhlých akváriích se zásoba živin v substrátu postupně vyčerpá a rostliny se silným kořenovým systémem začnou chřadnout. <b data-path-to-node="8" data-index-in-node="147">Dennerle PowerTabs</b> dodávají kořenům nejen okamžitou zásobu železa, manganu a dalších stopových prvků, ale díky přírodnímu jílu také obnovují schopnost dna vázat a postupně uvolňovat živiny.</p>
+<p dir="ltr" data-path-to-node="9"><strong>Hlavní výhody tablet Dennerle PowerTabs:</strong></p>
+
+<ul>
+ 	<li dir="ltr" data-path-to-node="10,0,0"><strong>Přírodní jílový základ:</strong> Jílové minerály fungují jako přirozený zásobník živin – brání jejich rychlému vyplavení do vody a postupně je předávají kořenům.</li>
+ 	<li dir="ltr" data-path-to-node="10,1,0"><strong>Syté zbarvení a silné kořeny:</strong> Vysoký podíl dostupného železa a stopových prvků podporuje zdravý růst nových listů a sytou zeleň bez příznaků nedostatku živin.</li>
+ 	<li dir="ltr" data-path-to-node="10,2,0"><strong>Bez dusičnanů a fosforečnanů:</strong> Nezatěžují vodu a nepodporují bujení řas. Bezpečné pro všechny ryby, krevety, plže i filtrační bakterie.</li>
+ 	<li dir="ltr" data-path-to-node="10,3,0"><strong>Ideální pro silně kořenící rostliny:</strong> Perfektní volba pro druhy jako <i data-path-to-node="10,3,0" data-index-in-node="68">Echinodorus</i>, <i data-path-to-node="10,3,0" data-index-in-node="81">Cryptocoryne</i>, <i data-path-to-node="10,3,0" data-index-in-node="95">Vallisneria</i>, <i data-path-to-node="10,3,0" data-index-in-node="108">Aponogeton</i> nebo <i data-path-to-node="10,3,0" data-index-in-node="124">Sagittaria</i>.</li>
+</ul>
+<p dir="ltr" data-path-to-node="11"><strong>Dávkování a použití:</strong> Zatlačte tabletu pinzetou nebo prsty hluboko do substrátu (ideálně 3–5 cm) přímo do kořenové zóny rostliny.</p>
+
+<ul>
+ 	<li dir="ltr" data-path-to-node="12,0,0"><strong>Menší rostliny a trsy:</strong> 1 tableta ke kořenům.</li>
+ 	<li dir="ltr" data-path-to-node="12,1,0"><strong>Velké solitérní rostliny (např. vzrostlé echinodory):</strong> 2 tablety rovnoměrně kolem rostliny.</li>
+ 	<li dir="ltr" data-path-to-node="12,2,0"><strong>Obnova účinku:</strong> Podle velikosti a náročnosti rostlin opakujte aplikaci každých 6 až 12 měsíců.</li>
+</ul>
+<p dir="ltr" data-path-to-node="13"><strong>Parametry balení:</strong></p>
+
+<ul>
+ 	<li id="p-rc_594bb7e55f515c32-195" dir="ltr" data-path-to-node="14,0,0"><span data-path-to-node="14,0,0,0"><strong>Obsah balení:</strong> 30 ks tablet</span></li>
+ 	<li id="p-rc_594bb7e55f515c32-196" dir="ltr" data-path-to-node="14,1,0"><span data-path-to-node="14,1,0,0"><strong>Výrobce:</strong> Dennerle (Německo)</span></li>
+</ul>]]></DESCRIPTION>
+    <URL><![CDATA[https://plnatlamka.cz/obchod/pece-o-vodu/hnojivo-pro-akvarijni-rostilny/dennerle-powertabs-30-tablet/]]></URL>
+    <PRICE_VAT>287</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <EAN>4001615044775</EAN>
+    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/11/Dennerle-PowerTabs-30-tablet-korenove-hnojivo-do-substratu.jpeg]]></IMGURL>
+    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvarijní rostliny]]></CATEGORYTEXT>
+    <PARAM>
+      <PARAM_NAME><![CDATA[zaklad-slozeni]]></PARAM_NAME>
+      <VAL><![CDATA[Přírodní jílové minerály | Železo | Stopové prvky]]></VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME><![CDATA[doba-ucinku]]></PARAM_NAME>
+      <VAL><![CDATA[6–12 měsíců]]></VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME><![CDATA[bez-dusicnanu-a-fosforecnanu]]></PARAM_NAME>
+      <VAL><![CDATA[Ano]]></VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME><![CDATA[bezpecne-pro-krevety]]></PARAM_NAME>
+      <VAL><![CDATA[Ano]]></VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME><![CDATA[zeme-puvodu]]></PARAM_NAME>
+      <VAL><![CDATA[Německo]]></VAL>
+    </PARAM>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>67</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+      <DELIVERY_PRICE>65</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>90</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
+      <DELIVERY_PRICE>79</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>78</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
+      <DELIVERY_PRICE>109</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
+      <DELIVERY_PRICE>119</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <MANUFACTURER><![CDATA[DENNERLE]]></MANUFACTURER>
   </SHOPITEM>
   <SHOPITEM>
     <ITEM_ID>1044</ITEM_ID>
@@ -2642,141 +2642,6 @@
     <MANUFACTURER><![CDATA[JBL]]></MANUFACTURER>
   </SHOPITEM>
   <SHOPITEM>
-    <ITEM_ID>1068</ITEM_ID>
-    <PRODUCTNAME><![CDATA[JBL Dvojitý kartáč na hadice Cleany 160 cm]]></PRODUCTNAME>
-    <PRODUCT><![CDATA[JBL Dvojitý kartáč na hadice Cleany 160 cm]]></PRODUCT>
-    <DESCRIPTION><![CDATA[<p data-path-to-node="4"><b data-path-to-node="4" data-index-in-node="0">JBL Cleany</b> je oboustranný čistící kartáč na ohebné ocelové spirále o délce 160 cm, určený pro důkladné a snadné odstraňování řas a nečistot z vnitřku akvarijních hadic.</p>
-
-<h3 data-path-to-node="5">Hlavní vlastnosti a výhody</h3>
-<ul data-path-to-node="6">
- 	<li>
-<p data-path-to-node="6,0,0"><b data-path-to-node="6,0,0" data-index-in-node="0">Obnova výkonu filtru až o 30 %:</b> Zanesené a zařasené hadice výrazně brzdí průtok vody. Pravidelným čištěním předejdete ztrátám výkonu a udržíte biologickou rovnováhu v akváriu.</p>
-</li>
- 	<li>
-<p data-path-to-node="6,1,0"><b data-path-to-node="6,1,0" data-index-in-node="0">Oboustranné provedení:</b> Kartáče na obou koncích spirály mají různé průměry, díky čemuž je nástroj vhodný pro všechny běžné hadice s vnitřním průměrem 12 až 30 mm.</p>
-</li>
- 	<li>
-<p data-path-to-node="6,2,0"><b data-path-to-node="6,2,0" data-index-in-node="0">Dlouhá a flexibilní spirála:</b> Ocelová struna o délce 160 cm je dostatečně pružná a pevná, aby snadno prošla i zakřivenými a dlouhými hadicemi.</p>
-</li>
- 	<li>
-<p data-path-to-node="6,3,0"><b data-path-to-node="6,3,0" data-index-in-node="0">Univerzální kompatibilita:</b> Perfektní pro čištění hadic vnějších filtrů (včetně všech modelů JBL), čerpadel a dalších akvarijních rozvodů.</p>
-</li>
-</ul>
-<h3 data-path-to-node="7">Obsah balení</h3>
-<ul data-path-to-node="8">
- 	<li>
-<p data-path-to-node="8,0,0">1× ocelová pružná spirála (160 cm) s malým a velkým čisticím kartáčem na koncích</p>
-</li>
-</ul>]]></DESCRIPTION>
-    <URL><![CDATA[https://plnatlamka.cz/obchod/prislusenstvi/cistci-kartace/jbl-dvojity-kartac-na-hadice-cleany-160-cm/]]></URL>
-    <PRICE_VAT>200</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <EAN>4014162613615</EAN>
-    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/ProductDetailZoom-10.jpg]]></IMGURL>
-    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvaristické potřeby]]></CATEGORYTEXT>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>67</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-      <DELIVERY_PRICE>65</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>90</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
-      <DELIVERY_PRICE>79</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>78</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
-      <DELIVERY_PRICE>109</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
-      <DELIVERY_PRICE>119</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <MANUFACTURER><![CDATA[JBL]]></MANUFACTURER>
-  </SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>1072</ITEM_ID>
-    <PRODUCTNAME><![CDATA[JBL Síťka na ryby 25 cm hrubá]]></PRODUCTNAME>
-    <PRODUCT><![CDATA[JBL Síťka na ryby 25 cm hrubá]]></PRODUCT>
-    <DESCRIPTION><![CDATA[<div class="n6owBd awi2gc" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-hveid="CAAICRAA" data-complete="true" data-processed="true" aria-owns="action-menu-parent-container" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 12px 0px 16px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);">
-<p data-path-to-node="4">Prémiový akvarijní podběrák <b data-path-to-node="4" data-index-in-node="28">JBL Síťka na ryby (25 cm, hrubá)</b> je navržen pro rychlý, bezpečný a šetrný odchyt akvarijních ryb ve sladkovodních i mořských akváriích.</p>
-
-<h3 data-path-to-node="5">Hlavní přednosti produktu</h3>
-<ul data-path-to-node="6">
- 	<li>
-<p data-path-to-node="6,0,0"><b data-path-to-node="6,0,0" data-index-in-node="0">Snadnější odchyt bez stresu:</b> Černá barva síťoviny je pro ryby ve vodě hůře viditelná než klasické bílé síťky. Ryby zbytečně neplaší a odchyt je výrazně rychlejší.</p>
-</li>
- 	<li>
-<p data-path-to-node="6,1,0"><b data-path-to-node="6,1,0" data-index-in-node="0">Minimální odpor vody:</b> Hrubší struktura síťoviny se širšími oky klade při pohybu ve vodě minimální odpor. Umožňuje tak bleskurychlé manévrování, které oceníte především při odchytu větších nebo hbitých ryb.</p>
-</li>
- 	<li>
-<p data-path-to-node="6,2,0"><b data-path-to-node="6,2,0" data-index-in-node="0">Bezpečná a odolná konstrukce:</b> Rukojeť i rám tvoří pevné kovové jádro potažené ochranným plastem. Ten zabraňuje korozi kovu a zároveň chráni ryby před poškrábáním sliznice či poškozením ploutví.</p>
-</li>
- 	<li>
-<p data-path-to-node="6,3,0"><b data-path-to-node="6,3,0" data-index-in-node="0">Univerzální použití:</b> Ideální pro sladkovodní i mořská akvária všech velikostí.</p>
-</li>
-</ul>
-</div>]]></DESCRIPTION>
-    <URL><![CDATA[https://plnatlamka.cz/obchod/prislusenstvi/akvarijni-sitky/jbl-sitka-na-ryby-25-cm-hruba/]]></URL>
-    <PRICE_VAT>123</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <EAN>4014162610386</EAN>
-    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/ProductDetail.jpg]]></IMGURL>
-    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvaristické potřeby]]></CATEGORYTEXT>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>67</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-      <DELIVERY_PRICE>65</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>90</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
-      <DELIVERY_PRICE>79</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>78</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
-      <DELIVERY_PRICE>109</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
-      <DELIVERY_PRICE>119</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
-    </DELIVERY>
-  </SHOPITEM>
-  <SHOPITEM>
     <ITEM_ID>1074</ITEM_ID>
     <PRODUCTNAME><![CDATA[JBL Síťka na ryby 10 cm hrubá]]></PRODUCTNAME>
     <PRODUCT><![CDATA[JBL Síťka na ryby 10 cm hrubá]]></PRODUCT>
@@ -2974,6 +2839,141 @@
       <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
     </DELIVERY>
     <MANUFACTURER><![CDATA[JBL]]></MANUFACTURER>
+  </SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>1068</ITEM_ID>
+    <PRODUCTNAME><![CDATA[JBL Dvojitý kartáč na hadice Cleany 160 cm]]></PRODUCTNAME>
+    <PRODUCT><![CDATA[JBL Dvojitý kartáč na hadice Cleany 160 cm]]></PRODUCT>
+    <DESCRIPTION><![CDATA[<p data-path-to-node="4"><b data-path-to-node="4" data-index-in-node="0">JBL Cleany</b> je oboustranný čistící kartáč na ohebné ocelové spirále o délce 160 cm, určený pro důkladné a snadné odstraňování řas a nečistot z vnitřku akvarijních hadic.</p>
+
+<h3 data-path-to-node="5">Hlavní vlastnosti a výhody</h3>
+<ul data-path-to-node="6">
+ 	<li>
+<p data-path-to-node="6,0,0"><b data-path-to-node="6,0,0" data-index-in-node="0">Obnova výkonu filtru až o 30 %:</b> Zanesené a zařasené hadice výrazně brzdí průtok vody. Pravidelným čištěním předejdete ztrátám výkonu a udržíte biologickou rovnováhu v akváriu.</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,1,0"><b data-path-to-node="6,1,0" data-index-in-node="0">Oboustranné provedení:</b> Kartáče na obou koncích spirály mají různé průměry, díky čemuž je nástroj vhodný pro všechny běžné hadice s vnitřním průměrem 12 až 30 mm.</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,2,0"><b data-path-to-node="6,2,0" data-index-in-node="0">Dlouhá a flexibilní spirála:</b> Ocelová struna o délce 160 cm je dostatečně pružná a pevná, aby snadno prošla i zakřivenými a dlouhými hadicemi.</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,3,0"><b data-path-to-node="6,3,0" data-index-in-node="0">Univerzální kompatibilita:</b> Perfektní pro čištění hadic vnějších filtrů (včetně všech modelů JBL), čerpadel a dalších akvarijních rozvodů.</p>
+</li>
+</ul>
+<h3 data-path-to-node="7">Obsah balení</h3>
+<ul data-path-to-node="8">
+ 	<li>
+<p data-path-to-node="8,0,0">1× ocelová pružná spirála (160 cm) s malým a velkým čisticím kartáčem na koncích</p>
+</li>
+</ul>]]></DESCRIPTION>
+    <URL><![CDATA[https://plnatlamka.cz/obchod/prislusenstvi/cistci-kartace/jbl-dvojity-kartac-na-hadice-cleany-160-cm/]]></URL>
+    <PRICE_VAT>200</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <EAN>4014162613615</EAN>
+    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/ProductDetailZoom-10.jpg]]></IMGURL>
+    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvaristické potřeby]]></CATEGORYTEXT>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>67</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+      <DELIVERY_PRICE>65</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>90</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
+      <DELIVERY_PRICE>79</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>78</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
+      <DELIVERY_PRICE>109</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
+      <DELIVERY_PRICE>119</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <MANUFACTURER><![CDATA[JBL]]></MANUFACTURER>
+  </SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>1072</ITEM_ID>
+    <PRODUCTNAME><![CDATA[JBL Síťka na ryby 25 cm hrubá]]></PRODUCTNAME>
+    <PRODUCT><![CDATA[JBL Síťka na ryby 25 cm hrubá]]></PRODUCT>
+    <DESCRIPTION><![CDATA[<div class="n6owBd awi2gc" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-hveid="CAAICRAA" data-complete="true" data-processed="true" aria-owns="action-menu-parent-container" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 12px 0px 16px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);">
+<p data-path-to-node="4">Prémiový akvarijní podběrák <b data-path-to-node="4" data-index-in-node="28">JBL Síťka na ryby (25 cm, hrubá)</b> je navržen pro rychlý, bezpečný a šetrný odchyt akvarijních ryb ve sladkovodních i mořských akváriích.</p>
+
+<h3 data-path-to-node="5">Hlavní přednosti produktu</h3>
+<ul data-path-to-node="6">
+ 	<li>
+<p data-path-to-node="6,0,0"><b data-path-to-node="6,0,0" data-index-in-node="0">Snadnější odchyt bez stresu:</b> Černá barva síťoviny je pro ryby ve vodě hůře viditelná než klasické bílé síťky. Ryby zbytečně neplaší a odchyt je výrazně rychlejší.</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,1,0"><b data-path-to-node="6,1,0" data-index-in-node="0">Minimální odpor vody:</b> Hrubší struktura síťoviny se širšími oky klade při pohybu ve vodě minimální odpor. Umožňuje tak bleskurychlé manévrování, které oceníte především při odchytu větších nebo hbitých ryb.</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,2,0"><b data-path-to-node="6,2,0" data-index-in-node="0">Bezpečná a odolná konstrukce:</b> Rukojeť i rám tvoří pevné kovové jádro potažené ochranným plastem. Ten zabraňuje korozi kovu a zároveň chráni ryby před poškrábáním sliznice či poškozením ploutví.</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,3,0"><b data-path-to-node="6,3,0" data-index-in-node="0">Univerzální použití:</b> Ideální pro sladkovodní i mořská akvária všech velikostí.</p>
+</li>
+</ul>
+</div>]]></DESCRIPTION>
+    <URL><![CDATA[https://plnatlamka.cz/obchod/prislusenstvi/akvarijni-sitky/jbl-sitka-na-ryby-25-cm-hruba/]]></URL>
+    <PRICE_VAT>123</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <EAN>4014162610386</EAN>
+    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/ProductDetail.jpg]]></IMGURL>
+    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvaristické potřeby]]></CATEGORYTEXT>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>67</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+      <DELIVERY_PRICE>65</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>90</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
+      <DELIVERY_PRICE>79</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>78</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
+      <DELIVERY_PRICE>109</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
+      <DELIVERY_PRICE>119</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
+    </DELIVERY>
   </SHOPITEM>
   <SHOPITEM>
     <ITEM_ID>1080</ITEM_ID>
@@ -5328,90 +5328,6 @@ Výsledkem je <strong>čistá, průzračná voda</strong>, zdravé ryby a dlouh
     <ITEMGROUP_ID>765</ITEMGROUP_ID>
   </SHOPITEM>
   <SHOPITEM>
-    <ITEM_ID>621</ITEM_ID>
-    <PRODUCTNAME><![CDATA[BIO keramické kuličky 1 L]]></PRODUCTNAME>
-    <PRODUCT><![CDATA[BIO keramické kuličky 1 L]]></PRODUCT>
-    <DESCRIPTION><![CDATA[<div class="container">
-<div id="model-response-message-contentr_5dd603db216263b3" class="markdown markdown-main-panel enable-updated-hr-color" dir="ltr" aria-live="polite" aria-busy="false">
-<h2 data-path-to-node="2">Bio Beads – Bacteria House</h2>
-<p data-path-to-node="3"><b data-path-to-node="3" data-index-in-node="0">Bio Beads – Bacteria House</b> je inovativní a patentované médium s dutým středem, které poskytuje hluboké anaerobní zóny pro denitrifikaci. Účinněji snižuje hladinu dusičnanů, dusitanů a amoniaku bez poškození životního prostředí. Skládá se z inertní keramiky ve tvaru perel. Jeho bezkonkurenční formát s velmi velkým specifickým povrchem poskytuje obrovskou strukturu pro zajištění optimální bakteriální kolonizace (aerobní i anaerobní) a zpomaluje ucpávání pórů (což umožňuje výrazně delší intervaly mezi čištěními). Dutá dutina vytváří rozdíl v koncentraci iontů, čímž aktivně absorbuje <span class="math-inline" data-math="NH_4^+" data-index-in-node="587"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mord mathnormal">N</span><span class="mord"><span class="mord mathnormal">H</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist"><span class=""><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">4</span></span></span><span class=""><span class="sizing reset-size6 size3 mtight"><span class="mbin mtight">+</span></span></span></span><span class="vlist-s">​</span></span></span></span></span></span></span></span></span> a <span class="math-inline" data-math="NO_2^-" data-index-in-node="596"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mord mathnormal">N</span><span class="mord"><span class="mord mathnormal">O</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist"><span class=""><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span><span class=""><span class="sizing reset-size6 size3 mtight"><span class="mbin mtight">−</span></span></span></span><span class="vlist-s">​</span></span></span></span></span></span></span></span></span>. Díky vysoké koncentraci bakterií se snadněji snižují špičkové hodnoty zatížení amoniakem a dusitany. Biofiltrační médium Bio Beads je vhodné pro sladkou i mořskou vodu a zahradní jezírka a je opakovaně použitelné. Médium je bohaté na stopové prvky, které zlepšují metabolismus vodních organismů a urychlují jejich růst a vývoj biologické stavby těla.</p>
-
-<h3 data-path-to-node="4">Bio Beads zaručuje:</h3>
-<ul data-path-to-node="5">
- 	<li>
-<p data-path-to-node="5,0,0"><b data-path-to-node="5,0,0" data-index-in-node="0">Garantovanou absenci</b> škodlivých látek</p>
-</li>
- 	<li>
-<p data-path-to-node="5,1,0"><b data-path-to-node="5,1,0" data-index-in-node="0">Ideální řešení</b> pro odstraňování amoniaku, dusitanů a dusičnanů</p>
-</li>
- 	<li>
-<p data-path-to-node="5,2,0"><b data-path-to-node="5,2,0" data-index-in-node="0">Stabilní hodnoty vody</b>, pH neutrální</p>
-</li>
- 	<li>
-<p data-path-to-node="5,3,0"><b data-path-to-node="5,3,0" data-index-in-node="0">Snadný a rychlý</b> průtok vody</p>
-</li>
- 	<li>
-<p data-path-to-node="5,4,0"><b data-path-to-node="5,4,0" data-index-in-node="0">Výrazné snížení spotřeby vody</b> v nádrži, prodlužuje životnost ekosystému</p>
-</li>
- 	<li>
-<p data-path-to-node="5,5,0"><b data-path-to-node="5,5,0" data-index-in-node="0">Omyvatelnost a opakovanou použitelnost</b> (POZOR: vždy propírejte v akvarijní vodě)</p>
-</li>
- 	<li>
-<p data-path-to-node="5,6,0"><b data-path-to-node="5,6,0" data-index-in-node="0">Vhodnost pro sladkou i mořskou vodu</b>, stejně jako pro jezírka</p>
-</li>
-</ul>
-<h3 data-path-to-node="6">Dávkování a použití</h3>
-<p data-path-to-node="7">Doporučená dávka je <b data-path-to-node="7" data-index-in-node="20">1 litr na 100 litrů vody</b>. Pokud chováte velmi náročné ryby, jako jsou například terčovci, doporučuje se zvýšit dávku alespoň o 50 %.</p>
-
-<blockquote data-path-to-node="8">
-<p data-path-to-node="8,0"><b data-path-to-node="8,0" data-index-in-node="0">Poznámka:</b> Před použitím médium dobře propláchněte pod tekoucí nebo akvarijní vodou.</p>
-</blockquote>
-</div>
-</div>]]></DESCRIPTION>
-    <URL><![CDATA[https://plnatlamka.cz/obchod/technika/filtracni-media/produkt-2/]]></URL>
-    <PRICE_VAT>378</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <EAN>5905204468487</EAN>
-    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/05/bio-beads-bacteria-house-1litr.jpg]]></IMGURL>
-    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Akvarijní technika | Akvarijní filtry]]></CATEGORYTEXT>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>67</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-      <DELIVERY_PRICE>65</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>90</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
-      <DELIVERY_PRICE>79</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>78</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
-      <DELIVERY_PRICE>109</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
-      <DELIVERY_PRICE>119</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <MANUFACTURER><![CDATA[Discus Hobby]]></MANUFACTURER>
-  </SHOPITEM>
-  <SHOPITEM>
     <ITEM_ID>620</ITEM_ID>
     <PRODUCTNAME><![CDATA[3D BIO Media 1 L]]></PRODUCTNAME>
     <PRODUCT><![CDATA[3D BIO Media 1 L]]></PRODUCT>
@@ -5460,6 +5376,90 @@ Výsledkem je <strong>čistá, průzračná voda</strong>, zdravé ryby a dlouh
     <DELIVERY_DATE>0</DELIVERY_DATE>
     <EAN>5905204468494</EAN>
     <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/05/3d-bio-media-bacteria-house-1litr.jpg]]></IMGURL>
+    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Akvarijní technika | Akvarijní filtry]]></CATEGORYTEXT>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>67</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+      <DELIVERY_PRICE>65</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>90</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
+      <DELIVERY_PRICE>79</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>78</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
+      <DELIVERY_PRICE>109</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
+      <DELIVERY_PRICE>119</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <MANUFACTURER><![CDATA[Discus Hobby]]></MANUFACTURER>
+  </SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>621</ITEM_ID>
+    <PRODUCTNAME><![CDATA[BIO keramické kuličky 1 L]]></PRODUCTNAME>
+    <PRODUCT><![CDATA[BIO keramické kuličky 1 L]]></PRODUCT>
+    <DESCRIPTION><![CDATA[<div class="container">
+<div id="model-response-message-contentr_5dd603db216263b3" class="markdown markdown-main-panel enable-updated-hr-color" dir="ltr" aria-live="polite" aria-busy="false">
+<h2 data-path-to-node="2">Bio Beads – Bacteria House</h2>
+<p data-path-to-node="3"><b data-path-to-node="3" data-index-in-node="0">Bio Beads – Bacteria House</b> je inovativní a patentované médium s dutým středem, které poskytuje hluboké anaerobní zóny pro denitrifikaci. Účinněji snižuje hladinu dusičnanů, dusitanů a amoniaku bez poškození životního prostředí. Skládá se z inertní keramiky ve tvaru perel. Jeho bezkonkurenční formát s velmi velkým specifickým povrchem poskytuje obrovskou strukturu pro zajištění optimální bakteriální kolonizace (aerobní i anaerobní) a zpomaluje ucpávání pórů (což umožňuje výrazně delší intervaly mezi čištěními). Dutá dutina vytváří rozdíl v koncentraci iontů, čímž aktivně absorbuje <span class="math-inline" data-math="NH_4^+" data-index-in-node="587"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mord mathnormal">N</span><span class="mord"><span class="mord mathnormal">H</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist"><span class=""><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">4</span></span></span><span class=""><span class="sizing reset-size6 size3 mtight"><span class="mbin mtight">+</span></span></span></span><span class="vlist-s">​</span></span></span></span></span></span></span></span></span> a <span class="math-inline" data-math="NO_2^-" data-index-in-node="596"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mord mathnormal">N</span><span class="mord"><span class="mord mathnormal">O</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist"><span class=""><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span><span class=""><span class="sizing reset-size6 size3 mtight"><span class="mbin mtight">−</span></span></span></span><span class="vlist-s">​</span></span></span></span></span></span></span></span></span>. Díky vysoké koncentraci bakterií se snadněji snižují špičkové hodnoty zatížení amoniakem a dusitany. Biofiltrační médium Bio Beads je vhodné pro sladkou i mořskou vodu a zahradní jezírka a je opakovaně použitelné. Médium je bohaté na stopové prvky, které zlepšují metabolismus vodních organismů a urychlují jejich růst a vývoj biologické stavby těla.</p>
+
+<h3 data-path-to-node="4">Bio Beads zaručuje:</h3>
+<ul data-path-to-node="5">
+ 	<li>
+<p data-path-to-node="5,0,0"><b data-path-to-node="5,0,0" data-index-in-node="0">Garantovanou absenci</b> škodlivých látek</p>
+</li>
+ 	<li>
+<p data-path-to-node="5,1,0"><b data-path-to-node="5,1,0" data-index-in-node="0">Ideální řešení</b> pro odstraňování amoniaku, dusitanů a dusičnanů</p>
+</li>
+ 	<li>
+<p data-path-to-node="5,2,0"><b data-path-to-node="5,2,0" data-index-in-node="0">Stabilní hodnoty vody</b>, pH neutrální</p>
+</li>
+ 	<li>
+<p data-path-to-node="5,3,0"><b data-path-to-node="5,3,0" data-index-in-node="0">Snadný a rychlý</b> průtok vody</p>
+</li>
+ 	<li>
+<p data-path-to-node="5,4,0"><b data-path-to-node="5,4,0" data-index-in-node="0">Výrazné snížení spotřeby vody</b> v nádrži, prodlužuje životnost ekosystému</p>
+</li>
+ 	<li>
+<p data-path-to-node="5,5,0"><b data-path-to-node="5,5,0" data-index-in-node="0">Omyvatelnost a opakovanou použitelnost</b> (POZOR: vždy propírejte v akvarijní vodě)</p>
+</li>
+ 	<li>
+<p data-path-to-node="5,6,0"><b data-path-to-node="5,6,0" data-index-in-node="0">Vhodnost pro sladkou i mořskou vodu</b>, stejně jako pro jezírka</p>
+</li>
+</ul>
+<h3 data-path-to-node="6">Dávkování a použití</h3>
+<p data-path-to-node="7">Doporučená dávka je <b data-path-to-node="7" data-index-in-node="20">1 litr na 100 litrů vody</b>. Pokud chováte velmi náročné ryby, jako jsou například terčovci, doporučuje se zvýšit dávku alespoň o 50 %.</p>
+
+<blockquote data-path-to-node="8">
+<p data-path-to-node="8,0"><b data-path-to-node="8,0" data-index-in-node="0">Poznámka:</b> Před použitím médium dobře propláchněte pod tekoucí nebo akvarijní vodou.</p>
+</blockquote>
+</div>
+</div>]]></DESCRIPTION>
+    <URL><![CDATA[https://plnatlamka.cz/obchod/technika/filtracni-media/produkt-2/]]></URL>
+    <PRICE_VAT>378</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <EAN>5905204468487</EAN>
+    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/05/bio-beads-bacteria-house-1litr.jpg]]></IMGURL>
     <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Akvarijní technika | Akvarijní filtry]]></CATEGORYTEXT>
     <DELIVERY>
       <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
