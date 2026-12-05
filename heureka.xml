@@ -784,6 +784,94 @@
     <MANUFACTURER><![CDATA[DENNERLE]]></MANUFACTURER>
   </SHOPITEM>
   <SHOPITEM>
+    <ITEM_ID>1995</ITEM_ID>
+    <PRODUCTNAME><![CDATA[JBL Hnojivo PROFLORA Ferropol Root]]></PRODUCTNAME>
+    <PRODUCT><![CDATA[JBL Hnojivo PROFLORA Ferropol Root]]></PRODUCT>
+    <DESCRIPTION><![CDATA[<p dir="ltr" data-path-to-node="8"><span class="">Mnoho akvarijních rostlin přijímá klíčové živiny především prostřednictvím kořenového systému.</span> <strong>JBL Proflora Ferropol Root</strong> dodává koncentrované minerály a železo přesně tam, kde je rostliny potřebují nejvíce, a účinně předchází žloutnutí a sklovatění listů (chloróze).</p>
+<p dir="ltr" data-path-to-node="9"><strong>Hlavní výhody tablet JBL Proflora Ferropol Root:</strong></p>
+
+<ul>
+ 	<li dir="ltr" data-path-to-node="10,0,0"><strong>Cílená výživa ke kořenům:</strong> Tablety se vkládají přímo do substrátu, takže živiny neunikají do volné vody a nevyživují nežádoucí řasy.</li>
+ 	<li dir="ltr" data-path-to-node="10,1,0"><strong>Syté vybarvení listů:</strong><span class=""> Vysoký obsah dostupného železa a draslíku podporuje tvorbu chlorofylu a intenzivní zelené i červené zbarvení rostlin.</span></li>
+ 	<li dir="ltr" data-path-to-node="10,2,0"><strong>Bezpečné složení:</strong> Neobsahuje dusičnany ani fosforečnany. Zcela bezpečné pro sladkovodní ryby, krevety, plže i užitečné filtrační bakterie.</li>
+ 	<li dir="ltr" data-path-to-node="10,3,0"><strong>Ideální pro kořenící druhy:</strong> Skvěle funguje u rostlin rodu <i data-path-to-node="10,3,0" data-index-in-node="58">Echinodorus</i>, <i data-path-to-node="10,3,0" data-index-in-node="71">Cryptocoryne</i>, <i data-path-to-node="10,3,0" data-index-in-node="85">Vallisneria</i>, <i data-path-to-node="10,3,0" data-index-in-node="98">Sagittaria</i>, <i data-path-to-node="10,3,0" data-index-in-node="110">Hygrophila</i> nebo <i data-path-to-node="10,3,0" data-index-in-node="126">Alternanthera</i>.</li>
+</ul>
+<p dir="ltr" data-path-to-node="11"><strong>Dávkování a použití:</strong> Zatlačte tabletu pinzetou nebo prsty do substrátu těsně ke kořenovému systému rostliny.</p>
+
+<ul>
+ 	<li dir="ltr" data-path-to-node="12,0,0"><strong>Standardní dávka:</strong> 1 tableta na 5 až 10 stonků nebo na jednu větší trsovou rostlinu.</li>
+ 	<li dir="ltr" data-path-to-node="12,1,0"><strong>Opakování:</strong> Dávku obnovujte přibližně <strong>1× měsíčně (každých 30 dnů)</strong> pro nepřetržitý přísun živin.</li>
+</ul>
+<p dir="ltr" data-path-to-node="13"><strong>Parametry balení:</strong></p>
+
+<ul>
+ 	<li dir="ltr" data-path-to-node="14,0,0"><strong>Obsah balení: </strong>30 ks table<i>t</i></li>
+ 	<li id="p-rc_bb07e56998d57d34-125" dir="ltr" data-path-to-node="14,1,0"><span data-path-to-node="14,1,0,0"><strong>Výrobce: </strong>JBL (Německo)</span></li>
+</ul>]]></DESCRIPTION>
+    <URL><![CDATA[https://plnatlamka.cz/obchod/pece-o-vodu/hnojivo-pro-akvarijni-rostilny/jbl-hnojivo-proflora-ferropol-root/]]></URL>
+    <PRICE_VAT>168</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <EAN>4014162201164</EAN>
+    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/11/JBL-Hnojivo-PROFLORA-Ferropol-Root-korenove-tablety-pro-akvarijni-rostliny.jpeg]]></IMGURL>
+    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvarijní rostliny]]></CATEGORYTEXT>
+    <PARAM>
+      <PARAM_NAME><![CDATA[doba-ucinku]]></PARAM_NAME>
+      <VAL><![CDATA[30 dnů]]></VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME><![CDATA[obsah-zivin]]></PARAM_NAME>
+      <VAL><![CDATA[Železo | Draslík | Síra | Stopové prvky (mangan, molybden, zinek, bór, kobalt, měď)]]></VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME><![CDATA[bez-dusicnanu-a-fosforecnanu]]></PARAM_NAME>
+      <VAL><![CDATA[Ano]]></VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME><![CDATA[bezpecne-pro-krevety]]></PARAM_NAME>
+      <VAL><![CDATA[Ano]]></VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME><![CDATA[zeme-puvodu]]></PARAM_NAME>
+      <VAL><![CDATA[Německo]]></VAL>
+    </PARAM>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>67</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+      <DELIVERY_PRICE>65</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>90</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
+      <DELIVERY_PRICE>79</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>78</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
+      <DELIVERY_PRICE>109</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
+      <DELIVERY_PRICE>119</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <MANUFACTURER><![CDATA[JBL]]></MANUFACTURER>
+  </SHOPITEM>
+  <SHOPITEM>
     <ITEM_ID>1996</ITEM_ID>
     <PRODUCTNAME><![CDATA[JBL Síťka na ryby 25 cm jemná]]></PRODUCTNAME>
     <PRODUCT><![CDATA[JBL Síťka na ryby 25 cm jemná]]></PRODUCT>
@@ -1225,51 +1313,212 @@
     <MANUFACTURER><![CDATA[Aquael]]></MANUFACTURER>
   </SHOPITEM>
   <SHOPITEM>
-    <ITEM_ID>1995</ITEM_ID>
-    <PRODUCTNAME><![CDATA[JBL Hnojivo PROFLORA Ferropol Root]]></PRODUCTNAME>
-    <PRODUCT><![CDATA[JBL Hnojivo PROFLORA Ferropol Root]]></PRODUCT>
-    <DESCRIPTION><![CDATA[<p dir="ltr" data-path-to-node="8"><span class="">Mnoho akvarijních rostlin přijímá klíčové živiny především prostřednictvím kořenového systému.</span> <strong>JBL Proflora Ferropol Root</strong> dodává koncentrované minerály a železo přesně tam, kde je rostliny potřebují nejvíce, a účinně předchází žloutnutí a sklovatění listů (chloróze).</p>
-<p dir="ltr" data-path-to-node="9"><strong>Hlavní výhody tablet JBL Proflora Ferropol Root:</strong></p>
+    <ITEM_ID>1992</ITEM_ID>
+    <PRODUCTNAME><![CDATA[HOBBY Univerzální přísavka, transparentní, 2 ks]]></PRODUCTNAME>
+    <PRODUCT><![CDATA[HOBBY Univerzální přísavka, transparentní, 2 ks]]></PRODUCT>
+    <DESCRIPTION><![CDATA[<p id="p-rc_596878ec9bf55714-161" dir="ltr" data-path-to-node="8"><span data-path-to-node="8,0">Černé přísavky mohou v čistě zařízených nebo otevřených akváriích působit rušivě. <strong>Hobby univerzální přísavka, transparentní</strong></span><span data-path-to-node="8,2"> v průhledném provedení zajišťuje spolehlivé uchycení techniky na skle, aniž by narušovala přirozený vzhled nádrže.</span></p>
+<p dir="ltr" data-path-to-node="9"><strong>Hlavní výhody přísavky Hobby:</strong></p>
 
 <ul>
- 	<li dir="ltr" data-path-to-node="10,0,0"><strong>Cílená výživa ke kořenům:</strong> Tablety se vkládají přímo do substrátu, takže živiny neunikají do volné vody a nevyživují nežádoucí řasy.</li>
- 	<li dir="ltr" data-path-to-node="10,1,0"><strong>Syté vybarvení listů:</strong><span class=""> Vysoký obsah dostupného železa a draslíku podporuje tvorbu chlorofylu a intenzivní zelené i červené zbarvení rostlin.</span></li>
- 	<li dir="ltr" data-path-to-node="10,2,0"><strong>Bezpečné složení:</strong> Neobsahuje dusičnany ani fosforečnany. Zcela bezpečné pro sladkovodní ryby, krevety, plže i užitečné filtrační bakterie.</li>
- 	<li dir="ltr" data-path-to-node="10,3,0"><strong>Ideální pro kořenící druhy:</strong> Skvěle funguje u rostlin rodu <i data-path-to-node="10,3,0" data-index-in-node="58">Echinodorus</i>, <i data-path-to-node="10,3,0" data-index-in-node="71">Cryptocoryne</i>, <i data-path-to-node="10,3,0" data-index-in-node="85">Vallisneria</i>, <i data-path-to-node="10,3,0" data-index-in-node="98">Sagittaria</i>, <i data-path-to-node="10,3,0" data-index-in-node="110">Hygrophila</i> nebo <i data-path-to-node="10,3,0" data-index-in-node="126">Alternanthera</i>.</li>
+ 	<li dir="ltr" data-path-to-node="10,0,0"><strong>Nenápadný průhledný design:</strong> Čiré provedení na skle minimalizuje viditelnost úchytů – ideální pro aquascaping a přírodní akvária.</li>
+ 	<li dir="ltr" data-path-to-node="10,1,0"><strong>Univerzální využití:</strong> Vhodná pro upevnění akvarijních teploměrů, vzduchovacích a CO2 hadiček (4/6 mm), skleněných či plastových difuzorů, počítadel bublin nebo drobných krmítek.</li>
+ 	<li dir="ltr" data-path-to-node="10,2,0"><strong>Pružný a bezpečný materiál:</strong> Kvalitní čirý silikon/měkčené PVC bez škodlivých změkčovadel neuvolňuje do vody žádné nežádoucí látky a je zcela bezpečný pro ryby, krevety i rostliny.</li>
+ 	<li dir="ltr" data-path-to-node="10,3,0"><strong>Spolehlivý stisk:</strong> Přísavka dobře přilne k hladkému sklu a drží stabilně na svém místě.</li>
 </ul>
-<p dir="ltr" data-path-to-node="11"><strong>Dávkování a použití:</strong> Zatlačte tabletu pinzetou nebo prsty do substrátu těsně ke kořenovému systému rostliny.</p>
+<p dir="ltr" data-path-to-node="11"><strong>Tip pro maximální přilnavost:</strong> Před přitlačením očistěte vnitřní sklo akvária od řas a povlaku. Přísavku přitlačte kolmo ke sklu, aby se vytlačil veškerý vzduch i voda.</p>
+<p dir="ltr" data-path-to-node="12"><strong>Parametry balení:</strong></p>
 
 <ul>
- 	<li dir="ltr" data-path-to-node="12,0,0"><strong>Standardní dávka:</strong> 1 tableta na 5 až 10 stonků nebo na jednu větší trsovou rostlinu.</li>
- 	<li dir="ltr" data-path-to-node="12,1,0"><strong>Opakování:</strong> Dávku obnovujte přibližně <strong>1× měsíčně (každých 30 dnů)</strong> pro nepřetržitý přísun živin.</li>
-</ul>
-<p dir="ltr" data-path-to-node="13"><strong>Parametry balení:</strong></p>
-
-<ul>
- 	<li dir="ltr" data-path-to-node="14,0,0"><strong>Obsah balení: </strong>30 ks table<i>t</i></li>
- 	<li id="p-rc_bb07e56998d57d34-125" dir="ltr" data-path-to-node="14,1,0"><span data-path-to-node="14,1,0,0"><strong>Výrobce: </strong>JBL (Německo)</span></li>
+ 	<li id="p-rc_596878ec9bf55714-162" dir="ltr" data-path-to-node="13,0,0"><span data-path-to-node="13,0,0,0"><strong>Provedení:</strong> transparentní (čirá)</span></li>
+ 	<li id="p-rc_596878ec9bf55714-163" dir="ltr" data-path-to-node="13,1,0"><span data-path-to-node="13,1,0,0"><strong>Obsah balení:</strong> 2 ks</span></li>
+ 	<li id="p-rc_596878ec9bf55714-164" dir="ltr" data-path-to-node="13,2,0"><span data-path-to-node="13,2,0,0"><strong>Výrobce:</strong> Hobby / Dohse Aquaristik (Německo)</span></li>
 </ul>]]></DESCRIPTION>
-    <URL><![CDATA[https://plnatlamka.cz/obchod/pece-o-vodu/hnojivo-pro-akvarijni-rostilny/jbl-hnojivo-proflora-ferropol-root/]]></URL>
-    <PRICE_VAT>168</PRICE_VAT>
+    <URL><![CDATA[https://plnatlamka.cz/obchod/technika/prislusenstvi-k-filtrum-a-vzduchovani/hobby-univerzalni-prisavka-transparentni-2-ks/]]></URL>
+    <PRICE_VAT>39</PRICE_VAT>
     <DELIVERY_DATE>0</DELIVERY_DATE>
-    <EAN>4014162201164</EAN>
-    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/11/JBL-Hnojivo-PROFLORA-Ferropol-Root-korenove-tablety-pro-akvarijni-rostliny.jpeg]]></IMGURL>
-    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvarijní rostliny]]></CATEGORYTEXT>
+    <EAN>4011444619518</EAN>
+    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/11/Hobby-univerzalni-prisavka-transparentni-2-ks-pro-akvarium.jpeg]]></IMGURL>
+    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvaristické potřeby]]></CATEGORYTEXT>
     <PARAM>
-      <PARAM_NAME><![CDATA[doba-ucinku]]></PARAM_NAME>
-      <VAL><![CDATA[30 dnů]]></VAL>
+      <PARAM_NAME><![CDATA[barva]]></PARAM_NAME>
+      <VAL><![CDATA[Transparentní (čirá)]]></VAL>
     </PARAM>
     <PARAM>
-      <PARAM_NAME><![CDATA[obsah-zivin]]></PARAM_NAME>
-      <VAL><![CDATA[Železo | Draslík | Síra | Stopové prvky (mangan, molybden, zinek, bór, kobalt, měď)]]></VAL>
+      <PARAM_NAME><![CDATA[urceno-pro]]></PARAM_NAME>
+      <VAL><![CDATA[Teploměry | Vzduchovací a CO2 hadičky | Difuzory a drobné příslušenství]]></VAL>
     </PARAM>
     <PARAM>
-      <PARAM_NAME><![CDATA[bez-dusicnanu-a-fosforecnanu]]></PARAM_NAME>
-      <VAL><![CDATA[Ano]]></VAL>
+      <PARAM_NAME><![CDATA[vhodne-pro]]></PARAM_NAME>
+      <VAL><![CDATA[Sladkovodní i mořská akvária]]></VAL>
     </PARAM>
     <PARAM>
-      <PARAM_NAME><![CDATA[bezpecne-pro-krevety]]></PARAM_NAME>
-      <VAL><![CDATA[Ano]]></VAL>
+      <PARAM_NAME><![CDATA[zeme-puvodu]]></PARAM_NAME>
+      <VAL><![CDATA[Německo]]></VAL>
+    </PARAM>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>67</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+      <DELIVERY_PRICE>65</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>90</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
+      <DELIVERY_PRICE>79</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>78</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
+      <DELIVERY_PRICE>109</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
+      <DELIVERY_PRICE>119</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <MANUFACTURER><![CDATA[Hobby / Dohse Aquaristik]]></MANUFACTURER>
+  </SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>1993</ITEM_ID>
+    <PRODUCTNAME><![CDATA[AQUAEL Teploměr závěsný 10 mm]]></PRODUCTNAME>
+    <PRODUCT><![CDATA[AQUAEL Teploměr závěsný 10 mm]]></PRODUCT>
+    <DESCRIPTION><![CDATA[<p id="p-rc_91ae7a296ce51207-144" dir="ltr" data-path-to-node="8"><span data-path-to-node="8,0">Klasické přísavky u teploměrů časem tvrdnou a odlepují se od skla. <strong>Aquael teploměr závěsný 10 mm</strong> tento problém zcela řeší chytrým zahnutým horním koncem, kterým teploměr pevně zavěsíte přes okraj akvarijní stěny</span><span data-path-to-node="8,2">.</span></p>
+<p dir="ltr" data-path-to-node="9"><strong>Hlavní výhody závěsného teploměru Aquael:</strong></p>
+
+<ul>
+ 	<li id="p-rc_91ae7a296ce51207-145" dir="ltr" data-path-to-node="10,0,0"><span data-path-to-node="10,0,0,0"><strong>Uchycení bez přísavek:</strong> Speciální háček z čirého skla bezpečně drží na stěně akvária o tloušťce skla až 10 mm</span><span data-path-to-node="10,0,0,2">, aniž by se časem uvolnil.</span></li>
+ 	<li dir="ltr" data-path-to-node="10,1,0"><strong>Nenápadný a čistý design:</strong> Tenké celoskleněné provedení splývá se sklem nádrže a ideálně se hodí pro otevřená akvária, aquascaping a nano nádrže.</li>
+ 	<li dir="ltr" data-path-to-node="10,2,0"><strong>Přesné a bezpečné měření:</strong> Teploměr neobsahuje rtuť (je plněn bezpečnou lihovou náplní) a nabízí přehlednou, dobře čitelnou stupnici ve stupních Celsia (0 až 40 °C).</li>
+ 	<li dir="ltr" data-path-to-node="10,3,0"><strong>Odolnost: </strong>Skleněné tělo nepodléhá zmatnění ani stárnutí a snadno se čistí od případného povlaku řas.</li>
+</ul>
+<p dir="ltr" data-path-to-node="11"><strong>Použití:</strong> Teploměr jednoduše zavěste za zahnutý konec na boční nebo čelní sklo otevřeného akvária (bez krytu). Umístěte jej mimo přímý proud teplé vody z topítka, aby naměřená teplota odpovídala skutečné teplotě v celé nádrži.</p>
+<p dir="ltr" data-path-to-node="12"><strong>Parametry balení:</strong></p>
+
+<ul>
+ 	<li id="p-rc_91ae7a296ce51207-146" dir="ltr" data-path-to-node="13,0,0"><span data-path-to-node="13,0,0,0"><strong>Maximální tloušťka skla:</strong> 10 mm</span></li>
+ 	<li dir="ltr" data-path-to-node="13,1,0"><strong>Materiál:</strong> čiré sklo (náplň bez rtuti)</li>
+ 	<li dir="ltr" data-path-to-node="13,2,0"><strong>Rozsah měření: </strong>0–40 °C</li>
+ 	<li id="p-rc_91ae7a296ce51207-147" dir="ltr" data-path-to-node="13,3,0"><span data-path-to-node="13,3,0,0"><strong>Výrobce:</strong> Aquael (Polsko)</span></li>
+</ul>]]></DESCRIPTION>
+    <URL><![CDATA[https://plnatlamka.cz/obchod/prislusenstvi/teplomery/aquael-teplomer-zavesny-10-mm/]]></URL>
+    <PRICE_VAT>47</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <EAN>5905546209823</EAN>
+    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/11/Aquael-teplomer-zavesny-10-mm-skleneny-akvarijni-teplomer.jpeg]]></IMGURL>
+    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvaristické potřeby]]></CATEGORYTEXT>
+    <PARAM>
+      <PARAM_NAME><![CDATA[pro-tloustku-skla]]></PARAM_NAME>
+      <VAL><![CDATA[Do 10 mm]]></VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME><![CDATA[typ-teplomeru]]></PARAM_NAME>
+      <VAL><![CDATA[Skleněný kapalinový (bez rtuti)]]></VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME><![CDATA[rozsah-mereni]]></PARAM_NAME>
+      <VAL><![CDATA[0–40 °C]]></VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME><![CDATA[vhodne-pro]]></PARAM_NAME>
+      <VAL><![CDATA[Otevřená akvária | Aquascaping | Sladkovodní i mořská akvária]]></VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME><![CDATA[zeme-puvodu]]></PARAM_NAME>
+      <VAL><![CDATA[Polsko]]></VAL>
+    </PARAM>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>67</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+      <DELIVERY_PRICE>65</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>90</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
+      <DELIVERY_PRICE>79</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>78</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
+      <DELIVERY_PRICE>109</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
+      <DELIVERY_PRICE>119</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <MANUFACTURER><![CDATA[Aquael]]></MANUFACTURER>
+  </SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>1994</ITEM_ID>
+    <PRODUCTNAME><![CDATA[JBL Třecí kužel DisCon]]></PRODUCTNAME>
+    <PRODUCT><![CDATA[JBL Třecí kužel DisCon]]></PRODUCT>
+    <DESCRIPTION><![CDATA[<p dir="ltr" data-path-to-node="8">Chovné páry terčovců (<i data-path-to-node="8" data-index-in-node="22">Symphysodon</i>) a skalár (<i data-path-to-node="8" data-index-in-node="45">Pterophyllum</i>) vyhledávají pro kladení jiker šikmé, pevné a mírně drsné plochy. <strong>JBL Třecí kužel DisCon</strong> poskytuje ideální úhel sklonu a texturu povrchu, které chovné ryby přirozeně stimulují ke tření a usnadňují následnou péči o snůšku.</p>
+<p dir="ltr" data-path-to-node="9"><strong>Hlavní výhody třecího kužele JBL DisCon:</strong></p>
+
+<ul>
+ 	<li dir="ltr" data-path-to-node="10,0,0"><strong>Ideální struktura povrchu:</strong> Pískovaný (zdrsněný) povrch zabraňuje sklouzávání nakladených jiker a poskytuje pevný bod pro přichycení čerstvě vykuleného potěru.</li>
+ 	<li dir="ltr" data-path-to-node="10,1,0"><strong>Nerozbitný a bezpečný materiál:</strong> Na rozdíl od klasických pálených hliněných kuželů se při manipulaci v akváriu nerozbije, neovlivňuje chemismus vody a velmi snadno se dezinfikuje.</li>
+ 	<li dir="ltr" data-path-to-node="10,2,0"><strong>Perfektní viditelnost jiker: </strong>Tmavě hnědý / terakotový odstín umožňuje chovateli okamžitě kontrolovat oplozenost jiker a případně včas odstranit zaplísněné kusy.</li>
+ 	<li dir="ltr" data-path-to-node="10,3,0"><strong>Vysoká stabilita:</strong> Široká základna zajišťuje, že kužel pevně stojí na dně vytíračky i při prudších pohybech rodičů při ovívání snůšky.</li>
+</ul>
+<p dir="ltr" data-path-to-node="11"><strong>Použití a údržba:</strong> Kužel před vložením do vytírací nádrže opláchněte teplou vodou. Umístěte jej na klidné místo v akváriu s mírným prouděním vody. Po odchovu lze povrch jednoduše očistit kartáčkem a vydezinfikovat.</p>
+<p dir="ltr" data-path-to-node="12"><strong>Parametry balení:</strong></p>
+
+<ul>
+ 	<li dir="ltr" data-path-to-node="13,0,0"><strong>Rozměry:</strong> výška cca 25 cm, průměr základny cca 11,5 cm</li>
+ 	<li dir="ltr" data-path-to-node="13,1,0"><strong>Materiál:</strong> nerozbitný potravinářský plast (terakotový vzhled)</li>
+ 	<li id="p-rc_fe8c1332bcf5965e-135" dir="ltr" data-path-to-node="13,2,0"><span data-path-to-node="13,2,0,0"><strong>Výrobce:</strong> JBL (Německo)</span></li>
+</ul>]]></DESCRIPTION>
+    <URL><![CDATA[https://plnatlamka.cz/obchod/prislusenstvi/jbl-treci-kuzel-discon/]]></URL>
+    <PRICE_VAT>222</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <EAN>4014162613660</EAN>
+    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/11/JBL-Treci-kuzel-DisCon-pro-odchov-tercovcu-a-skalar-v-akvariu.jpeg]]></IMGURL>
+    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvaristické potřeby]]></CATEGORYTEXT>
+    <PARAM>
+      <PARAM_NAME><![CDATA[vyska]]></PARAM_NAME>
+      <VAL><![CDATA[25 cm]]></VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME><![CDATA[prumer-zakladny]]></PARAM_NAME>
+      <VAL><![CDATA[11,5 cm]]></VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME><![CDATA[material]]></PARAM_NAME>
+      <VAL><![CDATA[Nerozbitný plast (zdrsněný povrch)]]></VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME><![CDATA[vhodne-pro]]></PARAM_NAME>
+      <VAL><![CDATA[Terčovci (Symphysodon) | Skalára amazonská (Pterophyllum) | Jiné cichlidy]]></VAL>
     </PARAM>
     <PARAM>
       <PARAM_NAME><![CDATA[zeme-puvodu]]></PARAM_NAME>
@@ -1582,255 +1831,6 @@
       <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
     </DELIVERY>
     <MANUFACTURER><![CDATA[Hobby / Dohse Aquaristik]]></MANUFACTURER>
-  </SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>1992</ITEM_ID>
-    <PRODUCTNAME><![CDATA[HOBBY Univerzální přísavka, transparentní, 2 ks]]></PRODUCTNAME>
-    <PRODUCT><![CDATA[HOBBY Univerzální přísavka, transparentní, 2 ks]]></PRODUCT>
-    <DESCRIPTION><![CDATA[<p id="p-rc_596878ec9bf55714-161" dir="ltr" data-path-to-node="8"><span data-path-to-node="8,0">Černé přísavky mohou v čistě zařízených nebo otevřených akváriích působit rušivě. <strong>Hobby univerzální přísavka, transparentní</strong></span><span data-path-to-node="8,2"> v průhledném provedení zajišťuje spolehlivé uchycení techniky na skle, aniž by narušovala přirozený vzhled nádrže.</span></p>
-<p dir="ltr" data-path-to-node="9"><strong>Hlavní výhody přísavky Hobby:</strong></p>
-
-<ul>
- 	<li dir="ltr" data-path-to-node="10,0,0"><strong>Nenápadný průhledný design:</strong> Čiré provedení na skle minimalizuje viditelnost úchytů – ideální pro aquascaping a přírodní akvária.</li>
- 	<li dir="ltr" data-path-to-node="10,1,0"><strong>Univerzální využití:</strong> Vhodná pro upevnění akvarijních teploměrů, vzduchovacích a CO2 hadiček (4/6 mm), skleněných či plastových difuzorů, počítadel bublin nebo drobných krmítek.</li>
- 	<li dir="ltr" data-path-to-node="10,2,0"><strong>Pružný a bezpečný materiál:</strong> Kvalitní čirý silikon/měkčené PVC bez škodlivých změkčovadel neuvolňuje do vody žádné nežádoucí látky a je zcela bezpečný pro ryby, krevety i rostliny.</li>
- 	<li dir="ltr" data-path-to-node="10,3,0"><strong>Spolehlivý stisk:</strong> Přísavka dobře přilne k hladkému sklu a drží stabilně na svém místě.</li>
-</ul>
-<p dir="ltr" data-path-to-node="11"><strong>Tip pro maximální přilnavost:</strong> Před přitlačením očistěte vnitřní sklo akvária od řas a povlaku. Přísavku přitlačte kolmo ke sklu, aby se vytlačil veškerý vzduch i voda.</p>
-<p dir="ltr" data-path-to-node="12"><strong>Parametry balení:</strong></p>
-
-<ul>
- 	<li id="p-rc_596878ec9bf55714-162" dir="ltr" data-path-to-node="13,0,0"><span data-path-to-node="13,0,0,0"><strong>Provedení:</strong> transparentní (čirá)</span></li>
- 	<li id="p-rc_596878ec9bf55714-163" dir="ltr" data-path-to-node="13,1,0"><span data-path-to-node="13,1,0,0"><strong>Obsah balení:</strong> 2 ks</span></li>
- 	<li id="p-rc_596878ec9bf55714-164" dir="ltr" data-path-to-node="13,2,0"><span data-path-to-node="13,2,0,0"><strong>Výrobce:</strong> Hobby / Dohse Aquaristik (Německo)</span></li>
-</ul>]]></DESCRIPTION>
-    <URL><![CDATA[https://plnatlamka.cz/obchod/technika/prislusenstvi-k-filtrum-a-vzduchovani/hobby-univerzalni-prisavka-transparentni-2-ks/]]></URL>
-    <PRICE_VAT>39</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <EAN>4011444619518</EAN>
-    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/11/Hobby-univerzalni-prisavka-transparentni-2-ks-pro-akvarium.jpeg]]></IMGURL>
-    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvaristické potřeby]]></CATEGORYTEXT>
-    <PARAM>
-      <PARAM_NAME><![CDATA[barva]]></PARAM_NAME>
-      <VAL><![CDATA[Transparentní (čirá)]]></VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME><![CDATA[urceno-pro]]></PARAM_NAME>
-      <VAL><![CDATA[Teploměry | Vzduchovací a CO2 hadičky | Difuzory a drobné příslušenství]]></VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME><![CDATA[vhodne-pro]]></PARAM_NAME>
-      <VAL><![CDATA[Sladkovodní i mořská akvária]]></VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME><![CDATA[zeme-puvodu]]></PARAM_NAME>
-      <VAL><![CDATA[Německo]]></VAL>
-    </PARAM>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>67</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-      <DELIVERY_PRICE>65</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>90</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
-      <DELIVERY_PRICE>79</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>78</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
-      <DELIVERY_PRICE>109</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
-      <DELIVERY_PRICE>119</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <MANUFACTURER><![CDATA[Hobby / Dohse Aquaristik]]></MANUFACTURER>
-  </SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>1993</ITEM_ID>
-    <PRODUCTNAME><![CDATA[AQUAEL Teploměr závěsný 10 mm]]></PRODUCTNAME>
-    <PRODUCT><![CDATA[AQUAEL Teploměr závěsný 10 mm]]></PRODUCT>
-    <DESCRIPTION><![CDATA[<p id="p-rc_91ae7a296ce51207-144" dir="ltr" data-path-to-node="8"><span data-path-to-node="8,0">Klasické přísavky u teploměrů časem tvrdnou a odlepují se od skla. <strong>Aquael teploměr závěsný 10 mm</strong> tento problém zcela řeší chytrým zahnutým horním koncem, kterým teploměr pevně zavěsíte přes okraj akvarijní stěny</span><span data-path-to-node="8,2">.</span></p>
-<p dir="ltr" data-path-to-node="9"><strong>Hlavní výhody závěsného teploměru Aquael:</strong></p>
-
-<ul>
- 	<li id="p-rc_91ae7a296ce51207-145" dir="ltr" data-path-to-node="10,0,0"><span data-path-to-node="10,0,0,0"><strong>Uchycení bez přísavek:</strong> Speciální háček z čirého skla bezpečně drží na stěně akvária o tloušťce skla až 10 mm</span><span data-path-to-node="10,0,0,2">, aniž by se časem uvolnil.</span></li>
- 	<li dir="ltr" data-path-to-node="10,1,0"><strong>Nenápadný a čistý design:</strong> Tenké celoskleněné provedení splývá se sklem nádrže a ideálně se hodí pro otevřená akvária, aquascaping a nano nádrže.</li>
- 	<li dir="ltr" data-path-to-node="10,2,0"><strong>Přesné a bezpečné měření:</strong> Teploměr neobsahuje rtuť (je plněn bezpečnou lihovou náplní) a nabízí přehlednou, dobře čitelnou stupnici ve stupních Celsia (0 až 40 °C).</li>
- 	<li dir="ltr" data-path-to-node="10,3,0"><strong>Odolnost: </strong>Skleněné tělo nepodléhá zmatnění ani stárnutí a snadno se čistí od případného povlaku řas.</li>
-</ul>
-<p dir="ltr" data-path-to-node="11"><strong>Použití:</strong> Teploměr jednoduše zavěste za zahnutý konec na boční nebo čelní sklo otevřeného akvária (bez krytu). Umístěte jej mimo přímý proud teplé vody z topítka, aby naměřená teplota odpovídala skutečné teplotě v celé nádrži.</p>
-<p dir="ltr" data-path-to-node="12"><strong>Parametry balení:</strong></p>
-
-<ul>
- 	<li id="p-rc_91ae7a296ce51207-146" dir="ltr" data-path-to-node="13,0,0"><span data-path-to-node="13,0,0,0"><strong>Maximální tloušťka skla:</strong> 10 mm</span></li>
- 	<li dir="ltr" data-path-to-node="13,1,0"><strong>Materiál:</strong> čiré sklo (náplň bez rtuti)</li>
- 	<li dir="ltr" data-path-to-node="13,2,0"><strong>Rozsah měření: </strong>0–40 °C</li>
- 	<li id="p-rc_91ae7a296ce51207-147" dir="ltr" data-path-to-node="13,3,0"><span data-path-to-node="13,3,0,0"><strong>Výrobce:</strong> Aquael (Polsko)</span></li>
-</ul>]]></DESCRIPTION>
-    <URL><![CDATA[https://plnatlamka.cz/obchod/prislusenstvi/teplomery/aquael-teplomer-zavesny-10-mm/]]></URL>
-    <PRICE_VAT>47</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <EAN>5905546209823</EAN>
-    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/11/Aquael-teplomer-zavesny-10-mm-skleneny-akvarijni-teplomer.jpeg]]></IMGURL>
-    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvaristické potřeby]]></CATEGORYTEXT>
-    <PARAM>
-      <PARAM_NAME><![CDATA[pro-tloustku-skla]]></PARAM_NAME>
-      <VAL><![CDATA[Do 10 mm]]></VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME><![CDATA[typ-teplomeru]]></PARAM_NAME>
-      <VAL><![CDATA[Skleněný kapalinový (bez rtuti)]]></VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME><![CDATA[rozsah-mereni]]></PARAM_NAME>
-      <VAL><![CDATA[0–40 °C]]></VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME><![CDATA[vhodne-pro]]></PARAM_NAME>
-      <VAL><![CDATA[Otevřená akvária | Aquascaping | Sladkovodní i mořská akvária]]></VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME><![CDATA[zeme-puvodu]]></PARAM_NAME>
-      <VAL><![CDATA[Polsko]]></VAL>
-    </PARAM>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>67</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-      <DELIVERY_PRICE>65</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>90</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
-      <DELIVERY_PRICE>79</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>78</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
-      <DELIVERY_PRICE>109</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
-      <DELIVERY_PRICE>119</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <MANUFACTURER><![CDATA[Aquael]]></MANUFACTURER>
-  </SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>1994</ITEM_ID>
-    <PRODUCTNAME><![CDATA[JBL Třecí kužel DisCon]]></PRODUCTNAME>
-    <PRODUCT><![CDATA[JBL Třecí kužel DisCon]]></PRODUCT>
-    <DESCRIPTION><![CDATA[<p dir="ltr" data-path-to-node="8">Chovné páry terčovců (<i data-path-to-node="8" data-index-in-node="22">Symphysodon</i>) a skalár (<i data-path-to-node="8" data-index-in-node="45">Pterophyllum</i>) vyhledávají pro kladení jiker šikmé, pevné a mírně drsné plochy. <strong>JBL Třecí kužel DisCon</strong> poskytuje ideální úhel sklonu a texturu povrchu, které chovné ryby přirozeně stimulují ke tření a usnadňují následnou péči o snůšku.</p>
-<p dir="ltr" data-path-to-node="9"><strong>Hlavní výhody třecího kužele JBL DisCon:</strong></p>
-
-<ul>
- 	<li dir="ltr" data-path-to-node="10,0,0"><strong>Ideální struktura povrchu:</strong> Pískovaný (zdrsněný) povrch zabraňuje sklouzávání nakladených jiker a poskytuje pevný bod pro přichycení čerstvě vykuleného potěru.</li>
- 	<li dir="ltr" data-path-to-node="10,1,0"><strong>Nerozbitný a bezpečný materiál:</strong> Na rozdíl od klasických pálených hliněných kuželů se při manipulaci v akváriu nerozbije, neovlivňuje chemismus vody a velmi snadno se dezinfikuje.</li>
- 	<li dir="ltr" data-path-to-node="10,2,0"><strong>Perfektní viditelnost jiker: </strong>Tmavě hnědý / terakotový odstín umožňuje chovateli okamžitě kontrolovat oplozenost jiker a případně včas odstranit zaplísněné kusy.</li>
- 	<li dir="ltr" data-path-to-node="10,3,0"><strong>Vysoká stabilita:</strong> Široká základna zajišťuje, že kužel pevně stojí na dně vytíračky i při prudších pohybech rodičů při ovívání snůšky.</li>
-</ul>
-<p dir="ltr" data-path-to-node="11"><strong>Použití a údržba:</strong> Kužel před vložením do vytírací nádrže opláchněte teplou vodou. Umístěte jej na klidné místo v akváriu s mírným prouděním vody. Po odchovu lze povrch jednoduše očistit kartáčkem a vydezinfikovat.</p>
-<p dir="ltr" data-path-to-node="12"><strong>Parametry balení:</strong></p>
-
-<ul>
- 	<li dir="ltr" data-path-to-node="13,0,0"><strong>Rozměry:</strong> výška cca 25 cm, průměr základny cca 11,5 cm</li>
- 	<li dir="ltr" data-path-to-node="13,1,0"><strong>Materiál:</strong> nerozbitný potravinářský plast (terakotový vzhled)</li>
- 	<li id="p-rc_fe8c1332bcf5965e-135" dir="ltr" data-path-to-node="13,2,0"><span data-path-to-node="13,2,0,0"><strong>Výrobce:</strong> JBL (Německo)</span></li>
-</ul>]]></DESCRIPTION>
-    <URL><![CDATA[https://plnatlamka.cz/obchod/prislusenstvi/jbl-treci-kuzel-discon/]]></URL>
-    <PRICE_VAT>222</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <EAN>4014162613660</EAN>
-    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/11/JBL-Treci-kuzel-DisCon-pro-odchov-tercovcu-a-skalar-v-akvariu.jpeg]]></IMGURL>
-    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvaristické potřeby]]></CATEGORYTEXT>
-    <PARAM>
-      <PARAM_NAME><![CDATA[vyska]]></PARAM_NAME>
-      <VAL><![CDATA[25 cm]]></VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME><![CDATA[prumer-zakladny]]></PARAM_NAME>
-      <VAL><![CDATA[11,5 cm]]></VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME><![CDATA[material]]></PARAM_NAME>
-      <VAL><![CDATA[Nerozbitný plast (zdrsněný povrch)]]></VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME><![CDATA[vhodne-pro]]></PARAM_NAME>
-      <VAL><![CDATA[Terčovci (Symphysodon) | Skalára amazonská (Pterophyllum) | Jiné cichlidy]]></VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME><![CDATA[zeme-puvodu]]></PARAM_NAME>
-      <VAL><![CDATA[Německo]]></VAL>
-    </PARAM>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>67</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-      <DELIVERY_PRICE>65</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>90</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
-      <DELIVERY_PRICE>79</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>78</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
-      <DELIVERY_PRICE>109</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
-      <DELIVERY_PRICE>119</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <MANUFACTURER><![CDATA[JBL]]></MANUFACTURER>
   </SHOPITEM>
   <SHOPITEM>
     <ITEM_ID>1044</ITEM_ID>
@@ -2200,6 +2200,223 @@
     <MANUFACTURER><![CDATA[JBL]]></MANUFACTURER>
   </SHOPITEM>
   <SHOPITEM>
+    <ITEM_ID>1055</ITEM_ID>
+    <PRODUCTNAME><![CDATA[JBL Test vody PROAQUATEST pH 6.0-7.6 na stanovení pH]]></PRODUCTNAME>
+    <PRODUCT><![CDATA[JBL Test vody PROAQUATEST pH 6.0-7.6 na stanovení pH]]></PRODUCT>
+    <DESCRIPTION><![CDATA[<ul>
+ 	<li>
+<p data-path-to-node="4">Kapkový test <b data-path-to-node="4" data-index-in-node="13">JBL PROAQUATEST pH 6.0–7.6</b> je vysoce přesný indikátor určený k jemně odstupňovanému měření hodnoty pH ve sladkovodních akváriích i zahradních jezírkách.</p>
+
+<h3 data-path-to-node="5">Hlavní vlastnosti a výhody</h3>
+<ul data-path-to-node="6">
+ 	<li>
+<p data-path-to-node="6,0,0"><b data-path-to-node="6,0,0" data-index-in-node="0">Jemné odstupňování (po 0,2 pH):</b> Umožňuje velmi přesné sledování i drobných výkyvů pH v citlivém rozmezí od 6,0 do 7,6.</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,1,0"><b data-path-to-node="6,1,0" data-index-in-node="0">Ideální pro CO2 hnojení:</b> Nezbytný pomocník pro správné nastavení dávkování <span class="math-inline" data-math="CO_2" data-index-in-node="75">$CO_2$</span> a udržení stabilního prostředí pro ryby i rostliny.</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,2,0"><b data-path-to-node="6,2,0" data-index-in-node="0">Komparační systém:</b> Laboratorní blok vyrovnává případné zabarvení akvarijní vody (např. od rašeliny nebo kořenů) a zaručuje tak 100% spolehlivé odečtení výsledku z barevné stupnice.</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,3,0"><b data-path-to-node="6,3,0" data-index-in-node="0">Pro citlivé živočichy:</b> Perfektní volba pro chovatele náročnějších ryb (např. terčovců, cichlidek) a krevetek vyžadujících mírně kyselou až neutrální vodu.</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,4,0"><b data-path-to-node="6,4,0" data-index-in-node="0">Udržitelné řešení:</b> Po spotřebování činidla stačí zakoupit náhradní náplň (refill).</p>
+</li>
+</ul>
+</li>
+</ul>]]></DESCRIPTION>
+    <URL><![CDATA[https://plnatlamka.cz/obchod/pece-o-vodu/testy-akvarijni-vody/jbl-test-vody-proaquatest-ph-6-0-7-6-na-stanoveni-ph/]]></URL>
+    <PRICE_VAT>265</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <EAN>4014162057013</EAN>
+    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/ProductDetailZoom-4.jpg]]></IMGURL>
+    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Péče a údržba akvária | Úprava akvarijní vody a testy]]></CATEGORYTEXT>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>67</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+      <DELIVERY_PRICE>65</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>90</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
+      <DELIVERY_PRICE>79</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>78</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
+      <DELIVERY_PRICE>109</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
+      <DELIVERY_PRICE>119</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <MANUFACTURER><![CDATA[JBL]]></MANUFACTURER>
+  </SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>1057</ITEM_ID>
+    <PRODUCTNAME><![CDATA[JBL Test vody ProAquaTest NO2 Nitrit]]></PRODUCTNAME>
+    <PRODUCT><![CDATA[JBL Test vody ProAquaTest NO2 Nitrit]]></PRODUCT>
+    <DESCRIPTION><![CDATA[<p data-path-to-node="4">Kapkový test <b data-path-to-node="4" data-index-in-node="13">JBL PROAQUATEST NO2 Nitrit</b> je klíčovým diagnostickým nástrojem pro rychlou a přesnou kontrolu obsahu nebezpečných dusitanů (<span class="math-inline" data-math="\text{NO}_2" data-index-in-node="137">$\text{NO}_2$</span>) ve sladkovodních i mořských akváriích a zahradních jezírkách.</p>
+
+<h3 data-path-to-node="5">Hlavní vlastnosti a výhody</h3>
+<ul data-path-to-node="6">
+ 	<li>
+<p data-path-to-node="6,0,0"><b data-path-to-node="6,0,0" data-index-in-node="0">Ochrana před otravou ryb:</b> Dusitany jsou pro akvarijní živočichy prudce jedovaté, protože blokují přenos kyslíku v krvi. Test vám umožní včas zachytit jejich nebezpečný nárůst a zakročit (např. výměnou vody).</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,1,0"><b data-path-to-node="6,1,0" data-index-in-node="0">Nezbytný při zakládání akvária:</b> Ideální pomocník pro sledování tzv. „nitritového šoku“ během záběhu nového akvária, kdy se teprve vytváří kolonie užitečných čistících bakterií.</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,2,0"><b data-path-to-node="6,2,0" data-index-in-node="0">Laboratorní komparační systém:</b> Unikátní blok s porovnávacími zkumavkami kompenzuje i případné přirozené zbarvení vody (např. výluhy z kořenů či rašeliny) a zaručuje tak 100% spolehlivé odečtení barevného výsledku.</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,3,0"><b data-path-to-node="6,3,0" data-index-in-node="0">Snadné vyhodnocení:</b> Přehledná barevná stupnice umožňuje přesné určení koncentrace <span class="math-inline" data-math="\text{NO}_2" data-index-in-node="82">$\text{NO}_2$</span> v rozmezí 0,01 až 1,0 mg/l.</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,4,0"><b data-path-to-node="6,4,0" data-index-in-node="0">Ekologické doplňování:</b> Po vyčerpání testovacích činidel stačí zakoupit pouze výhodnou náhradní náplň (refill).</p>
+</li>
+</ul>]]></DESCRIPTION>
+    <URL><![CDATA[https://plnatlamka.cz/obchod/pece-o-vodu/testy-akvarijni-vody/jbl-test-vody-proaquatest-no2-nitrit/]]></URL>
+    <PRICE_VAT>340</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <EAN>4014162056948</EAN>
+    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/ProductDetailZoom-5.jpg]]></IMGURL>
+    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Péče a údržba akvária | Úprava akvarijní vody a testy]]></CATEGORYTEXT>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>67</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+      <DELIVERY_PRICE>65</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>90</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
+      <DELIVERY_PRICE>79</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>78</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
+      <DELIVERY_PRICE>109</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
+      <DELIVERY_PRICE>119</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <MANUFACTURER><![CDATA[JBL]]></MANUFACTURER>
+  </SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>1059</ITEM_ID>
+    <PRODUCTNAME><![CDATA[JBL Test vody PROAQUATEST KH, uhličitanová tvrdost]]></PRODUCTNAME>
+    <PRODUCT><![CDATA[JBL Test vody PROAQUATEST KH, uhličitanová tvrdost]]></PRODUCT>
+    <DESCRIPTION><![CDATA[<p data-path-to-node="4">Kapkový test <b data-path-to-node="4" data-index-in-node="13">JBL PROAQUATEST KH</b> je rychlý a spolehlivý diagnostický nástroj určený ke stanovení uhličitanové tvrdosti (KH) ve sladkovodních i mořských akváriích a zahradních jezírkách.</p>
+
+<h3 data-path-to-node="5">Hlavní vlastnosti a výhody</h3>
+<ul data-path-to-node="6">
+ 	<li>
+<p data-path-to-node="6,0,0"><b data-path-to-node="6,0,0" data-index-in-node="0">Klíč ke stabilnímu pH:</b> Uhličitanová tvrdost působí jako pufrační systém – udržuje stabilní hodnotu pH a zabraňuje nebezpečným výkyvům (tzv. "pH šoku"), které mohou ohrozit ryby i užitečné bakterie.</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,1,0"><b data-path-to-node="6,1,0" data-index-in-node="0">Jednoduchý test změny barvy:</b> Plastovou kyvetu naplníte vzorkem vody a po kapkách přidáváte činidlo. Jakmile se barva změní z modré na žlutou, máte hotovo. Počet kapek přímo odpovídá stupňům uhličitanové tvrdosti (<b data-path-to-node="6,1,0" data-index-in-node="213">1 kapka = 1 °dKH</b>).</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,2,0"><b data-path-to-node="6,2,0" data-index-in-node="0">Univerzální použití:</b> Vhodný pro sladkovodní nádrže, mořské akvaristy i majitele zahradních jezírek.</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,3,0"><b data-path-to-node="6,3,0" data-index-in-node="0">Doporučená frekvence:</b> U nově založených akvárií testujte <b data-path-to-node="6,3,0" data-index-in-node="57">1× týdně</b>, u zavedených nádrží postačí kontrola <b data-path-to-node="6,3,0" data-index-in-node="104">1× měsíčně</b>.</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,4,0"><b data-path-to-node="6,4,0" data-index-in-node="0">Udržitelné balení:</b> Po spotřebování činidla stačí dokoupit výhodnou náhradní náplň (refill).</p>
+</li>
+</ul>
+<h3 data-path-to-node="7">Obsah balení</h3>
+<ul data-path-to-node="8">
+ 	<li>
+<p data-path-to-node="8,0,0">1× kapkové činidlo KH</p>
+</li>
+ 	<li>
+<p data-path-to-node="8,1,0">1× plastová testovací kyveta</p>
+</li>
+ 	<li>
+<p data-path-to-node="8,2,0">Návod k použití</p>
+</li>
+</ul>]]></DESCRIPTION>
+    <URL><![CDATA[https://plnatlamka.cz/obchod/pece-o-vodu/testy-akvarijni-vody/jbl-test-vody-proaquatest-kh-uhlicitanova-tvrdost/]]></URL>
+    <PRICE_VAT>235</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <EAN>4014162056900</EAN>
+    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/ProductDetailZoom-6.jpg]]></IMGURL>
+    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Péče a údržba akvária | Úprava akvarijní vody a testy]]></CATEGORYTEXT>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>67</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+      <DELIVERY_PRICE>65</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>90</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
+      <DELIVERY_PRICE>79</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>78</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
+      <DELIVERY_PRICE>109</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
+      <DELIVERY_PRICE>119</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <MANUFACTURER><![CDATA[JBL]]></MANUFACTURER>
+  </SHOPITEM>
+  <SHOPITEM>
     <ITEM_ID>1061</ITEM_ID>
     <PRODUCTNAME><![CDATA[JBL Akvarijní teploměr Float]]></PRODUCTNAME>
     <PRODUCT><![CDATA[JBL Akvarijní teploměr Float]]></PRODUCT>
@@ -2425,185 +2642,34 @@
     <MANUFACTURER><![CDATA[JBL]]></MANUFACTURER>
   </SHOPITEM>
   <SHOPITEM>
-    <ITEM_ID>1055</ITEM_ID>
-    <PRODUCTNAME><![CDATA[JBL Test vody PROAQUATEST pH 6.0-7.6 na stanovení pH]]></PRODUCTNAME>
-    <PRODUCT><![CDATA[JBL Test vody PROAQUATEST pH 6.0-7.6 na stanovení pH]]></PRODUCT>
-    <DESCRIPTION><![CDATA[<ul>
- 	<li>
-<p data-path-to-node="4">Kapkový test <b data-path-to-node="4" data-index-in-node="13">JBL PROAQUATEST pH 6.0–7.6</b> je vysoce přesný indikátor určený k jemně odstupňovanému měření hodnoty pH ve sladkovodních akváriích i zahradních jezírkách.</p>
+    <ITEM_ID>1078</ITEM_ID>
+    <PRODUCTNAME><![CDATA[JBL Čisticí houbička]]></PRODUCTNAME>
+    <PRODUCT><![CDATA[JBL Čisticí houbička]]></PRODUCT>
+    <DESCRIPTION><![CDATA[<p data-path-to-node="4"><b data-path-to-node="4" data-index-in-node="0">JBL Čisticí houbička</b> je praktický a efektivní pomocník určený pro snadné odstraňování řas, povlaků a nečistot ze skleněných stěn akvárií a terárií.</p>
 
 <h3 data-path-to-node="5">Hlavní vlastnosti a výhody</h3>
 <ul data-path-to-node="6">
  	<li>
-<p data-path-to-node="6,0,0"><b data-path-to-node="6,0,0" data-index-in-node="0">Jemné odstupňování (po 0,2 pH):</b> Umožňuje velmi přesné sledování i drobných výkyvů pH v citlivém rozmezí od 6,0 do 7,6.</p>
+<p data-path-to-node="6,0,0"><b data-path-to-node="6,0,0" data-index-in-node="0">Šetrné a důkladné čištění:</b> Robustní struktura houby účinně stírá nečistoty a řasy ze skla bez nutnosti použití jakékoliv chemie.</p>
 </li>
  	<li>
-<p data-path-to-node="6,1,0"><b data-path-to-node="6,1,0" data-index-in-node="0">Ideální pro CO2 hnojení:</b> Nezbytný pomocník pro správné nastavení dávkování <span class="math-inline" data-math="CO_2" data-index-in-node="75">$CO_2$</span> a udržení stabilního prostředí pro ryby i rostliny.</p>
+<p data-path-to-node="6,1,0"><b data-path-to-node="6,1,0" data-index-in-node="0">100% bezpečný materiál:</b> Vyrobena ze zcela neutrálního materiálu, ze kterého se do vody neuvolňují žádné škodlivé látky. Je naprosto bezpečná pro ryby, krevety, plže i akvarijní rostliny.</p>
 </li>
  	<li>
-<p data-path-to-node="6,2,0"><b data-path-to-node="6,2,0" data-index-in-node="0">Komparační systém:</b> Laboratorní blok vyrovnává případné zabarvení akvarijní vody (např. od rašeliny nebo kořenů) a zaručuje tak 100% spolehlivé odečtení výsledku z barevné stupnice.</p>
+<p data-path-to-node="6,2,0"><b data-path-to-node="6,2,0" data-index-in-node="0">Snadná manipulace:</b> Houbička se velmi dobře drží a umožňuje pohodlné vedení po vnitřní i vnější straně stěn nádrže.</p>
 </li>
  	<li>
-<p data-path-to-node="6,3,0"><b data-path-to-node="6,3,0" data-index-in-node="0">Pro citlivé živočichy:</b> Perfektní volba pro chovatele náročnějších ryb (např. terčovců, cichlidek) a krevetek vyžadujících mírně kyselou až neutrální vodu.</p>
-</li>
- 	<li>
-<p data-path-to-node="6,4,0"><b data-path-to-node="6,4,0" data-index-in-node="0">Udržitelné řešení:</b> Po spotřebování činidla stačí zakoupit náhradní náplň (refill).</p>
+<p data-path-to-node="6,3,0"><b data-path-to-node="6,3,0" data-index-in-node="0">Všestranné použití:</b> Vhodná pro sladkovodní akvária, mořská akvária i terária.</p>
 </li>
 </ul>
-</li>
-</ul>]]></DESCRIPTION>
-    <URL><![CDATA[https://plnatlamka.cz/obchod/pece-o-vodu/testy-akvarijni-vody/jbl-test-vody-proaquatest-ph-6-0-7-6-na-stanoveni-ph/]]></URL>
-    <PRICE_VAT>265</PRICE_VAT>
+<h3 data-path-to-node="7">Použití</h3>
+<p data-path-to-node="8">Přejíždějte houbičkou po znečištěných skleněných plochách akvária. Po dokončení údržby houbičku důkladně opláchněte pod čistou tekoucí vodou (nikdy nepoužívejte mýdla ani jiné čisticí prostředky).</p>]]></DESCRIPTION>
+    <URL><![CDATA[https://plnatlamka.cz/obchod/prislusenstvi/sterky-na-rasy/jbl-cistici-houbicka/]]></URL>
+    <PRICE_VAT>60</PRICE_VAT>
     <DELIVERY_DATE>0</DELIVERY_DATE>
-    <EAN>4014162057013</EAN>
-    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/ProductDetailZoom-4.jpg]]></IMGURL>
-    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Péče a údržba akvária | Úprava akvarijní vody a testy]]></CATEGORYTEXT>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>67</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-      <DELIVERY_PRICE>65</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>90</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
-      <DELIVERY_PRICE>79</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>78</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
-      <DELIVERY_PRICE>109</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
-      <DELIVERY_PRICE>119</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <MANUFACTURER><![CDATA[JBL]]></MANUFACTURER>
-  </SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>1057</ITEM_ID>
-    <PRODUCTNAME><![CDATA[JBL Test vody ProAquaTest NO2 Nitrit]]></PRODUCTNAME>
-    <PRODUCT><![CDATA[JBL Test vody ProAquaTest NO2 Nitrit]]></PRODUCT>
-    <DESCRIPTION><![CDATA[<p data-path-to-node="4">Kapkový test <b data-path-to-node="4" data-index-in-node="13">JBL PROAQUATEST NO2 Nitrit</b> je klíčovým diagnostickým nástrojem pro rychlou a přesnou kontrolu obsahu nebezpečných dusitanů (<span class="math-inline" data-math="\text{NO}_2" data-index-in-node="137">$\text{NO}_2$</span>) ve sladkovodních i mořských akváriích a zahradních jezírkách.</p>
-
-<h3 data-path-to-node="5">Hlavní vlastnosti a výhody</h3>
-<ul data-path-to-node="6">
- 	<li>
-<p data-path-to-node="6,0,0"><b data-path-to-node="6,0,0" data-index-in-node="0">Ochrana před otravou ryb:</b> Dusitany jsou pro akvarijní živočichy prudce jedovaté, protože blokují přenos kyslíku v krvi. Test vám umožní včas zachytit jejich nebezpečný nárůst a zakročit (např. výměnou vody).</p>
-</li>
- 	<li>
-<p data-path-to-node="6,1,0"><b data-path-to-node="6,1,0" data-index-in-node="0">Nezbytný při zakládání akvária:</b> Ideální pomocník pro sledování tzv. „nitritového šoku“ během záběhu nového akvária, kdy se teprve vytváří kolonie užitečných čistících bakterií.</p>
-</li>
- 	<li>
-<p data-path-to-node="6,2,0"><b data-path-to-node="6,2,0" data-index-in-node="0">Laboratorní komparační systém:</b> Unikátní blok s porovnávacími zkumavkami kompenzuje i případné přirozené zbarvení vody (např. výluhy z kořenů či rašeliny) a zaručuje tak 100% spolehlivé odečtení barevného výsledku.</p>
-</li>
- 	<li>
-<p data-path-to-node="6,3,0"><b data-path-to-node="6,3,0" data-index-in-node="0">Snadné vyhodnocení:</b> Přehledná barevná stupnice umožňuje přesné určení koncentrace <span class="math-inline" data-math="\text{NO}_2" data-index-in-node="82">$\text{NO}_2$</span> v rozmezí 0,01 až 1,0 mg/l.</p>
-</li>
- 	<li>
-<p data-path-to-node="6,4,0"><b data-path-to-node="6,4,0" data-index-in-node="0">Ekologické doplňování:</b> Po vyčerpání testovacích činidel stačí zakoupit pouze výhodnou náhradní náplň (refill).</p>
-</li>
-</ul>]]></DESCRIPTION>
-    <URL><![CDATA[https://plnatlamka.cz/obchod/pece-o-vodu/testy-akvarijni-vody/jbl-test-vody-proaquatest-no2-nitrit/]]></URL>
-    <PRICE_VAT>340</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <EAN>4014162056948</EAN>
-    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/ProductDetailZoom-5.jpg]]></IMGURL>
-    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Péče a údržba akvária | Úprava akvarijní vody a testy]]></CATEGORYTEXT>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>67</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-      <DELIVERY_PRICE>65</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>90</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
-      <DELIVERY_PRICE>79</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>78</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
-      <DELIVERY_PRICE>109</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
-      <DELIVERY_PRICE>119</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <MANUFACTURER><![CDATA[JBL]]></MANUFACTURER>
-  </SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>1059</ITEM_ID>
-    <PRODUCTNAME><![CDATA[JBL Test vody PROAQUATEST KH, uhličitanová tvrdost]]></PRODUCTNAME>
-    <PRODUCT><![CDATA[JBL Test vody PROAQUATEST KH, uhličitanová tvrdost]]></PRODUCT>
-    <DESCRIPTION><![CDATA[<p data-path-to-node="4">Kapkový test <b data-path-to-node="4" data-index-in-node="13">JBL PROAQUATEST KH</b> je rychlý a spolehlivý diagnostický nástroj určený ke stanovení uhličitanové tvrdosti (KH) ve sladkovodních i mořských akváriích a zahradních jezírkách.</p>
-
-<h3 data-path-to-node="5">Hlavní vlastnosti a výhody</h3>
-<ul data-path-to-node="6">
- 	<li>
-<p data-path-to-node="6,0,0"><b data-path-to-node="6,0,0" data-index-in-node="0">Klíč ke stabilnímu pH:</b> Uhličitanová tvrdost působí jako pufrační systém – udržuje stabilní hodnotu pH a zabraňuje nebezpečným výkyvům (tzv. "pH šoku"), které mohou ohrozit ryby i užitečné bakterie.</p>
-</li>
- 	<li>
-<p data-path-to-node="6,1,0"><b data-path-to-node="6,1,0" data-index-in-node="0">Jednoduchý test změny barvy:</b> Plastovou kyvetu naplníte vzorkem vody a po kapkách přidáváte činidlo. Jakmile se barva změní z modré na žlutou, máte hotovo. Počet kapek přímo odpovídá stupňům uhličitanové tvrdosti (<b data-path-to-node="6,1,0" data-index-in-node="213">1 kapka = 1 °dKH</b>).</p>
-</li>
- 	<li>
-<p data-path-to-node="6,2,0"><b data-path-to-node="6,2,0" data-index-in-node="0">Univerzální použití:</b> Vhodný pro sladkovodní nádrže, mořské akvaristy i majitele zahradních jezírek.</p>
-</li>
- 	<li>
-<p data-path-to-node="6,3,0"><b data-path-to-node="6,3,0" data-index-in-node="0">Doporučená frekvence:</b> U nově založených akvárií testujte <b data-path-to-node="6,3,0" data-index-in-node="57">1× týdně</b>, u zavedených nádrží postačí kontrola <b data-path-to-node="6,3,0" data-index-in-node="104">1× měsíčně</b>.</p>
-</li>
- 	<li>
-<p data-path-to-node="6,4,0"><b data-path-to-node="6,4,0" data-index-in-node="0">Udržitelné balení:</b> Po spotřebování činidla stačí dokoupit výhodnou náhradní náplň (refill).</p>
-</li>
-</ul>
-<h3 data-path-to-node="7">Obsah balení</h3>
-<ul data-path-to-node="8">
- 	<li>
-<p data-path-to-node="8,0,0">1× kapkové činidlo KH</p>
-</li>
- 	<li>
-<p data-path-to-node="8,1,0">1× plastová testovací kyveta</p>
-</li>
- 	<li>
-<p data-path-to-node="8,2,0">Návod k použití</p>
-</li>
-</ul>]]></DESCRIPTION>
-    <URL><![CDATA[https://plnatlamka.cz/obchod/pece-o-vodu/testy-akvarijni-vody/jbl-test-vody-proaquatest-kh-uhlicitanova-tvrdost/]]></URL>
-    <PRICE_VAT>235</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <EAN>4014162056900</EAN>
-    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/ProductDetailZoom-6.jpg]]></IMGURL>
-    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Péče a údržba akvária | Úprava akvarijní vody a testy]]></CATEGORYTEXT>
+    <EAN>4014162613806</EAN>
+    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/ProductDetailZoom-14.jpg]]></IMGURL>
+    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvaristické potřeby]]></CATEGORYTEXT>
     <DELIVERY>
       <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
       <DELIVERY_PRICE>67</DELIVERY_PRICE>
@@ -2908,72 +2974,6 @@
       <DELIVERY_PRICE>119</DELIVERY_PRICE>
       <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
     </DELIVERY>
-  </SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>1078</ITEM_ID>
-    <PRODUCTNAME><![CDATA[JBL Čisticí houbička]]></PRODUCTNAME>
-    <PRODUCT><![CDATA[JBL Čisticí houbička]]></PRODUCT>
-    <DESCRIPTION><![CDATA[<p data-path-to-node="4"><b data-path-to-node="4" data-index-in-node="0">JBL Čisticí houbička</b> je praktický a efektivní pomocník určený pro snadné odstraňování řas, povlaků a nečistot ze skleněných stěn akvárií a terárií.</p>
-
-<h3 data-path-to-node="5">Hlavní vlastnosti a výhody</h3>
-<ul data-path-to-node="6">
- 	<li>
-<p data-path-to-node="6,0,0"><b data-path-to-node="6,0,0" data-index-in-node="0">Šetrné a důkladné čištění:</b> Robustní struktura houby účinně stírá nečistoty a řasy ze skla bez nutnosti použití jakékoliv chemie.</p>
-</li>
- 	<li>
-<p data-path-to-node="6,1,0"><b data-path-to-node="6,1,0" data-index-in-node="0">100% bezpečný materiál:</b> Vyrobena ze zcela neutrálního materiálu, ze kterého se do vody neuvolňují žádné škodlivé látky. Je naprosto bezpečná pro ryby, krevety, plže i akvarijní rostliny.</p>
-</li>
- 	<li>
-<p data-path-to-node="6,2,0"><b data-path-to-node="6,2,0" data-index-in-node="0">Snadná manipulace:</b> Houbička se velmi dobře drží a umožňuje pohodlné vedení po vnitřní i vnější straně stěn nádrže.</p>
-</li>
- 	<li>
-<p data-path-to-node="6,3,0"><b data-path-to-node="6,3,0" data-index-in-node="0">Všestranné použití:</b> Vhodná pro sladkovodní akvária, mořská akvária i terária.</p>
-</li>
-</ul>
-<h3 data-path-to-node="7">Použití</h3>
-<p data-path-to-node="8">Přejíždějte houbičkou po znečištěných skleněných plochách akvária. Po dokončení údržby houbičku důkladně opláchněte pod čistou tekoucí vodou (nikdy nepoužívejte mýdla ani jiné čisticí prostředky).</p>]]></DESCRIPTION>
-    <URL><![CDATA[https://plnatlamka.cz/obchod/prislusenstvi/sterky-na-rasy/jbl-cistici-houbicka/]]></URL>
-    <PRICE_VAT>60</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <EAN>4014162613806</EAN>
-    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/ProductDetailZoom-14.jpg]]></IMGURL>
-    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvaristické potřeby]]></CATEGORYTEXT>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>67</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-      <DELIVERY_PRICE>65</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>90</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
-      <DELIVERY_PRICE>79</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>78</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
-      <DELIVERY_PRICE>109</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
-      <DELIVERY_PRICE>119</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <MANUFACTURER><![CDATA[JBL]]></MANUFACTURER>
   </SHOPITEM>
   <SHOPITEM>
     <ITEM_ID>1080</ITEM_ID>
@@ -3497,158 +3497,6 @@ Dodržujte doporučené dávkování. S přípravkem zacházejte obezřetně, v
     <MANUFACTURER><![CDATA[ESHA]]></MANUFACTURER>
   </SHOPITEM>
   <SHOPITEM>
-    <ITEM_ID>1102</ITEM_ID>
-    <PRODUCTNAME><![CDATA[eSHa HEXAMITA 20 ml]]></PRODUCTNAME>
-    <PRODUCT><![CDATA[eSHa HEXAMITA 20 ml]]></PRODUCT>
-    <DESCRIPTION><![CDATA[<strong>eSHa Přípravek HEXAMITA 20 ml na 800 l akvarijní vody</strong>
-
-<strong>Schvalovací číslo: 353-22/C</strong>
-
-eSHa HEXAMITA představuje veterinární přípravek, kterého si chovatelé terčovců a cichlid obzvláště cení. Největší problém, se kterým se setkávají pěstitelé cichlid, terčovců, skalárů a tlamovců, jsou jejich často se vyskytující nemoci. Tím, že ryby nežijí v optimální vodě, snižuje se jejich odolnost a stanou se tak snadno obětí nejrůznějších parazitů jako je Octomitus, Hexamita atd. Ti způsobují onemocnění triviálně nazývané “děrovitost”. Přípravek eSHa HEXAMITA pozměňuje vodu akvária v příznivém smyslu pro ryby a má na ně velmi pozitivní vliv.
-
-<strong>1 ml obsahuje: </strong><a name="_Hlk113529350"></a>ethakridin laktát 6,7 mg, Cu2+ 2,8 mg, akriflavin chlorid 2 mg, methylrosanilin chlorid 6,3 µg.
-
-<strong>Návod k použití</strong>
-
-K dávkování po kapkách obraťte lahvičku a stlačujte průhlednou pipetu (20 kapek = 1ml).
-
-První den se dávkuje 25 kapek na 100 litrů vody. Druhý a třetí den 12 kapek na 100 litrů vody. Přípravek musíte použít přímo ve svém akváriu, a nikoliv v separátní nádrži, protože jinak by se symptomy po odeznění mohly opět vrátit. Pokračujte ve filtraci přes filtrační vatu (vyřaďte umělé pryskyřice, iontoměniče a ultrafialové záření).
-
-<strong><span lang="PL">Kdy je vhodné přípravek použít</span></strong>
-
-<span lang="PL">Malá nebo žádná chuť ke krmení, těžkopádné reakce a “vločkovitá kůže” jsou příznaky napadení ryby hexamitou. Jakmile se některá rybka odděluje nebo je ostatními rybkami odpuzována, je důvodné podezření na tuto infekci. Ve druhém stádiu nastupují přehnaná lekavost, tmavé zbarvení a kalné oči. V poslední fázi se objevuje rychle se rozmáhající rozpad kůže a kráterovité otvory na čele.</span>
-
-<span lang="PL">Zmírnit příznaky můžete pomocí přípravku eSHa HEXAMITA.</span>
-
-<span lang="PL">Přípravek eSHa HEXAMITA může být používán společně s přípravkem eSHa EXIT při standardním dávkování. Tím se dosáhne ještě rychlejšího zlepšení stavu ryb.</span>
-
-<strong>Vzájemné interakce s jinými přípravky</strong>
-
-• Můžete pokračovat ve filtrování přes neadsorbující média, jako jsou např. vata, písek, štěrk apod.
-
-• Filtr s adsorbujícími médii vždy vyřaďte (např. aktivní uhlí, jinak by mohlo docházet k reakcím).
-
-• Každý měsíc pravidelně vyměňujte 20-25 % vody v nádrži.
-
-• Jestliže během ošetření tímto přípravkem nebo potom vyměňujete vodu, počítejte s tím, že s vodou odstraňujete také část přípravku! Ztracené množství přípravku pak nahraďte odpovídajícím počtem kapek.
-
-• Obsah filtru je potřeba pravidelně čistit. Filtrujte ve dne v noci! Jestliže vypnete filtr, postarejte se o dodávku kyslíku (např. vzduchováním).
-
-• Umělé pryskyřice a ultrafialové lampy během dávkování přípravku vyřaďte z provozu, neboť mohou za určitých okolností ovlivňovat účinek použitého přípravku.
-
-• Různé přípravky společně používejte pouze když to výrobce doporučuje.
-
-<span lang="NL">• Oxidační činidla (peroxid vodíku, halogeny), kondicionery vody, umělé pryskyřice a ultra- fialové světlo ovlivňují působení mnoha léků v důsledku oxidace, absorpce nebo redukce. Často stačí vyměnit ošetřenou vodu (30-50 %) za obvykle používanou čistou.</span>
-
-<span lang="NL">• Při komplikacích, ať již jakéhokoliv druhu, ihned vyměňte část vody a kontaktujte svůj odborný obchod.</span>
-
-<span lang="NL"><strong>Doporučení:</strong></span>
-
-<span lang="NL">Pro eliminaci nepříznivých faktorů se doporučuje použít přípravek eSHa OPTIMA (kombinace stopových prvků, minerálních látek, atd.). Tím se posílí přirozená odolnost ryb, imunita a urychlí jejich zotavování.</span>
-
-<strong>UPOZORNĚNÍ</strong>
-
-Uchovávejte mimo dohled a dosah dětí. Veterinární přípravek. Pouze pro zvířata.
-
-Lahvičku s přípravkem ukládejte do původního balení, včetně letáčku.
-
-Určeno pouze pro okrasné rybky. Přípravek se nesmí používat k ošetření ryb, včetně jiker a plůdku, určených k produkci potravin.
-
-Dodržujte doporučené dávkování. S přípravkem zacházejte obezřetně, vyvarujte se kontaktu s očima nebo kůží. Nepoužívejte po exspiraci.]]></DESCRIPTION>
-    <URL><![CDATA[https://plnatlamka.cz/obchod/pece-o-vodu/leciva-pro-ryby/esha-hexamita-20-ml/]]></URL>
-    <PRICE_VAT>299</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <EAN>8712592420044</EAN>
-    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/ProductDetail-2.jpg]]></IMGURL>
-    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Péče a údržba akvária | Úprava akvarijní vody a testy]]></CATEGORYTEXT>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>67</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-      <DELIVERY_PRICE>65</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>90</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
-      <DELIVERY_PRICE>79</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>78</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
-      <DELIVERY_PRICE>109</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
-      <DELIVERY_PRICE>119</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <MANUFACTURER><![CDATA[ESHA]]></MANUFACTURER>
-  </SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>1104</ITEM_ID>
-    <PRODUCTNAME><![CDATA[HOBBY Příslušenství Nůžky, přímé, 240 mm]]></PRODUCTNAME>
-    <PRODUCT><![CDATA[HOBBY Příslušenství Nůžky, přímé, 240 mm]]></PRODUCT>
-    <DESCRIPTION><![CDATA[<div class="n6owBd awi2gc" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-hveid="CAAIBhAA" data-processed="true" data-complete="true" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 12px 0px 16px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);">Profesionální nůžky z nerezové oceli o délce 240 mm, určené pro precizní střih a tvarování akvarijních rostlin.<!--TgQPHd||[]--></div>
-<div class="n6owBd awi2gc" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-hveid="CAAIBxAA" data-processed="true" data-complete="true" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 12px 0px 16px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);">Klíčové vlastnosti<!--TgQPHd||[]--></div>
-<div class="n6owBd awi2gc" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-hveid="CAAICBAA" data-complete="true" data-processed="true" aria-owns="action-menu-parent-container" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 12px 0px 16px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);">Úhel ohybu 30 stupňů umožňuje pohodlné zastřihování kobercových rostlin, mechů a těžko přístupných míst.<br data-sfc-root="ep" data-sfc-pl="||[]" data-sfc-cb="" data-complete="true" data-processed="true" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);" />Kvalitní nerezová ocel zajišťuje dlouhou životnost, ostrost a vysokou odolnost vůči korozi.<br data-sfc-root="ep" data-sfc-pl="||[]" data-sfc-cb="" data-complete="true" data-processed="true" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);" />Ergonomický tvar výborně padne do ruky a neunavuje prsty ani při delším aquascapingu.<br data-sfc-root="ep" data-sfc-pl="||[]" data-sfc-cb="" data-complete="true" data-processed="true" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);" />Rozměry délky činí 240 mm a tloušťka profilu je 4 mm.</div>]]></DESCRIPTION>
-    <URL><![CDATA[https://plnatlamka.cz/obchod/prislusenstvi/nuzky-a-pinzety/hobby-prislusenstvi-nuzky-prime-240-mm/]]></URL>
-    <PRICE_VAT>509</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <EAN>4011444800183</EAN>
-    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/ProductDetailZoom-20.jpg]]></IMGURL>
-    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvaristické potřeby]]></CATEGORYTEXT>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>67</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-      <DELIVERY_PRICE>65</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>90</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
-      <DELIVERY_PRICE>79</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>78</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
-      <DELIVERY_PRICE>109</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
-      <DELIVERY_PRICE>119</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <MANUFACTURER><![CDATA[ESHA]]></MANUFACTURER>
-  </SHOPITEM>
-  <SHOPITEM>
     <ITEM_ID>1047</ITEM_ID>
     <PRODUCTNAME><![CDATA[MACENAUER Bioakvacit 32x7x5 cm jemný,PPI 30]]></PRODUCTNAME>
     <PRODUCT><![CDATA[MACENAUER Bioakvacit 32x7x5 cm jemný,PPI 30]]></PRODUCT>
@@ -3840,6 +3688,158 @@ PPI 30 - pro akvaristiku
       <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
     </DELIVERY>
     <MANUFACTURER><![CDATA[JBL]]></MANUFACTURER>
+  </SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>1102</ITEM_ID>
+    <PRODUCTNAME><![CDATA[eSHa HEXAMITA 20 ml]]></PRODUCTNAME>
+    <PRODUCT><![CDATA[eSHa HEXAMITA 20 ml]]></PRODUCT>
+    <DESCRIPTION><![CDATA[<strong>eSHa Přípravek HEXAMITA 20 ml na 800 l akvarijní vody</strong>
+
+<strong>Schvalovací číslo: 353-22/C</strong>
+
+eSHa HEXAMITA představuje veterinární přípravek, kterého si chovatelé terčovců a cichlid obzvláště cení. Největší problém, se kterým se setkávají pěstitelé cichlid, terčovců, skalárů a tlamovců, jsou jejich často se vyskytující nemoci. Tím, že ryby nežijí v optimální vodě, snižuje se jejich odolnost a stanou se tak snadno obětí nejrůznějších parazitů jako je Octomitus, Hexamita atd. Ti způsobují onemocnění triviálně nazývané “děrovitost”. Přípravek eSHa HEXAMITA pozměňuje vodu akvária v příznivém smyslu pro ryby a má na ně velmi pozitivní vliv.
+
+<strong>1 ml obsahuje: </strong><a name="_Hlk113529350"></a>ethakridin laktát 6,7 mg, Cu2+ 2,8 mg, akriflavin chlorid 2 mg, methylrosanilin chlorid 6,3 µg.
+
+<strong>Návod k použití</strong>
+
+K dávkování po kapkách obraťte lahvičku a stlačujte průhlednou pipetu (20 kapek = 1ml).
+
+První den se dávkuje 25 kapek na 100 litrů vody. Druhý a třetí den 12 kapek na 100 litrů vody. Přípravek musíte použít přímo ve svém akváriu, a nikoliv v separátní nádrži, protože jinak by se symptomy po odeznění mohly opět vrátit. Pokračujte ve filtraci přes filtrační vatu (vyřaďte umělé pryskyřice, iontoměniče a ultrafialové záření).
+
+<strong><span lang="PL">Kdy je vhodné přípravek použít</span></strong>
+
+<span lang="PL">Malá nebo žádná chuť ke krmení, těžkopádné reakce a “vločkovitá kůže” jsou příznaky napadení ryby hexamitou. Jakmile se některá rybka odděluje nebo je ostatními rybkami odpuzována, je důvodné podezření na tuto infekci. Ve druhém stádiu nastupují přehnaná lekavost, tmavé zbarvení a kalné oči. V poslední fázi se objevuje rychle se rozmáhající rozpad kůže a kráterovité otvory na čele.</span>
+
+<span lang="PL">Zmírnit příznaky můžete pomocí přípravku eSHa HEXAMITA.</span>
+
+<span lang="PL">Přípravek eSHa HEXAMITA může být používán společně s přípravkem eSHa EXIT při standardním dávkování. Tím se dosáhne ještě rychlejšího zlepšení stavu ryb.</span>
+
+<strong>Vzájemné interakce s jinými přípravky</strong>
+
+• Můžete pokračovat ve filtrování přes neadsorbující média, jako jsou např. vata, písek, štěrk apod.
+
+• Filtr s adsorbujícími médii vždy vyřaďte (např. aktivní uhlí, jinak by mohlo docházet k reakcím).
+
+• Každý měsíc pravidelně vyměňujte 20-25 % vody v nádrži.
+
+• Jestliže během ošetření tímto přípravkem nebo potom vyměňujete vodu, počítejte s tím, že s vodou odstraňujete také část přípravku! Ztracené množství přípravku pak nahraďte odpovídajícím počtem kapek.
+
+• Obsah filtru je potřeba pravidelně čistit. Filtrujte ve dne v noci! Jestliže vypnete filtr, postarejte se o dodávku kyslíku (např. vzduchováním).
+
+• Umělé pryskyřice a ultrafialové lampy během dávkování přípravku vyřaďte z provozu, neboť mohou za určitých okolností ovlivňovat účinek použitého přípravku.
+
+• Různé přípravky společně používejte pouze když to výrobce doporučuje.
+
+<span lang="NL">• Oxidační činidla (peroxid vodíku, halogeny), kondicionery vody, umělé pryskyřice a ultra- fialové světlo ovlivňují působení mnoha léků v důsledku oxidace, absorpce nebo redukce. Často stačí vyměnit ošetřenou vodu (30-50 %) za obvykle používanou čistou.</span>
+
+<span lang="NL">• Při komplikacích, ať již jakéhokoliv druhu, ihned vyměňte část vody a kontaktujte svůj odborný obchod.</span>
+
+<span lang="NL"><strong>Doporučení:</strong></span>
+
+<span lang="NL">Pro eliminaci nepříznivých faktorů se doporučuje použít přípravek eSHa OPTIMA (kombinace stopových prvků, minerálních látek, atd.). Tím se posílí přirozená odolnost ryb, imunita a urychlí jejich zotavování.</span>
+
+<strong>UPOZORNĚNÍ</strong>
+
+Uchovávejte mimo dohled a dosah dětí. Veterinární přípravek. Pouze pro zvířata.
+
+Lahvičku s přípravkem ukládejte do původního balení, včetně letáčku.
+
+Určeno pouze pro okrasné rybky. Přípravek se nesmí používat k ošetření ryb, včetně jiker a plůdku, určených k produkci potravin.
+
+Dodržujte doporučené dávkování. S přípravkem zacházejte obezřetně, vyvarujte se kontaktu s očima nebo kůží. Nepoužívejte po exspiraci.]]></DESCRIPTION>
+    <URL><![CDATA[https://plnatlamka.cz/obchod/pece-o-vodu/leciva-pro-ryby/esha-hexamita-20-ml/]]></URL>
+    <PRICE_VAT>299</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <EAN>8712592420044</EAN>
+    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/ProductDetail-2.jpg]]></IMGURL>
+    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Péče a údržba akvária | Úprava akvarijní vody a testy]]></CATEGORYTEXT>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>67</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+      <DELIVERY_PRICE>65</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>90</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
+      <DELIVERY_PRICE>79</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>78</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
+      <DELIVERY_PRICE>109</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
+      <DELIVERY_PRICE>119</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <MANUFACTURER><![CDATA[ESHA]]></MANUFACTURER>
+  </SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>1104</ITEM_ID>
+    <PRODUCTNAME><![CDATA[HOBBY Příslušenství Nůžky, přímé, 240 mm]]></PRODUCTNAME>
+    <PRODUCT><![CDATA[HOBBY Příslušenství Nůžky, přímé, 240 mm]]></PRODUCT>
+    <DESCRIPTION><![CDATA[<div class="n6owBd awi2gc" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-hveid="CAAIBhAA" data-processed="true" data-complete="true" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 12px 0px 16px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);">Profesionální nůžky z nerezové oceli o délce 240 mm, určené pro precizní střih a tvarování akvarijních rostlin.<!--TgQPHd||[]--></div>
+<div class="n6owBd awi2gc" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-hveid="CAAIBxAA" data-processed="true" data-complete="true" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 12px 0px 16px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);">Klíčové vlastnosti<!--TgQPHd||[]--></div>
+<div class="n6owBd awi2gc" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-hveid="CAAICBAA" data-complete="true" data-processed="true" aria-owns="action-menu-parent-container" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 12px 0px 16px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);">Úhel ohybu 30 stupňů umožňuje pohodlné zastřihování kobercových rostlin, mechů a těžko přístupných míst.<br data-sfc-root="ep" data-sfc-pl="||[]" data-sfc-cb="" data-complete="true" data-processed="true" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);" />Kvalitní nerezová ocel zajišťuje dlouhou životnost, ostrost a vysokou odolnost vůči korozi.<br data-sfc-root="ep" data-sfc-pl="||[]" data-sfc-cb="" data-complete="true" data-processed="true" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);" />Ergonomický tvar výborně padne do ruky a neunavuje prsty ani při delším aquascapingu.<br data-sfc-root="ep" data-sfc-pl="||[]" data-sfc-cb="" data-complete="true" data-processed="true" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);" />Rozměry délky činí 240 mm a tloušťka profilu je 4 mm.</div>]]></DESCRIPTION>
+    <URL><![CDATA[https://plnatlamka.cz/obchod/prislusenstvi/nuzky-a-pinzety/hobby-prislusenstvi-nuzky-prime-240-mm/]]></URL>
+    <PRICE_VAT>509</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <EAN>4011444800183</EAN>
+    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/ProductDetailZoom-20.jpg]]></IMGURL>
+    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvaristické potřeby]]></CATEGORYTEXT>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>67</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+      <DELIVERY_PRICE>65</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>90</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
+      <DELIVERY_PRICE>79</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>78</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
+      <DELIVERY_PRICE>109</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
+      <DELIVERY_PRICE>119</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <MANUFACTURER><![CDATA[ESHA]]></MANUFACTURER>
   </SHOPITEM>
   <SHOPITEM>
     <ITEM_ID>861</ITEM_ID>
@@ -6756,6 +6756,122 @@ Výsledkem je <strong>čistá, průzračná voda</strong>, zdravé ryby a dlouh
     <MANUFACTURER><![CDATA[Aquagrower]]></MANUFACTURER>
   </SHOPITEM>
   <SHOPITEM>
+    <ITEM_ID>538</ITEM_ID>
+    <PRODUCTNAME><![CDATA[AquaGrower Micro Complex - 500 ml]]></PRODUCTNAME>
+    <PRODUCT><![CDATA[AquaGrower Micro Complex - 500 ml]]></PRODUCT>
+    <DESCRIPTION><![CDATA[AquaGrower Micro Complex je profesionální tekuté hnojivo dodávající kompletní škálu stopových prvků (mangan, zinek, bór, molybden, měď, nikl) a železa ve snadno vstřebatelné formě. Obsahuje stabilní chelát DTPA (účinný i v tvrdší vodě) a glukonát železnatý (Fe2+) pro okamžitý příjem rostlinami. Nepoužívá zastaralé zemědělské cheláty na bázi EDTA, které zatěžují akvarijní ekosystém. Vyvážený poměr stopových prvků garantuje 100% bezpečnost pro citlivé krevety a šneky. Účinně potlačuje chlorózu (žloutnutí listů), deformace nových lístků a ztrátu červeného vybarvení. Pro dosažení nejlepších výsledků doporučujeme kombinovat s hnojivem AquaGrower Macro Complex.
+
+<strong>Doporučené dávkování (na 100 l akvarijní vody denně):</strong>
+- Silně osvětlená nádrž s CO2 a stonkovými rostlinami: 4 ml (dodá 0,14 mg/l Fe a 0,02 mg/l Mn)
+- Běžná rostlinná nádrž s CO2: 2–3 ml
+- Low-tech akvárium bez CO2: 1 ml]]></DESCRIPTION>
+    <URL><![CDATA[https://plnatlamka.cz/obchod/pece-o-vodu/hnojivo-pro-akvarijni-rostilny/aquagrower-micro-complex/?attribute_objem=500+ml]]></URL>
+    <PRICE_VAT>199</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <EAN>8594215800019</EAN>
+    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/05/produktove-foto-500ml-Micro-Complex-1-scaled.png]]></IMGURL>
+    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvarijní rostliny]]></CATEGORYTEXT>
+    <PARAM>
+      <PARAM_NAME><![CDATA[objem]]></PARAM_NAME>
+      <VAL><![CDATA[500 ml]]></VAL>
+    </PARAM>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>67</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+      <DELIVERY_PRICE>65</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>90</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
+      <DELIVERY_PRICE>79</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>78</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
+      <DELIVERY_PRICE>109</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
+      <DELIVERY_PRICE>119</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <ITEMGROUP_ID>528</ITEMGROUP_ID>
+    <MANUFACTURER><![CDATA[Aquagrower]]></MANUFACTURER>
+  </SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>539</ITEM_ID>
+    <PRODUCTNAME><![CDATA[AquaGrower Micro Complex - 1000 ml]]></PRODUCTNAME>
+    <PRODUCT><![CDATA[AquaGrower Micro Complex - 1000 ml]]></PRODUCT>
+    <DESCRIPTION><![CDATA[AquaGrower Micro Complex je profesionální tekuté hnojivo dodávající kompletní škálu stopových prvků (mangan, zinek, bór, molybden, měď, nikl) a železa ve snadno vstřebatelné formě. Obsahuje stabilní chelát DTPA (účinný i v tvrdší vodě) a glukonát železnatý (Fe2+) pro okamžitý příjem rostlinami. Nepoužívá zastaralé zemědělské cheláty na bázi EDTA, které zatěžují akvarijní ekosystém. Vyvážený poměr stopových prvků garantuje 100% bezpečnost pro citlivé krevety a šneky. Účinně potlačuje chlorózu (žloutnutí listů), deformace nových lístků a ztrátu červeného vybarvení. Pro dosažení nejlepších výsledků doporučujeme kombinovat s hnojivem AquaGrower Macro Complex.
+
+<strong>Doporučené dávkování (na 100 l akvarijní vody denně):</strong>
+- Silně osvětlená nádrž s CO2 a stonkovými rostlinami: 4 ml (dodá 0,14 mg/l Fe a 0,02 mg/l Mn)
+- Běžná rostlinná nádrž s CO2: 2–3 ml
+- Low-tech akvárium bez CO2: 1 ml]]></DESCRIPTION>
+    <URL><![CDATA[https://plnatlamka.cz/obchod/pece-o-vodu/hnojivo-pro-akvarijni-rostilny/aquagrower-micro-complex/?attribute_objem=1000+ml]]></URL>
+    <PRICE_VAT>369</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <EAN>8594215800026</EAN>
+    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/05/produktove-foto-1000ml-Micro-Complex-1-scaled.png]]></IMGURL>
+    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvarijní rostliny]]></CATEGORYTEXT>
+    <PARAM>
+      <PARAM_NAME><![CDATA[objem]]></PARAM_NAME>
+      <VAL><![CDATA[1000 ml]]></VAL>
+    </PARAM>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>67</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+      <DELIVERY_PRICE>65</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>90</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
+      <DELIVERY_PRICE>79</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>78</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
+      <DELIVERY_PRICE>109</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
+      <DELIVERY_PRICE>119</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <ITEMGROUP_ID>528</ITEMGROUP_ID>
+    <MANUFACTURER><![CDATA[Aquagrower]]></MANUFACTURER>
+  </SHOPITEM>
+  <SHOPITEM>
     <ITEM_ID>540</ITEM_ID>
     <PRODUCTNAME><![CDATA[AquaGrower Macro Complex - 500 ml]]></PRODUCTNAME>
     <PRODUCT><![CDATA[AquaGrower Macro Complex - 500 ml]]></PRODUCT>
@@ -6965,122 +7081,6 @@ Výsledkem je <strong>čistá, průzračná voda</strong>, zdravé ryby a dlouh
       <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
     </DELIVERY>
     <ITEMGROUP_ID>530</ITEMGROUP_ID>
-    <MANUFACTURER><![CDATA[Aquagrower]]></MANUFACTURER>
-  </SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>538</ITEM_ID>
-    <PRODUCTNAME><![CDATA[AquaGrower Micro Complex - 500 ml]]></PRODUCTNAME>
-    <PRODUCT><![CDATA[AquaGrower Micro Complex - 500 ml]]></PRODUCT>
-    <DESCRIPTION><![CDATA[AquaGrower Micro Complex je profesionální tekuté hnojivo dodávající kompletní škálu stopových prvků (mangan, zinek, bór, molybden, měď, nikl) a železa ve snadno vstřebatelné formě. Obsahuje stabilní chelát DTPA (účinný i v tvrdší vodě) a glukonát železnatý (Fe2+) pro okamžitý příjem rostlinami. Nepoužívá zastaralé zemědělské cheláty na bázi EDTA, které zatěžují akvarijní ekosystém. Vyvážený poměr stopových prvků garantuje 100% bezpečnost pro citlivé krevety a šneky. Účinně potlačuje chlorózu (žloutnutí listů), deformace nových lístků a ztrátu červeného vybarvení. Pro dosažení nejlepších výsledků doporučujeme kombinovat s hnojivem AquaGrower Macro Complex.
-
-<strong>Doporučené dávkování (na 100 l akvarijní vody denně):</strong>
-- Silně osvětlená nádrž s CO2 a stonkovými rostlinami: 4 ml (dodá 0,14 mg/l Fe a 0,02 mg/l Mn)
-- Běžná rostlinná nádrž s CO2: 2–3 ml
-- Low-tech akvárium bez CO2: 1 ml]]></DESCRIPTION>
-    <URL><![CDATA[https://plnatlamka.cz/obchod/pece-o-vodu/hnojivo-pro-akvarijni-rostilny/aquagrower-micro-complex/?attribute_objem=500+ml]]></URL>
-    <PRICE_VAT>199</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <EAN>8594215800019</EAN>
-    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/05/produktove-foto-500ml-Micro-Complex-1-scaled.png]]></IMGURL>
-    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvarijní rostliny]]></CATEGORYTEXT>
-    <PARAM>
-      <PARAM_NAME><![CDATA[objem]]></PARAM_NAME>
-      <VAL><![CDATA[500 ml]]></VAL>
-    </PARAM>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>67</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-      <DELIVERY_PRICE>65</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>90</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
-      <DELIVERY_PRICE>79</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>78</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
-      <DELIVERY_PRICE>109</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
-      <DELIVERY_PRICE>119</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <ITEMGROUP_ID>528</ITEMGROUP_ID>
-    <MANUFACTURER><![CDATA[Aquagrower]]></MANUFACTURER>
-  </SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>539</ITEM_ID>
-    <PRODUCTNAME><![CDATA[AquaGrower Micro Complex - 1000 ml]]></PRODUCTNAME>
-    <PRODUCT><![CDATA[AquaGrower Micro Complex - 1000 ml]]></PRODUCT>
-    <DESCRIPTION><![CDATA[AquaGrower Micro Complex je profesionální tekuté hnojivo dodávající kompletní škálu stopových prvků (mangan, zinek, bór, molybden, měď, nikl) a železa ve snadno vstřebatelné formě. Obsahuje stabilní chelát DTPA (účinný i v tvrdší vodě) a glukonát železnatý (Fe2+) pro okamžitý příjem rostlinami. Nepoužívá zastaralé zemědělské cheláty na bázi EDTA, které zatěžují akvarijní ekosystém. Vyvážený poměr stopových prvků garantuje 100% bezpečnost pro citlivé krevety a šneky. Účinně potlačuje chlorózu (žloutnutí listů), deformace nových lístků a ztrátu červeného vybarvení. Pro dosažení nejlepších výsledků doporučujeme kombinovat s hnojivem AquaGrower Macro Complex.
-
-<strong>Doporučené dávkování (na 100 l akvarijní vody denně):</strong>
-- Silně osvětlená nádrž s CO2 a stonkovými rostlinami: 4 ml (dodá 0,14 mg/l Fe a 0,02 mg/l Mn)
-- Běžná rostlinná nádrž s CO2: 2–3 ml
-- Low-tech akvárium bez CO2: 1 ml]]></DESCRIPTION>
-    <URL><![CDATA[https://plnatlamka.cz/obchod/pece-o-vodu/hnojivo-pro-akvarijni-rostilny/aquagrower-micro-complex/?attribute_objem=1000+ml]]></URL>
-    <PRICE_VAT>369</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <EAN>8594215800026</EAN>
-    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/05/produktove-foto-1000ml-Micro-Complex-1-scaled.png]]></IMGURL>
-    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvarijní rostliny]]></CATEGORYTEXT>
-    <PARAM>
-      <PARAM_NAME><![CDATA[objem]]></PARAM_NAME>
-      <VAL><![CDATA[1000 ml]]></VAL>
-    </PARAM>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>67</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-      <DELIVERY_PRICE>65</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>90</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
-      <DELIVERY_PRICE>79</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>78</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
-      <DELIVERY_PRICE>109</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
-      <DELIVERY_PRICE>119</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <ITEMGROUP_ID>528</ITEMGROUP_ID>
     <MANUFACTURER><![CDATA[Aquagrower]]></MANUFACTURER>
   </SHOPITEM>
   <SHOPITEM>
