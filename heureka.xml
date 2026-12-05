@@ -1890,61 +1890,6 @@
     <MANUFACTURER><![CDATA[Aquael]]></MANUFACTURER>
   </SHOPITEM>
   <SHOPITEM>
-    <ITEM_ID>1051</ITEM_ID>
-    <PRODUCTNAME><![CDATA[JBL Test tvrdosti vody PROAQUATEST GH]]></PRODUCTNAME>
-    <PRODUCT><![CDATA[JBL Test tvrdosti vody PROAQUATEST GH]]></PRODUCT>
-    <DESCRIPTION><![CDATA[<h2 class="dont-hide"><small>Rychlotest k určení celkové tvrdosti pro sladkovodní akvária a jezírka</small></h2>
-<ul>
- 	<li>Jednoduchá a spolehlivá kontrola hodnot vody v akváriu i jezírku. Stanovení optimální celkové tvrdosti pro sladkovodní akvária a jezírka</li>
- 	<li>Test změny barvy: plastovou kyvetu naplňte vzorkem vody, po kapkách přidávejte činidlo, dokud se barva nezmění z červené na zelenou. Počet kapek = celková tvrdost</li>
- 	<li>Doba použití: U nově založených akvárií 1x týdně, poté 1x měsíčně</li>
- 	<li>Na stránkách JBL v tematickém světě akvária nebo jezírka najdete podrobné informace k analýzám vody a řešení problémů</li>
- 	<li>Obsah dodávky: 1 rychlotest celk. tvrdosti s činidlem a plastovou kyvetou. Náhradní činidlo se dodává zvlášť</li>
-</ul>]]></DESCRIPTION>
-    <URL><![CDATA[https://plnatlamka.cz/obchod/pece-o-vodu/testy-akvarijni-vody/jbl-test-tvrdosti-vody-proaquatest-gh/]]></URL>
-    <PRICE_VAT>235</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <EAN>4014162056887</EAN>
-    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/ProductDetailZoom-3.jpg]]></IMGURL>
-    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Péče a údržba akvária | Úprava akvarijní vody a testy]]></CATEGORYTEXT>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>67</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-      <DELIVERY_PRICE>65</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>90</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
-      <DELIVERY_PRICE>79</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>78</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
-      <DELIVERY_PRICE>109</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
-      <DELIVERY_PRICE>119</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <MANUFACTURER><![CDATA[JBL]]></MANUFACTURER>
-  </SHOPITEM>
-  <SHOPITEM>
     <ITEM_ID>1021</ITEM_ID>
     <PRODUCTNAME><![CDATA[Pinzeta 27 cm zahnutá Scaper`s Tool]]></PRODUCTNAME>
     <PRODUCT><![CDATA[Pinzeta 27 cm zahnutá Scaper`s Tool]]></PRODUCT>
@@ -2161,6 +2106,61 @@
     <DELIVERY_DATE>0</DELIVERY_DATE>
     <EAN>4014162056924</EAN>
     <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/ProductDetailZoom-2.jpg]]></IMGURL>
+    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Péče a údržba akvária | Úprava akvarijní vody a testy]]></CATEGORYTEXT>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>67</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+      <DELIVERY_PRICE>65</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>90</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
+      <DELIVERY_PRICE>79</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>78</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
+      <DELIVERY_PRICE>109</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
+      <DELIVERY_PRICE>119</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <MANUFACTURER><![CDATA[JBL]]></MANUFACTURER>
+  </SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>1051</ITEM_ID>
+    <PRODUCTNAME><![CDATA[JBL Test tvrdosti vody PROAQUATEST GH]]></PRODUCTNAME>
+    <PRODUCT><![CDATA[JBL Test tvrdosti vody PROAQUATEST GH]]></PRODUCT>
+    <DESCRIPTION><![CDATA[<h2 class="dont-hide"><small>Rychlotest k určení celkové tvrdosti pro sladkovodní akvária a jezírka</small></h2>
+<ul>
+ 	<li>Jednoduchá a spolehlivá kontrola hodnot vody v akváriu i jezírku. Stanovení optimální celkové tvrdosti pro sladkovodní akvária a jezírka</li>
+ 	<li>Test změny barvy: plastovou kyvetu naplňte vzorkem vody, po kapkách přidávejte činidlo, dokud se barva nezmění z červené na zelenou. Počet kapek = celková tvrdost</li>
+ 	<li>Doba použití: U nově založených akvárií 1x týdně, poté 1x měsíčně</li>
+ 	<li>Na stránkách JBL v tematickém světě akvária nebo jezírka najdete podrobné informace k analýzám vody a řešení problémů</li>
+ 	<li>Obsah dodávky: 1 rychlotest celk. tvrdosti s činidlem a plastovou kyvetou. Náhradní činidlo se dodává zvlášť</li>
+</ul>]]></DESCRIPTION>
+    <URL><![CDATA[https://plnatlamka.cz/obchod/pece-o-vodu/testy-akvarijni-vody/jbl-test-tvrdosti-vody-proaquatest-gh/]]></URL>
+    <PRICE_VAT>235</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <EAN>4014162056887</EAN>
+    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/ProductDetailZoom-3.jpg]]></IMGURL>
     <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Péče a údržba akvária | Úprava akvarijní vody a testy]]></CATEGORYTEXT>
     <DELIVERY>
       <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
@@ -2976,113 +2976,6 @@
     <MANUFACTURER><![CDATA[JBL]]></MANUFACTURER>
   </SHOPITEM>
   <SHOPITEM>
-    <ITEM_ID>1091</ITEM_ID>
-    <PRODUCTNAME><![CDATA[eSHa EXIT 20 ml]]></PRODUCTNAME>
-    <PRODUCT><![CDATA[eSHa EXIT 20 ml]]></PRODUCT>
-    <DESCRIPTION><![CDATA[<strong>eSHa Přípravek EXIT 20 ml na 1 000 l akvarijní vody</strong>
-
-<strong>Schvalovací číslo: 355-22/C</strong>
-
-• Vysoce účinný při léčbě krupičky (Ichthyophthirius)
-• Stejně účinný při léčbě obrněnky (Oodinium)
-• Bezpečný preparát pro krevety, šneky a jiné bezobratlé
-• Neobsahuje žádnou měď
-
-Veterinární přípravek pro aplikaci do akvarijní vody, který může napomoci při ošetření ryb při podezření na výskyt vnějších parazitů u ryb (při krupičce).
-
-eSHa<strong> </strong>EXIT napomáhá při ošetření ryb s příznaky napadení vnějšímu parazity, tzv. krupičce.
-
-Ryby se stávají snadnou obětí především tzv. „chovatelských“ nemocí, kterými rozumíme taková onemocnění, jež jsou nebezpečná zejména v nádržích s velmi hustým osídlením ryb a špatnými životními podmínkami. Tato onemocnění se vyskytují i ve volné přírodě, kde však nejsou tak nebezpečná, protože v těchto podmínkách jsou ryby více izolované v důsledku velkých objemů vody.
-
-K takovým onemocněním náleží Ichthyophthirius („krupička“), kterou akvaristé označují někdy také jako Ichthyo a to ve všech formách; dále k nim náleží tzv. Oodinium („sametová nemoc“), kdy se na rybách objevuje v pokročilém stádiu velmi jemná krupice. Oba jednobuněční ektoparaziti se množí dělením. Z nových zárodků se vyvíjí další parazité, tvořící roje volně plovoucí ve vodě, hledající jinou rybu jako dalšího hostitele. Přípravek EXIT napomáhá snížit množství jak matečných původců onemocnění (na kůži a ploutvích), tak volně plovoucích jedinců. Přispívá ke zlepšení péče o ryby a také při výskytu odolných forem, jako je například anglicky zvaný „pepper stip“. U některých forem Ichthio jsou známé velmi odolné kmeny, které se usídlí na rybách, zpočátku neškodí anebo případně leží na dně nádrže jako cysty. Tyto formy však rychle způsobí další nová onemocnění, jakmile se zhorší kvalita vody, nebo se do akvária vysadí nové oslabené ryby. Přípravek EXIT může při takových situacích napomoci ke snížení rizika napadení ryb těmto parazity.
-
-<strong>1 ml obsahuje:</strong> 1 ml roztoku obsahuje: 6,3 mg diaminoakridinu, 0,31 mg oxalátu malachitové zeleně, 0,79 mg methylrosaliniumchloridu a 3,98 mg methylthioniniumchloridu.
-
-<strong>Balení:</strong> 20 ml na 2 000 litrů vody, dále 180 ml, 500 ml a 1000 ml.
-
-<strong>DÁVKOVÁNÍ</strong>
-
-Při dávkování přípravku obraťte lahvičku kapátkem dolů a mačkejte průsvitnou pipetu.
-
-20 kapek = 1 ml.
-
-1. den: 20 kapek na 100 litrů vody 2. den: 10 kapek na 100 litrů vody 3. den: 10 kapek na 100 litrů vody
-
-U velmi odolných kmenů Ichthyo můžete dávkování prodloužit na 4. a 5. den, kdy se dávkuje opět po 10 kapkách na 100 litrů vody.
-
-<strong>POKYNY</strong>
-
-K aplikaci není potřeba ani separátní lázeň, ani zvyšování teploty nebo výměna vody.
-
-Přípravek eSHa<strong> </strong>EXIT se odbourává samovolně. eSHa EXIT může být používáno společně s přípravkem eSHa 2000 při standartním dávkování. Tím se dosáhne ještě širšího působení.
-
-<strong>VZÁJEMNÉ INTERAKCE S JINÝMI PRODUKTY</strong>
-
-* Pokračujte ve filtraci přes filtrační vatu, nikoliv však přes adsorbující média jako je např. aktivní uhlí.
-
-* V průběhu aplikace přípravku vyřaďte z provozu UV-sterilizátory a ionexové pryskyřice, neboť mohou za určitých okolností ovlivnit účinek použitého preparátu.
-
-* Různé kombinace přípravků používejte pouze tehdy, pokud to výrobce doporučuje.
-
-* Oxidační činidla (peroxid vodíku), kondicionéry vody, ionexové pryskyřice a ultrafialové světlo ovlivňují působení mnoha přípravků v důsledku růz­ných procesů, jako je oxidace, redukce nebo adsorpce. Po ukončení aplikace vyměňte 30 až 50% vody za vodu čerstvou.
-
-<strong>DOPORUČENÍ</strong>
-
-Po ošetření Vašich ryb přípravkem eSHa EXIT a eSHa 2000 doporučujeme použít preparát eSHa Optima (kombinace stopových prvků, minerálních látek a vitaminů), stimuluje a rychle zvyšuje přirozenou imunitu na maximum.
-
-<strong>UPOZORNĚNÍ</strong>
-
-Uchovávejte mimo dohled a dosah dětí. Veterinární přípravek. Pouze pro zvířata.
-
-Lahvičku s přípravkem ukládejte do původního balení, včetně letáčku.
-
-Určeno pouze pro okrasné rybky. Přípravek se nesmí používat k ošetření ryb, včetně jiker a plůdku, určených k produkci potravin.
-
-Dodržujte doporučené dávkování. S přípravkem zacházejte obezřetně, vyvarujte se kontaktu s očima nebo kůží. Nepoužívejte po exspiraci.]]></DESCRIPTION>
-    <URL><![CDATA[https://plnatlamka.cz/obchod/pece-o-vodu/leciva-pro-ryby/esha-exit-20-ml/]]></URL>
-    <PRICE_VAT>195</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <EAN>8712592420020</EAN>
-    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/ProductDetailZoom-18.jpg]]></IMGURL>
-    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Péče a údržba akvária | Úprava akvarijní vody a testy]]></CATEGORYTEXT>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>67</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-      <DELIVERY_PRICE>65</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>90</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
-      <DELIVERY_PRICE>79</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>78</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
-      <DELIVERY_PRICE>109</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
-      <DELIVERY_PRICE>119</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <MANUFACTURER><![CDATA[ESHA]]></MANUFACTURER>
-  </SHOPITEM>
-  <SHOPITEM>
     <ITEM_ID>1080</ITEM_ID>
     <PRODUCTNAME><![CDATA[JBL Síťka na ryby 15 cm jemná]]></PRODUCTNAME>
     <PRODUCT><![CDATA[JBL Síťka na ryby 15 cm jemná]]></PRODUCT>
@@ -3458,6 +3351,113 @@ Dodržujte doporučené dávkování. S přípravkem zacházejte obezřetně, v
     <DELIVERY_DATE>0</DELIVERY_DATE>
     <EAN>8712592420013</EAN>
     <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/ProductDetailZoom-17.jpg]]></IMGURL>
+    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Péče a údržba akvária | Úprava akvarijní vody a testy]]></CATEGORYTEXT>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>67</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+      <DELIVERY_PRICE>65</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>90</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
+      <DELIVERY_PRICE>79</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>78</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
+      <DELIVERY_PRICE>109</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
+      <DELIVERY_PRICE>119</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <MANUFACTURER><![CDATA[ESHA]]></MANUFACTURER>
+  </SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>1091</ITEM_ID>
+    <PRODUCTNAME><![CDATA[eSHa EXIT 20 ml]]></PRODUCTNAME>
+    <PRODUCT><![CDATA[eSHa EXIT 20 ml]]></PRODUCT>
+    <DESCRIPTION><![CDATA[<strong>eSHa Přípravek EXIT 20 ml na 1 000 l akvarijní vody</strong>
+
+<strong>Schvalovací číslo: 355-22/C</strong>
+
+• Vysoce účinný při léčbě krupičky (Ichthyophthirius)
+• Stejně účinný při léčbě obrněnky (Oodinium)
+• Bezpečný preparát pro krevety, šneky a jiné bezobratlé
+• Neobsahuje žádnou měď
+
+Veterinární přípravek pro aplikaci do akvarijní vody, který může napomoci při ošetření ryb při podezření na výskyt vnějších parazitů u ryb (při krupičce).
+
+eSHa<strong> </strong>EXIT napomáhá při ošetření ryb s příznaky napadení vnějšímu parazity, tzv. krupičce.
+
+Ryby se stávají snadnou obětí především tzv. „chovatelských“ nemocí, kterými rozumíme taková onemocnění, jež jsou nebezpečná zejména v nádržích s velmi hustým osídlením ryb a špatnými životními podmínkami. Tato onemocnění se vyskytují i ve volné přírodě, kde však nejsou tak nebezpečná, protože v těchto podmínkách jsou ryby více izolované v důsledku velkých objemů vody.
+
+K takovým onemocněním náleží Ichthyophthirius („krupička“), kterou akvaristé označují někdy také jako Ichthyo a to ve všech formách; dále k nim náleží tzv. Oodinium („sametová nemoc“), kdy se na rybách objevuje v pokročilém stádiu velmi jemná krupice. Oba jednobuněční ektoparaziti se množí dělením. Z nových zárodků se vyvíjí další parazité, tvořící roje volně plovoucí ve vodě, hledající jinou rybu jako dalšího hostitele. Přípravek EXIT napomáhá snížit množství jak matečných původců onemocnění (na kůži a ploutvích), tak volně plovoucích jedinců. Přispívá ke zlepšení péče o ryby a také při výskytu odolných forem, jako je například anglicky zvaný „pepper stip“. U některých forem Ichthio jsou známé velmi odolné kmeny, které se usídlí na rybách, zpočátku neškodí anebo případně leží na dně nádrže jako cysty. Tyto formy však rychle způsobí další nová onemocnění, jakmile se zhorší kvalita vody, nebo se do akvária vysadí nové oslabené ryby. Přípravek EXIT může při takových situacích napomoci ke snížení rizika napadení ryb těmto parazity.
+
+<strong>1 ml obsahuje:</strong> 1 ml roztoku obsahuje: 6,3 mg diaminoakridinu, 0,31 mg oxalátu malachitové zeleně, 0,79 mg methylrosaliniumchloridu a 3,98 mg methylthioniniumchloridu.
+
+<strong>Balení:</strong> 20 ml na 2 000 litrů vody, dále 180 ml, 500 ml a 1000 ml.
+
+<strong>DÁVKOVÁNÍ</strong>
+
+Při dávkování přípravku obraťte lahvičku kapátkem dolů a mačkejte průsvitnou pipetu.
+
+20 kapek = 1 ml.
+
+1. den: 20 kapek na 100 litrů vody 2. den: 10 kapek na 100 litrů vody 3. den: 10 kapek na 100 litrů vody
+
+U velmi odolných kmenů Ichthyo můžete dávkování prodloužit na 4. a 5. den, kdy se dávkuje opět po 10 kapkách na 100 litrů vody.
+
+<strong>POKYNY</strong>
+
+K aplikaci není potřeba ani separátní lázeň, ani zvyšování teploty nebo výměna vody.
+
+Přípravek eSHa<strong> </strong>EXIT se odbourává samovolně. eSHa EXIT může být používáno společně s přípravkem eSHa 2000 při standartním dávkování. Tím se dosáhne ještě širšího působení.
+
+<strong>VZÁJEMNÉ INTERAKCE S JINÝMI PRODUKTY</strong>
+
+* Pokračujte ve filtraci přes filtrační vatu, nikoliv však přes adsorbující média jako je např. aktivní uhlí.
+
+* V průběhu aplikace přípravku vyřaďte z provozu UV-sterilizátory a ionexové pryskyřice, neboť mohou za určitých okolností ovlivnit účinek použitého preparátu.
+
+* Různé kombinace přípravků používejte pouze tehdy, pokud to výrobce doporučuje.
+
+* Oxidační činidla (peroxid vodíku), kondicionéry vody, ionexové pryskyřice a ultrafialové světlo ovlivňují působení mnoha přípravků v důsledku růz­ných procesů, jako je oxidace, redukce nebo adsorpce. Po ukončení aplikace vyměňte 30 až 50% vody za vodu čerstvou.
+
+<strong>DOPORUČENÍ</strong>
+
+Po ošetření Vašich ryb přípravkem eSHa EXIT a eSHa 2000 doporučujeme použít preparát eSHa Optima (kombinace stopových prvků, minerálních látek a vitaminů), stimuluje a rychle zvyšuje přirozenou imunitu na maximum.
+
+<strong>UPOZORNĚNÍ</strong>
+
+Uchovávejte mimo dohled a dosah dětí. Veterinární přípravek. Pouze pro zvířata.
+
+Lahvičku s přípravkem ukládejte do původního balení, včetně letáčku.
+
+Určeno pouze pro okrasné rybky. Přípravek se nesmí používat k ošetření ryb, včetně jiker a plůdku, určených k produkci potravin.
+
+Dodržujte doporučené dávkování. S přípravkem zacházejte obezřetně, vyvarujte se kontaktu s očima nebo kůží. Nepoužívejte po exspiraci.]]></DESCRIPTION>
+    <URL><![CDATA[https://plnatlamka.cz/obchod/pece-o-vodu/leciva-pro-ryby/esha-exit-20-ml/]]></URL>
+    <PRICE_VAT>195</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <EAN>8712592420020</EAN>
+    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/ProductDetailZoom-18.jpg]]></IMGURL>
     <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Péče a údržba akvária | Úprava akvarijní vody a testy]]></CATEGORYTEXT>
     <DELIVERY>
       <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
