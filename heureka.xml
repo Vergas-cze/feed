@@ -1,6 +1,96 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <SHOP>
   <SHOPITEM>
+    <ITEM_ID>2067</ITEM_ID>
+    <PRODUCTNAME><![CDATA[Dárkový poukaz na nákup (Plná tlamka) - 300 Kč]]></PRODUCTNAME>
+    <PRODUCT><![CDATA[Dárkový poukaz na nákup (Plná tlamka) - 300 Kč]]></PRODUCT>
+    <DESCRIPTION><![CDATA[<p class="ng-star-inserted" dir="ltr">Nevíte si rady s výběrem konkrétního krmiva nebo doplňků pro rybičky? Dárkový poukaz je jistota, se kterou si obdarovaný vybere přesně to, co jeho akvárium zrovna potřebuje.</p>
+
+<ul class="ng-star-inserted" dir="ltr">
+ 	<li class="ng-star-inserted">
+<p class="ng-star-inserted" dir="ltr"><strong>Dostupné hodnoty:</strong> 300 Kč, 500 Kč nebo 1 000 Kč</p>
+</li>
+ 	<li class="ng-star-inserted">
+<p class="ng-star-inserted" dir="ltr"><strong>Rychlé doručení:</strong> Unikátní kód poukazu odesíláme e-mailem ihned po připsání platby (neplatíte žádné poštovné)</p>
+</li>
+ 	<li class="ng-star-inserted">
+<p class="ng-star-inserted" dir="ltr"><strong>Platnost poukazu:</strong> 12 měsíců od data zakoupení</p>
+</li>
+ 	<li class="ng-star-inserted">
+<p class="ng-star-inserted" dir="ltr"><strong>Podmínky uplatnění:</strong> Kód stačí zadat v košíku před dokončením objednávky. Hodnota poukazu se odečítá z ceny vybraného zboží (poukaz nelze směnit za hotovost a je určen k jednorázovému vyčerpání).</p>
+</li>
+</ul>]]></DESCRIPTION>
+    <URL><![CDATA[https://plnatlamka.cz/obchod/darkove-poukazy/darkovy-poukaz-na-nakup-plna-tlamka/?attribute_hodnota-poukazu=300+K%C4%8D]]></URL>
+    <PRICE_VAT>300</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/12/DARKOVY-POUKAZ-webp.webp]]></IMGURL>
+    <PARAM>
+      <PARAM_NAME><![CDATA[hodnota-poukazu]]></PARAM_NAME>
+      <VAL><![CDATA[300 Kč]]></VAL>
+    </PARAM>
+    <ITEMGROUP_ID>2065</ITEMGROUP_ID>
+  </SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>2068</ITEM_ID>
+    <PRODUCTNAME><![CDATA[Dárkový poukaz na nákup (Plná tlamka) - 500 Kč]]></PRODUCTNAME>
+    <PRODUCT><![CDATA[Dárkový poukaz na nákup (Plná tlamka) - 500 Kč]]></PRODUCT>
+    <DESCRIPTION><![CDATA[<p class="ng-star-inserted" dir="ltr">Nevíte si rady s výběrem konkrétního krmiva nebo doplňků pro rybičky? Dárkový poukaz je jistota, se kterou si obdarovaný vybere přesně to, co jeho akvárium zrovna potřebuje.</p>
+
+<ul class="ng-star-inserted" dir="ltr">
+ 	<li class="ng-star-inserted">
+<p class="ng-star-inserted" dir="ltr"><strong>Dostupné hodnoty:</strong> 300 Kč, 500 Kč nebo 1 000 Kč</p>
+</li>
+ 	<li class="ng-star-inserted">
+<p class="ng-star-inserted" dir="ltr"><strong>Rychlé doručení:</strong> Unikátní kód poukazu odesíláme e-mailem ihned po připsání platby (neplatíte žádné poštovné)</p>
+</li>
+ 	<li class="ng-star-inserted">
+<p class="ng-star-inserted" dir="ltr"><strong>Platnost poukazu:</strong> 12 měsíců od data zakoupení</p>
+</li>
+ 	<li class="ng-star-inserted">
+<p class="ng-star-inserted" dir="ltr"><strong>Podmínky uplatnění:</strong> Kód stačí zadat v košíku před dokončením objednávky. Hodnota poukazu se odečítá z ceny vybraného zboží (poukaz nelze směnit za hotovost a je určen k jednorázovému vyčerpání).</p>
+</li>
+</ul>]]></DESCRIPTION>
+    <URL><![CDATA[https://plnatlamka.cz/obchod/darkove-poukazy/darkovy-poukaz-na-nakup-plna-tlamka/?attribute_hodnota-poukazu=500+K%C4%8D]]></URL>
+    <PRICE_VAT>500</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/12/DARKOVY-POUKAZ-webp.webp]]></IMGURL>
+    <PARAM>
+      <PARAM_NAME><![CDATA[hodnota-poukazu]]></PARAM_NAME>
+      <VAL><![CDATA[500 Kč]]></VAL>
+    </PARAM>
+    <ITEMGROUP_ID>2065</ITEMGROUP_ID>
+  </SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>2069</ITEM_ID>
+    <PRODUCTNAME><![CDATA[Dárkový poukaz na nákup (Plná tlamka) - 1 000 Kč]]></PRODUCTNAME>
+    <PRODUCT><![CDATA[Dárkový poukaz na nákup (Plná tlamka) - 1 000 Kč]]></PRODUCT>
+    <DESCRIPTION><![CDATA[<p class="ng-star-inserted" dir="ltr">Nevíte si rady s výběrem konkrétního krmiva nebo doplňků pro rybičky? Dárkový poukaz je jistota, se kterou si obdarovaný vybere přesně to, co jeho akvárium zrovna potřebuje.</p>
+
+<ul class="ng-star-inserted" dir="ltr">
+ 	<li class="ng-star-inserted">
+<p class="ng-star-inserted" dir="ltr"><strong>Dostupné hodnoty:</strong> 300 Kč, 500 Kč nebo 1 000 Kč</p>
+</li>
+ 	<li class="ng-star-inserted">
+<p class="ng-star-inserted" dir="ltr"><strong>Rychlé doručení:</strong> Unikátní kód poukazu odesíláme e-mailem ihned po připsání platby (neplatíte žádné poštovné)</p>
+</li>
+ 	<li class="ng-star-inserted">
+<p class="ng-star-inserted" dir="ltr"><strong>Platnost poukazu:</strong> 12 měsíců od data zakoupení</p>
+</li>
+ 	<li class="ng-star-inserted">
+<p class="ng-star-inserted" dir="ltr"><strong>Podmínky uplatnění:</strong> Kód stačí zadat v košíku před dokončením objednávky. Hodnota poukazu se odečítá z ceny vybraného zboží (poukaz nelze směnit za hotovost a je určen k jednorázovému vyčerpání).</p>
+</li>
+</ul>]]></DESCRIPTION>
+    <URL><![CDATA[https://plnatlamka.cz/obchod/darkove-poukazy/darkovy-poukaz-na-nakup-plna-tlamka/?attribute_hodnota-poukazu=1+000+K%C4%8D]]></URL>
+    <PRICE_VAT>1000</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/12/DARKOVY-POUKAZ-webp.webp]]></IMGURL>
+    <PARAM>
+      <PARAM_NAME><![CDATA[hodnota-poukazu]]></PARAM_NAME>
+      <VAL><![CDATA[1 000 Kč]]></VAL>
+    </PARAM>
+    <ITEMGROUP_ID>2065</ITEMGROUP_ID>
+  </SHOPITEM>
+  <SHOPITEM>
     <ITEM_ID>1972</ITEM_ID>
     <PRODUCTNAME><![CDATA[Nitrate remover (odtraňovač dusičnanů) 200g]]></PRODUCTNAME>
     <PRODUCT><![CDATA[Nitrate remover (odtraňovač dusičnanů) 200g]]></PRODUCT>
@@ -784,94 +874,6 @@
     <MANUFACTURER><![CDATA[DENNERLE]]></MANUFACTURER>
   </SHOPITEM>
   <SHOPITEM>
-    <ITEM_ID>1995</ITEM_ID>
-    <PRODUCTNAME><![CDATA[JBL Hnojivo PROFLORA Ferropol Root]]></PRODUCTNAME>
-    <PRODUCT><![CDATA[JBL Hnojivo PROFLORA Ferropol Root]]></PRODUCT>
-    <DESCRIPTION><![CDATA[<p dir="ltr" data-path-to-node="8"><span class="">Mnoho akvarijních rostlin přijímá klíčové živiny především prostřednictvím kořenového systému.</span> <strong>JBL Proflora Ferropol Root</strong> dodává koncentrované minerály a železo přesně tam, kde je rostliny potřebují nejvíce, a účinně předchází žloutnutí a sklovatění listů (chloróze).</p>
-<p dir="ltr" data-path-to-node="9"><strong>Hlavní výhody tablet JBL Proflora Ferropol Root:</strong></p>
-
-<ul>
- 	<li dir="ltr" data-path-to-node="10,0,0"><strong>Cílená výživa ke kořenům:</strong> Tablety se vkládají přímo do substrátu, takže živiny neunikají do volné vody a nevyživují nežádoucí řasy.</li>
- 	<li dir="ltr" data-path-to-node="10,1,0"><strong>Syté vybarvení listů:</strong><span class=""> Vysoký obsah dostupného železa a draslíku podporuje tvorbu chlorofylu a intenzivní zelené i červené zbarvení rostlin.</span></li>
- 	<li dir="ltr" data-path-to-node="10,2,0"><strong>Bezpečné složení:</strong> Neobsahuje dusičnany ani fosforečnany. Zcela bezpečné pro sladkovodní ryby, krevety, plže i užitečné filtrační bakterie.</li>
- 	<li dir="ltr" data-path-to-node="10,3,0"><strong>Ideální pro kořenící druhy:</strong> Skvěle funguje u rostlin rodu <i data-path-to-node="10,3,0" data-index-in-node="58">Echinodorus</i>, <i data-path-to-node="10,3,0" data-index-in-node="71">Cryptocoryne</i>, <i data-path-to-node="10,3,0" data-index-in-node="85">Vallisneria</i>, <i data-path-to-node="10,3,0" data-index-in-node="98">Sagittaria</i>, <i data-path-to-node="10,3,0" data-index-in-node="110">Hygrophila</i> nebo <i data-path-to-node="10,3,0" data-index-in-node="126">Alternanthera</i>.</li>
-</ul>
-<p dir="ltr" data-path-to-node="11"><strong>Dávkování a použití:</strong> Zatlačte tabletu pinzetou nebo prsty do substrátu těsně ke kořenovému systému rostliny.</p>
-
-<ul>
- 	<li dir="ltr" data-path-to-node="12,0,0"><strong>Standardní dávka:</strong> 1 tableta na 5 až 10 stonků nebo na jednu větší trsovou rostlinu.</li>
- 	<li dir="ltr" data-path-to-node="12,1,0"><strong>Opakování:</strong> Dávku obnovujte přibližně <strong>1× měsíčně (každých 30 dnů)</strong> pro nepřetržitý přísun živin.</li>
-</ul>
-<p dir="ltr" data-path-to-node="13"><strong>Parametry balení:</strong></p>
-
-<ul>
- 	<li dir="ltr" data-path-to-node="14,0,0"><strong>Obsah balení: </strong>30 ks table<i>t</i></li>
- 	<li id="p-rc_bb07e56998d57d34-125" dir="ltr" data-path-to-node="14,1,0"><span data-path-to-node="14,1,0,0"><strong>Výrobce: </strong>JBL (Německo)</span></li>
-</ul>]]></DESCRIPTION>
-    <URL><![CDATA[https://plnatlamka.cz/obchod/pece-o-vodu/hnojivo-pro-akvarijni-rostilny/jbl-hnojivo-proflora-ferropol-root/]]></URL>
-    <PRICE_VAT>168</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <EAN>4014162201164</EAN>
-    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/11/JBL-Hnojivo-PROFLORA-Ferropol-Root-korenove-tablety-pro-akvarijni-rostliny.jpeg]]></IMGURL>
-    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvarijní rostliny]]></CATEGORYTEXT>
-    <PARAM>
-      <PARAM_NAME><![CDATA[doba-ucinku]]></PARAM_NAME>
-      <VAL><![CDATA[30 dnů]]></VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME><![CDATA[obsah-zivin]]></PARAM_NAME>
-      <VAL><![CDATA[Železo | Draslík | Síra | Stopové prvky (mangan, molybden, zinek, bór, kobalt, měď)]]></VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME><![CDATA[bez-dusicnanu-a-fosforecnanu]]></PARAM_NAME>
-      <VAL><![CDATA[Ano]]></VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME><![CDATA[bezpecne-pro-krevety]]></PARAM_NAME>
-      <VAL><![CDATA[Ano]]></VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME><![CDATA[zeme-puvodu]]></PARAM_NAME>
-      <VAL><![CDATA[Německo]]></VAL>
-    </PARAM>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>67</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-      <DELIVERY_PRICE>65</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>90</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
-      <DELIVERY_PRICE>79</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>78</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
-      <DELIVERY_PRICE>109</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
-      <DELIVERY_PRICE>119</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <MANUFACTURER><![CDATA[JBL]]></MANUFACTURER>
-  </SHOPITEM>
-  <SHOPITEM>
     <ITEM_ID>1996</ITEM_ID>
     <PRODUCTNAME><![CDATA[JBL Síťka na ryby 25 cm jemná]]></PRODUCTNAME>
     <PRODUCT><![CDATA[JBL Síťka na ryby 25 cm jemná]]></PRODUCT>
@@ -1311,6 +1313,94 @@
       <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
     </DELIVERY>
     <MANUFACTURER><![CDATA[Aquael]]></MANUFACTURER>
+  </SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>1995</ITEM_ID>
+    <PRODUCTNAME><![CDATA[JBL Hnojivo PROFLORA Ferropol Root]]></PRODUCTNAME>
+    <PRODUCT><![CDATA[JBL Hnojivo PROFLORA Ferropol Root]]></PRODUCT>
+    <DESCRIPTION><![CDATA[<p dir="ltr" data-path-to-node="8"><span class="">Mnoho akvarijních rostlin přijímá klíčové živiny především prostřednictvím kořenového systému.</span> <strong>JBL Proflora Ferropol Root</strong> dodává koncentrované minerály a železo přesně tam, kde je rostliny potřebují nejvíce, a účinně předchází žloutnutí a sklovatění listů (chloróze).</p>
+<p dir="ltr" data-path-to-node="9"><strong>Hlavní výhody tablet JBL Proflora Ferropol Root:</strong></p>
+
+<ul>
+ 	<li dir="ltr" data-path-to-node="10,0,0"><strong>Cílená výživa ke kořenům:</strong> Tablety se vkládají přímo do substrátu, takže živiny neunikají do volné vody a nevyživují nežádoucí řasy.</li>
+ 	<li dir="ltr" data-path-to-node="10,1,0"><strong>Syté vybarvení listů:</strong><span class=""> Vysoký obsah dostupného železa a draslíku podporuje tvorbu chlorofylu a intenzivní zelené i červené zbarvení rostlin.</span></li>
+ 	<li dir="ltr" data-path-to-node="10,2,0"><strong>Bezpečné složení:</strong> Neobsahuje dusičnany ani fosforečnany. Zcela bezpečné pro sladkovodní ryby, krevety, plže i užitečné filtrační bakterie.</li>
+ 	<li dir="ltr" data-path-to-node="10,3,0"><strong>Ideální pro kořenící druhy:</strong> Skvěle funguje u rostlin rodu <i data-path-to-node="10,3,0" data-index-in-node="58">Echinodorus</i>, <i data-path-to-node="10,3,0" data-index-in-node="71">Cryptocoryne</i>, <i data-path-to-node="10,3,0" data-index-in-node="85">Vallisneria</i>, <i data-path-to-node="10,3,0" data-index-in-node="98">Sagittaria</i>, <i data-path-to-node="10,3,0" data-index-in-node="110">Hygrophila</i> nebo <i data-path-to-node="10,3,0" data-index-in-node="126">Alternanthera</i>.</li>
+</ul>
+<p dir="ltr" data-path-to-node="11"><strong>Dávkování a použití:</strong> Zatlačte tabletu pinzetou nebo prsty do substrátu těsně ke kořenovému systému rostliny.</p>
+
+<ul>
+ 	<li dir="ltr" data-path-to-node="12,0,0"><strong>Standardní dávka:</strong> 1 tableta na 5 až 10 stonků nebo na jednu větší trsovou rostlinu.</li>
+ 	<li dir="ltr" data-path-to-node="12,1,0"><strong>Opakování:</strong> Dávku obnovujte přibližně <strong>1× měsíčně (každých 30 dnů)</strong> pro nepřetržitý přísun živin.</li>
+</ul>
+<p dir="ltr" data-path-to-node="13"><strong>Parametry balení:</strong></p>
+
+<ul>
+ 	<li dir="ltr" data-path-to-node="14,0,0"><strong>Obsah balení: </strong>30 ks table<i>t</i></li>
+ 	<li id="p-rc_bb07e56998d57d34-125" dir="ltr" data-path-to-node="14,1,0"><span data-path-to-node="14,1,0,0"><strong>Výrobce: </strong>JBL (Německo)</span></li>
+</ul>]]></DESCRIPTION>
+    <URL><![CDATA[https://plnatlamka.cz/obchod/pece-o-vodu/hnojivo-pro-akvarijni-rostilny/jbl-hnojivo-proflora-ferropol-root/]]></URL>
+    <PRICE_VAT>168</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <EAN>4014162201164</EAN>
+    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/11/JBL-Hnojivo-PROFLORA-Ferropol-Root-korenove-tablety-pro-akvarijni-rostliny.jpeg]]></IMGURL>
+    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvarijní rostliny]]></CATEGORYTEXT>
+    <PARAM>
+      <PARAM_NAME><![CDATA[doba-ucinku]]></PARAM_NAME>
+      <VAL><![CDATA[30 dnů]]></VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME><![CDATA[obsah-zivin]]></PARAM_NAME>
+      <VAL><![CDATA[Železo | Draslík | Síra | Stopové prvky (mangan, molybden, zinek, bór, kobalt, měď)]]></VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME><![CDATA[bez-dusicnanu-a-fosforecnanu]]></PARAM_NAME>
+      <VAL><![CDATA[Ano]]></VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME><![CDATA[bezpecne-pro-krevety]]></PARAM_NAME>
+      <VAL><![CDATA[Ano]]></VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME><![CDATA[zeme-puvodu]]></PARAM_NAME>
+      <VAL><![CDATA[Německo]]></VAL>
+    </PARAM>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>67</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+      <DELIVERY_PRICE>65</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>90</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
+      <DELIVERY_PRICE>79</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>78</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
+      <DELIVERY_PRICE>109</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
+      <DELIVERY_PRICE>119</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <MANUFACTURER><![CDATA[JBL]]></MANUFACTURER>
   </SHOPITEM>
   <SHOPITEM>
     <ITEM_ID>1989</ITEM_ID>
@@ -2200,85 +2290,6 @@
     <MANUFACTURER><![CDATA[JBL]]></MANUFACTURER>
   </SHOPITEM>
   <SHOPITEM>
-    <ITEM_ID>1059</ITEM_ID>
-    <PRODUCTNAME><![CDATA[JBL Test vody PROAQUATEST KH, uhličitanová tvrdost]]></PRODUCTNAME>
-    <PRODUCT><![CDATA[JBL Test vody PROAQUATEST KH, uhličitanová tvrdost]]></PRODUCT>
-    <DESCRIPTION><![CDATA[<p data-path-to-node="4">Kapkový test <b data-path-to-node="4" data-index-in-node="13">JBL PROAQUATEST KH</b> je rychlý a spolehlivý diagnostický nástroj určený ke stanovení uhličitanové tvrdosti (KH) ve sladkovodních i mořských akváriích a zahradních jezírkách.</p>
-
-<h3 data-path-to-node="5">Hlavní vlastnosti a výhody</h3>
-<ul data-path-to-node="6">
- 	<li>
-<p data-path-to-node="6,0,0"><b data-path-to-node="6,0,0" data-index-in-node="0">Klíč ke stabilnímu pH:</b> Uhličitanová tvrdost působí jako pufrační systém – udržuje stabilní hodnotu pH a zabraňuje nebezpečným výkyvům (tzv. "pH šoku"), které mohou ohrozit ryby i užitečné bakterie.</p>
-</li>
- 	<li>
-<p data-path-to-node="6,1,0"><b data-path-to-node="6,1,0" data-index-in-node="0">Jednoduchý test změny barvy:</b> Plastovou kyvetu naplníte vzorkem vody a po kapkách přidáváte činidlo. Jakmile se barva změní z modré na žlutou, máte hotovo. Počet kapek přímo odpovídá stupňům uhličitanové tvrdosti (<b data-path-to-node="6,1,0" data-index-in-node="213">1 kapka = 1 °dKH</b>).</p>
-</li>
- 	<li>
-<p data-path-to-node="6,2,0"><b data-path-to-node="6,2,0" data-index-in-node="0">Univerzální použití:</b> Vhodný pro sladkovodní nádrže, mořské akvaristy i majitele zahradních jezírek.</p>
-</li>
- 	<li>
-<p data-path-to-node="6,3,0"><b data-path-to-node="6,3,0" data-index-in-node="0">Doporučená frekvence:</b> U nově založených akvárií testujte <b data-path-to-node="6,3,0" data-index-in-node="57">1× týdně</b>, u zavedených nádrží postačí kontrola <b data-path-to-node="6,3,0" data-index-in-node="104">1× měsíčně</b>.</p>
-</li>
- 	<li>
-<p data-path-to-node="6,4,0"><b data-path-to-node="6,4,0" data-index-in-node="0">Udržitelné balení:</b> Po spotřebování činidla stačí dokoupit výhodnou náhradní náplň (refill).</p>
-</li>
-</ul>
-<h3 data-path-to-node="7">Obsah balení</h3>
-<ul data-path-to-node="8">
- 	<li>
-<p data-path-to-node="8,0,0">1× kapkové činidlo KH</p>
-</li>
- 	<li>
-<p data-path-to-node="8,1,0">1× plastová testovací kyveta</p>
-</li>
- 	<li>
-<p data-path-to-node="8,2,0">Návod k použití</p>
-</li>
-</ul>]]></DESCRIPTION>
-    <URL><![CDATA[https://plnatlamka.cz/obchod/pece-o-vodu/testy-akvarijni-vody/jbl-test-vody-proaquatest-kh-uhlicitanova-tvrdost/]]></URL>
-    <PRICE_VAT>235</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <EAN>4014162056900</EAN>
-    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/ProductDetailZoom-6.jpg]]></IMGURL>
-    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Péče a údržba akvária | Úprava akvarijní vody a testy]]></CATEGORYTEXT>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>67</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-      <DELIVERY_PRICE>65</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>90</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
-      <DELIVERY_PRICE>79</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>78</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
-      <DELIVERY_PRICE>109</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
-      <DELIVERY_PRICE>119</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <MANUFACTURER><![CDATA[JBL]]></MANUFACTURER>
-  </SHOPITEM>
-  <SHOPITEM>
     <ITEM_ID>1061</ITEM_ID>
     <PRODUCTNAME><![CDATA[JBL Akvarijní teploměr Float]]></PRODUCTNAME>
     <PRODUCT><![CDATA[JBL Akvarijní teploměr Float]]></PRODUCT>
@@ -2603,6 +2614,85 @@
     <DELIVERY_DATE>0</DELIVERY_DATE>
     <EAN>4014162056948</EAN>
     <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/ProductDetailZoom-5.jpg]]></IMGURL>
+    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Péče a údržba akvária | Úprava akvarijní vody a testy]]></CATEGORYTEXT>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>67</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+      <DELIVERY_PRICE>65</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>90</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
+      <DELIVERY_PRICE>79</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>78</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
+      <DELIVERY_PRICE>109</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
+      <DELIVERY_PRICE>119</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <MANUFACTURER><![CDATA[JBL]]></MANUFACTURER>
+  </SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>1059</ITEM_ID>
+    <PRODUCTNAME><![CDATA[JBL Test vody PROAQUATEST KH, uhličitanová tvrdost]]></PRODUCTNAME>
+    <PRODUCT><![CDATA[JBL Test vody PROAQUATEST KH, uhličitanová tvrdost]]></PRODUCT>
+    <DESCRIPTION><![CDATA[<p data-path-to-node="4">Kapkový test <b data-path-to-node="4" data-index-in-node="13">JBL PROAQUATEST KH</b> je rychlý a spolehlivý diagnostický nástroj určený ke stanovení uhličitanové tvrdosti (KH) ve sladkovodních i mořských akváriích a zahradních jezírkách.</p>
+
+<h3 data-path-to-node="5">Hlavní vlastnosti a výhody</h3>
+<ul data-path-to-node="6">
+ 	<li>
+<p data-path-to-node="6,0,0"><b data-path-to-node="6,0,0" data-index-in-node="0">Klíč ke stabilnímu pH:</b> Uhličitanová tvrdost působí jako pufrační systém – udržuje stabilní hodnotu pH a zabraňuje nebezpečným výkyvům (tzv. "pH šoku"), které mohou ohrozit ryby i užitečné bakterie.</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,1,0"><b data-path-to-node="6,1,0" data-index-in-node="0">Jednoduchý test změny barvy:</b> Plastovou kyvetu naplníte vzorkem vody a po kapkách přidáváte činidlo. Jakmile se barva změní z modré na žlutou, máte hotovo. Počet kapek přímo odpovídá stupňům uhličitanové tvrdosti (<b data-path-to-node="6,1,0" data-index-in-node="213">1 kapka = 1 °dKH</b>).</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,2,0"><b data-path-to-node="6,2,0" data-index-in-node="0">Univerzální použití:</b> Vhodný pro sladkovodní nádrže, mořské akvaristy i majitele zahradních jezírek.</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,3,0"><b data-path-to-node="6,3,0" data-index-in-node="0">Doporučená frekvence:</b> U nově založených akvárií testujte <b data-path-to-node="6,3,0" data-index-in-node="57">1× týdně</b>, u zavedených nádrží postačí kontrola <b data-path-to-node="6,3,0" data-index-in-node="104">1× měsíčně</b>.</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,4,0"><b data-path-to-node="6,4,0" data-index-in-node="0">Udržitelné balení:</b> Po spotřebování činidla stačí dokoupit výhodnou náhradní náplň (refill).</p>
+</li>
+</ul>
+<h3 data-path-to-node="7">Obsah balení</h3>
+<ul data-path-to-node="8">
+ 	<li>
+<p data-path-to-node="8,0,0">1× kapkové činidlo KH</p>
+</li>
+ 	<li>
+<p data-path-to-node="8,1,0">1× plastová testovací kyveta</p>
+</li>
+ 	<li>
+<p data-path-to-node="8,2,0">Návod k použití</p>
+</li>
+</ul>]]></DESCRIPTION>
+    <URL><![CDATA[https://plnatlamka.cz/obchod/pece-o-vodu/testy-akvarijni-vody/jbl-test-vody-proaquatest-kh-uhlicitanova-tvrdost/]]></URL>
+    <PRICE_VAT>235</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <EAN>4014162056900</EAN>
+    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/ProductDetailZoom-6.jpg]]></IMGURL>
     <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Péče a údržba akvária | Úprava akvarijní vody a testy]]></CATEGORYTEXT>
     <DELIVERY>
       <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
@@ -3497,61 +3587,6 @@ Dodržujte doporučené dávkování. S přípravkem zacházejte obezřetně, v
     <MANUFACTURER><![CDATA[ESHA]]></MANUFACTURER>
   </SHOPITEM>
   <SHOPITEM>
-    <ITEM_ID>1070</ITEM_ID>
-    <PRODUCTNAME><![CDATA[JBL Symec filtrační vata, 1000g]]></PRODUCTNAME>
-    <PRODUCT><![CDATA[JBL Symec filtrační vata, 1000g]]></PRODUCT>
-    <DESCRIPTION><![CDATA[<strong>Filtrační vata do akvarijních filtrů proti každému zakalení vody, 1000 g.</strong>
-<ul>
- 	<li>Rychlé odstranění jakéhokoli zakalení ve sladkovodních a mořských akváriích: Kvalitní filtrační vata do akvar. filtrů</li>
- 	<li>Snadné použití: Libovolné množství vaty (vhodné pro všechny filtry). Vložka jako poslední filtrační stupeň. Materiál vyjměte vždy, pokud klesne průtok.</li>
- 	<li>Křišťálově čistá voda: Filtrace jakéhokoli zakalení a částic. Možné vyprání, doporučujeme ale spíše výměnu</li>
- 	<li>Bez uvolňování škodlivých látek a vláken do vody - plně syntetická vata bez uvolňování látek</li>
- 	<li>Balení obsahuje: 1 balení kvalitní filtrační vaty do akvarijních filtrů</li>
-</ul>]]></DESCRIPTION>
-    <URL><![CDATA[https://plnatlamka.cz/obchod/technika/filtracni-media/jbl-symec-filtracni-vata-1000g/]]></URL>
-    <PRICE_VAT>385</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <EAN>4014162623171</EAN>
-    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/ProductDetailZoom-11.jpg]]></IMGURL>
-    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Akvarijní technika | Akvarijní filtry]]></CATEGORYTEXT>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>67</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-      <DELIVERY_PRICE>65</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>90</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
-      <DELIVERY_PRICE>79</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>78</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
-      <DELIVERY_PRICE>109</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
-      <DELIVERY_PRICE>119</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <MANUFACTURER><![CDATA[JBL]]></MANUFACTURER>
-  </SHOPITEM>
-  <SHOPITEM>
     <ITEM_ID>1102</ITEM_ID>
     <PRODUCTNAME><![CDATA[eSHa HEXAMITA 20 ml]]></PRODUCTNAME>
     <PRODUCT><![CDATA[eSHa HEXAMITA 20 ml]]></PRODUCT>
@@ -3840,6 +3875,61 @@ PPI 30 - pro akvaristiku
       <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
     </DELIVERY>
     <MANUFACTURER><![CDATA[Dupla]]></MANUFACTURER>
+  </SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>1070</ITEM_ID>
+    <PRODUCTNAME><![CDATA[JBL Symec filtrační vata, 1000g]]></PRODUCTNAME>
+    <PRODUCT><![CDATA[JBL Symec filtrační vata, 1000g]]></PRODUCT>
+    <DESCRIPTION><![CDATA[<strong>Filtrační vata do akvarijních filtrů proti každému zakalení vody, 1000 g.</strong>
+<ul>
+ 	<li>Rychlé odstranění jakéhokoli zakalení ve sladkovodních a mořských akváriích: Kvalitní filtrační vata do akvar. filtrů</li>
+ 	<li>Snadné použití: Libovolné množství vaty (vhodné pro všechny filtry). Vložka jako poslední filtrační stupeň. Materiál vyjměte vždy, pokud klesne průtok.</li>
+ 	<li>Křišťálově čistá voda: Filtrace jakéhokoli zakalení a částic. Možné vyprání, doporučujeme ale spíše výměnu</li>
+ 	<li>Bez uvolňování škodlivých látek a vláken do vody - plně syntetická vata bez uvolňování látek</li>
+ 	<li>Balení obsahuje: 1 balení kvalitní filtrační vaty do akvarijních filtrů</li>
+</ul>]]></DESCRIPTION>
+    <URL><![CDATA[https://plnatlamka.cz/obchod/technika/filtracni-media/jbl-symec-filtracni-vata-1000g/]]></URL>
+    <PRICE_VAT>385</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <EAN>4014162623171</EAN>
+    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/ProductDetailZoom-11.jpg]]></IMGURL>
+    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Akvarijní technika | Akvarijní filtry]]></CATEGORYTEXT>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>67</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+      <DELIVERY_PRICE>65</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>90</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
+      <DELIVERY_PRICE>79</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>78</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
+      <DELIVERY_PRICE>109</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
+      <DELIVERY_PRICE>119</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <MANUFACTURER><![CDATA[JBL]]></MANUFACTURER>
   </SHOPITEM>
   <SHOPITEM>
     <ITEM_ID>861</ITEM_ID>
@@ -5328,90 +5418,6 @@ Výsledkem je <strong>čistá, průzračná voda</strong>, zdravé ryby a dlouh
     <ITEMGROUP_ID>765</ITEMGROUP_ID>
   </SHOPITEM>
   <SHOPITEM>
-    <ITEM_ID>621</ITEM_ID>
-    <PRODUCTNAME><![CDATA[BIO keramické kuličky 1 L]]></PRODUCTNAME>
-    <PRODUCT><![CDATA[BIO keramické kuličky 1 L]]></PRODUCT>
-    <DESCRIPTION><![CDATA[<div class="container">
-<div id="model-response-message-contentr_5dd603db216263b3" class="markdown markdown-main-panel enable-updated-hr-color" dir="ltr" aria-live="polite" aria-busy="false">
-<h2 data-path-to-node="2">Bio Beads – Bacteria House</h2>
-<p data-path-to-node="3"><b data-path-to-node="3" data-index-in-node="0">Bio Beads – Bacteria House</b> je inovativní a patentované médium s dutým středem, které poskytuje hluboké anaerobní zóny pro denitrifikaci. Účinněji snižuje hladinu dusičnanů, dusitanů a amoniaku bez poškození životního prostředí. Skládá se z inertní keramiky ve tvaru perel. Jeho bezkonkurenční formát s velmi velkým specifickým povrchem poskytuje obrovskou strukturu pro zajištění optimální bakteriální kolonizace (aerobní i anaerobní) a zpomaluje ucpávání pórů (což umožňuje výrazně delší intervaly mezi čištěními). Dutá dutina vytváří rozdíl v koncentraci iontů, čímž aktivně absorbuje <span class="math-inline" data-math="NH_4^+" data-index-in-node="587"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mord mathnormal">N</span><span class="mord"><span class="mord mathnormal">H</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist"><span class=""><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">4</span></span></span><span class=""><span class="sizing reset-size6 size3 mtight"><span class="mbin mtight">+</span></span></span></span><span class="vlist-s">​</span></span></span></span></span></span></span></span></span> a <span class="math-inline" data-math="NO_2^-" data-index-in-node="596"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mord mathnormal">N</span><span class="mord"><span class="mord mathnormal">O</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist"><span class=""><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span><span class=""><span class="sizing reset-size6 size3 mtight"><span class="mbin mtight">−</span></span></span></span><span class="vlist-s">​</span></span></span></span></span></span></span></span></span>. Díky vysoké koncentraci bakterií se snadněji snižují špičkové hodnoty zatížení amoniakem a dusitany. Biofiltrační médium Bio Beads je vhodné pro sladkou i mořskou vodu a zahradní jezírka a je opakovaně použitelné. Médium je bohaté na stopové prvky, které zlepšují metabolismus vodních organismů a urychlují jejich růst a vývoj biologické stavby těla.</p>
-
-<h3 data-path-to-node="4">Bio Beads zaručuje:</h3>
-<ul data-path-to-node="5">
- 	<li>
-<p data-path-to-node="5,0,0"><b data-path-to-node="5,0,0" data-index-in-node="0">Garantovanou absenci</b> škodlivých látek</p>
-</li>
- 	<li>
-<p data-path-to-node="5,1,0"><b data-path-to-node="5,1,0" data-index-in-node="0">Ideální řešení</b> pro odstraňování amoniaku, dusitanů a dusičnanů</p>
-</li>
- 	<li>
-<p data-path-to-node="5,2,0"><b data-path-to-node="5,2,0" data-index-in-node="0">Stabilní hodnoty vody</b>, pH neutrální</p>
-</li>
- 	<li>
-<p data-path-to-node="5,3,0"><b data-path-to-node="5,3,0" data-index-in-node="0">Snadný a rychlý</b> průtok vody</p>
-</li>
- 	<li>
-<p data-path-to-node="5,4,0"><b data-path-to-node="5,4,0" data-index-in-node="0">Výrazné snížení spotřeby vody</b> v nádrži, prodlužuje životnost ekosystému</p>
-</li>
- 	<li>
-<p data-path-to-node="5,5,0"><b data-path-to-node="5,5,0" data-index-in-node="0">Omyvatelnost a opakovanou použitelnost</b> (POZOR: vždy propírejte v akvarijní vodě)</p>
-</li>
- 	<li>
-<p data-path-to-node="5,6,0"><b data-path-to-node="5,6,0" data-index-in-node="0">Vhodnost pro sladkou i mořskou vodu</b>, stejně jako pro jezírka</p>
-</li>
-</ul>
-<h3 data-path-to-node="6">Dávkování a použití</h3>
-<p data-path-to-node="7">Doporučená dávka je <b data-path-to-node="7" data-index-in-node="20">1 litr na 100 litrů vody</b>. Pokud chováte velmi náročné ryby, jako jsou například terčovci, doporučuje se zvýšit dávku alespoň o 50 %.</p>
-
-<blockquote data-path-to-node="8">
-<p data-path-to-node="8,0"><b data-path-to-node="8,0" data-index-in-node="0">Poznámka:</b> Před použitím médium dobře propláchněte pod tekoucí nebo akvarijní vodou.</p>
-</blockquote>
-</div>
-</div>]]></DESCRIPTION>
-    <URL><![CDATA[https://plnatlamka.cz/obchod/technika/filtracni-media/produkt-2/]]></URL>
-    <PRICE_VAT>378</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <EAN>5905204468487</EAN>
-    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/05/bio-beads-bacteria-house-1litr.jpg]]></IMGURL>
-    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Akvarijní technika | Akvarijní filtry]]></CATEGORYTEXT>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>67</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-      <DELIVERY_PRICE>65</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>90</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
-      <DELIVERY_PRICE>79</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>78</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
-      <DELIVERY_PRICE>109</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
-      <DELIVERY_PRICE>119</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <MANUFACTURER><![CDATA[Discus Hobby]]></MANUFACTURER>
-  </SHOPITEM>
-  <SHOPITEM>
     <ITEM_ID>620</ITEM_ID>
     <PRODUCTNAME><![CDATA[3D BIO Media 1 L]]></PRODUCTNAME>
     <PRODUCT><![CDATA[3D BIO Media 1 L]]></PRODUCT>
@@ -5460,6 +5466,90 @@ Výsledkem je <strong>čistá, průzračná voda</strong>, zdravé ryby a dlouh
     <DELIVERY_DATE>0</DELIVERY_DATE>
     <EAN>5905204468494</EAN>
     <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/05/3d-bio-media-bacteria-house-1litr.jpg]]></IMGURL>
+    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Akvarijní technika | Akvarijní filtry]]></CATEGORYTEXT>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>67</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+      <DELIVERY_PRICE>65</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>90</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
+      <DELIVERY_PRICE>79</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>78</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
+      <DELIVERY_PRICE>109</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
+      <DELIVERY_PRICE>119</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <MANUFACTURER><![CDATA[Discus Hobby]]></MANUFACTURER>
+  </SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>621</ITEM_ID>
+    <PRODUCTNAME><![CDATA[BIO keramické kuličky 1 L]]></PRODUCTNAME>
+    <PRODUCT><![CDATA[BIO keramické kuličky 1 L]]></PRODUCT>
+    <DESCRIPTION><![CDATA[<div class="container">
+<div id="model-response-message-contentr_5dd603db216263b3" class="markdown markdown-main-panel enable-updated-hr-color" dir="ltr" aria-live="polite" aria-busy="false">
+<h2 data-path-to-node="2">Bio Beads – Bacteria House</h2>
+<p data-path-to-node="3"><b data-path-to-node="3" data-index-in-node="0">Bio Beads – Bacteria House</b> je inovativní a patentované médium s dutým středem, které poskytuje hluboké anaerobní zóny pro denitrifikaci. Účinněji snižuje hladinu dusičnanů, dusitanů a amoniaku bez poškození životního prostředí. Skládá se z inertní keramiky ve tvaru perel. Jeho bezkonkurenční formát s velmi velkým specifickým povrchem poskytuje obrovskou strukturu pro zajištění optimální bakteriální kolonizace (aerobní i anaerobní) a zpomaluje ucpávání pórů (což umožňuje výrazně delší intervaly mezi čištěními). Dutá dutina vytváří rozdíl v koncentraci iontů, čímž aktivně absorbuje <span class="math-inline" data-math="NH_4^+" data-index-in-node="587"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mord mathnormal">N</span><span class="mord"><span class="mord mathnormal">H</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist"><span class=""><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">4</span></span></span><span class=""><span class="sizing reset-size6 size3 mtight"><span class="mbin mtight">+</span></span></span></span><span class="vlist-s">​</span></span></span></span></span></span></span></span></span> a <span class="math-inline" data-math="NO_2^-" data-index-in-node="596"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mord mathnormal">N</span><span class="mord"><span class="mord mathnormal">O</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist"><span class=""><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span><span class=""><span class="sizing reset-size6 size3 mtight"><span class="mbin mtight">−</span></span></span></span><span class="vlist-s">​</span></span></span></span></span></span></span></span></span>. Díky vysoké koncentraci bakterií se snadněji snižují špičkové hodnoty zatížení amoniakem a dusitany. Biofiltrační médium Bio Beads je vhodné pro sladkou i mořskou vodu a zahradní jezírka a je opakovaně použitelné. Médium je bohaté na stopové prvky, které zlepšují metabolismus vodních organismů a urychlují jejich růst a vývoj biologické stavby těla.</p>
+
+<h3 data-path-to-node="4">Bio Beads zaručuje:</h3>
+<ul data-path-to-node="5">
+ 	<li>
+<p data-path-to-node="5,0,0"><b data-path-to-node="5,0,0" data-index-in-node="0">Garantovanou absenci</b> škodlivých látek</p>
+</li>
+ 	<li>
+<p data-path-to-node="5,1,0"><b data-path-to-node="5,1,0" data-index-in-node="0">Ideální řešení</b> pro odstraňování amoniaku, dusitanů a dusičnanů</p>
+</li>
+ 	<li>
+<p data-path-to-node="5,2,0"><b data-path-to-node="5,2,0" data-index-in-node="0">Stabilní hodnoty vody</b>, pH neutrální</p>
+</li>
+ 	<li>
+<p data-path-to-node="5,3,0"><b data-path-to-node="5,3,0" data-index-in-node="0">Snadný a rychlý</b> průtok vody</p>
+</li>
+ 	<li>
+<p data-path-to-node="5,4,0"><b data-path-to-node="5,4,0" data-index-in-node="0">Výrazné snížení spotřeby vody</b> v nádrži, prodlužuje životnost ekosystému</p>
+</li>
+ 	<li>
+<p data-path-to-node="5,5,0"><b data-path-to-node="5,5,0" data-index-in-node="0">Omyvatelnost a opakovanou použitelnost</b> (POZOR: vždy propírejte v akvarijní vodě)</p>
+</li>
+ 	<li>
+<p data-path-to-node="5,6,0"><b data-path-to-node="5,6,0" data-index-in-node="0">Vhodnost pro sladkou i mořskou vodu</b>, stejně jako pro jezírka</p>
+</li>
+</ul>
+<h3 data-path-to-node="6">Dávkování a použití</h3>
+<p data-path-to-node="7">Doporučená dávka je <b data-path-to-node="7" data-index-in-node="20">1 litr na 100 litrů vody</b>. Pokud chováte velmi náročné ryby, jako jsou například terčovci, doporučuje se zvýšit dávku alespoň o 50 %.</p>
+
+<blockquote data-path-to-node="8">
+<p data-path-to-node="8,0"><b data-path-to-node="8,0" data-index-in-node="0">Poznámka:</b> Před použitím médium dobře propláchněte pod tekoucí nebo akvarijní vodou.</p>
+</blockquote>
+</div>
+</div>]]></DESCRIPTION>
+    <URL><![CDATA[https://plnatlamka.cz/obchod/technika/filtracni-media/produkt-2/]]></URL>
+    <PRICE_VAT>378</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <EAN>5905204468487</EAN>
+    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/05/bio-beads-bacteria-house-1litr.jpg]]></IMGURL>
     <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Akvarijní technika | Akvarijní filtry]]></CATEGORYTEXT>
     <DELIVERY>
       <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
@@ -6756,122 +6846,6 @@ Výsledkem je <strong>čistá, průzračná voda</strong>, zdravé ryby a dlouh
     <MANUFACTURER><![CDATA[Aquagrower]]></MANUFACTURER>
   </SHOPITEM>
   <SHOPITEM>
-    <ITEM_ID>538</ITEM_ID>
-    <PRODUCTNAME><![CDATA[AquaGrower Micro Complex - 500 ml]]></PRODUCTNAME>
-    <PRODUCT><![CDATA[AquaGrower Micro Complex - 500 ml]]></PRODUCT>
-    <DESCRIPTION><![CDATA[AquaGrower Micro Complex je profesionální tekuté hnojivo dodávající kompletní škálu stopových prvků (mangan, zinek, bór, molybden, měď, nikl) a železa ve snadno vstřebatelné formě. Obsahuje stabilní chelát DTPA (účinný i v tvrdší vodě) a glukonát železnatý (Fe2+) pro okamžitý příjem rostlinami. Nepoužívá zastaralé zemědělské cheláty na bázi EDTA, které zatěžují akvarijní ekosystém. Vyvážený poměr stopových prvků garantuje 100% bezpečnost pro citlivé krevety a šneky. Účinně potlačuje chlorózu (žloutnutí listů), deformace nových lístků a ztrátu červeného vybarvení. Pro dosažení nejlepších výsledků doporučujeme kombinovat s hnojivem AquaGrower Macro Complex.
-
-<strong>Doporučené dávkování (na 100 l akvarijní vody denně):</strong>
-- Silně osvětlená nádrž s CO2 a stonkovými rostlinami: 4 ml (dodá 0,14 mg/l Fe a 0,02 mg/l Mn)
-- Běžná rostlinná nádrž s CO2: 2–3 ml
-- Low-tech akvárium bez CO2: 1 ml]]></DESCRIPTION>
-    <URL><![CDATA[https://plnatlamka.cz/obchod/pece-o-vodu/hnojivo-pro-akvarijni-rostilny/aquagrower-micro-complex/?attribute_objem=500+ml]]></URL>
-    <PRICE_VAT>199</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <EAN>8594215800019</EAN>
-    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/05/produktove-foto-500ml-Micro-Complex-1-scaled.png]]></IMGURL>
-    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvarijní rostliny]]></CATEGORYTEXT>
-    <PARAM>
-      <PARAM_NAME><![CDATA[objem]]></PARAM_NAME>
-      <VAL><![CDATA[500 ml]]></VAL>
-    </PARAM>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>67</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-      <DELIVERY_PRICE>65</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>90</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
-      <DELIVERY_PRICE>79</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>78</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
-      <DELIVERY_PRICE>109</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
-      <DELIVERY_PRICE>119</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <ITEMGROUP_ID>528</ITEMGROUP_ID>
-    <MANUFACTURER><![CDATA[Aquagrower]]></MANUFACTURER>
-  </SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>539</ITEM_ID>
-    <PRODUCTNAME><![CDATA[AquaGrower Micro Complex - 1000 ml]]></PRODUCTNAME>
-    <PRODUCT><![CDATA[AquaGrower Micro Complex - 1000 ml]]></PRODUCT>
-    <DESCRIPTION><![CDATA[AquaGrower Micro Complex je profesionální tekuté hnojivo dodávající kompletní škálu stopových prvků (mangan, zinek, bór, molybden, měď, nikl) a železa ve snadno vstřebatelné formě. Obsahuje stabilní chelát DTPA (účinný i v tvrdší vodě) a glukonát železnatý (Fe2+) pro okamžitý příjem rostlinami. Nepoužívá zastaralé zemědělské cheláty na bázi EDTA, které zatěžují akvarijní ekosystém. Vyvážený poměr stopových prvků garantuje 100% bezpečnost pro citlivé krevety a šneky. Účinně potlačuje chlorózu (žloutnutí listů), deformace nových lístků a ztrátu červeného vybarvení. Pro dosažení nejlepších výsledků doporučujeme kombinovat s hnojivem AquaGrower Macro Complex.
-
-<strong>Doporučené dávkování (na 100 l akvarijní vody denně):</strong>
-- Silně osvětlená nádrž s CO2 a stonkovými rostlinami: 4 ml (dodá 0,14 mg/l Fe a 0,02 mg/l Mn)
-- Běžná rostlinná nádrž s CO2: 2–3 ml
-- Low-tech akvárium bez CO2: 1 ml]]></DESCRIPTION>
-    <URL><![CDATA[https://plnatlamka.cz/obchod/pece-o-vodu/hnojivo-pro-akvarijni-rostilny/aquagrower-micro-complex/?attribute_objem=1000+ml]]></URL>
-    <PRICE_VAT>369</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <EAN>8594215800026</EAN>
-    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/05/produktove-foto-1000ml-Micro-Complex-1-scaled.png]]></IMGURL>
-    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvarijní rostliny]]></CATEGORYTEXT>
-    <PARAM>
-      <PARAM_NAME><![CDATA[objem]]></PARAM_NAME>
-      <VAL><![CDATA[1000 ml]]></VAL>
-    </PARAM>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>67</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-      <DELIVERY_PRICE>65</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>90</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
-      <DELIVERY_PRICE>79</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>78</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
-      <DELIVERY_PRICE>109</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
-      <DELIVERY_PRICE>119</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <ITEMGROUP_ID>528</ITEMGROUP_ID>
-    <MANUFACTURER><![CDATA[Aquagrower]]></MANUFACTURER>
-  </SHOPITEM>
-  <SHOPITEM>
     <ITEM_ID>540</ITEM_ID>
     <PRODUCTNAME><![CDATA[AquaGrower Macro Complex - 500 ml]]></PRODUCTNAME>
     <PRODUCT><![CDATA[AquaGrower Macro Complex - 500 ml]]></PRODUCT>
@@ -7081,6 +7055,122 @@ Výsledkem je <strong>čistá, průzračná voda</strong>, zdravé ryby a dlouh
       <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
     </DELIVERY>
     <ITEMGROUP_ID>530</ITEMGROUP_ID>
+    <MANUFACTURER><![CDATA[Aquagrower]]></MANUFACTURER>
+  </SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>538</ITEM_ID>
+    <PRODUCTNAME><![CDATA[AquaGrower Micro Complex - 500 ml]]></PRODUCTNAME>
+    <PRODUCT><![CDATA[AquaGrower Micro Complex - 500 ml]]></PRODUCT>
+    <DESCRIPTION><![CDATA[AquaGrower Micro Complex je profesionální tekuté hnojivo dodávající kompletní škálu stopových prvků (mangan, zinek, bór, molybden, měď, nikl) a železa ve snadno vstřebatelné formě. Obsahuje stabilní chelát DTPA (účinný i v tvrdší vodě) a glukonát železnatý (Fe2+) pro okamžitý příjem rostlinami. Nepoužívá zastaralé zemědělské cheláty na bázi EDTA, které zatěžují akvarijní ekosystém. Vyvážený poměr stopových prvků garantuje 100% bezpečnost pro citlivé krevety a šneky. Účinně potlačuje chlorózu (žloutnutí listů), deformace nových lístků a ztrátu červeného vybarvení. Pro dosažení nejlepších výsledků doporučujeme kombinovat s hnojivem AquaGrower Macro Complex.
+
+<strong>Doporučené dávkování (na 100 l akvarijní vody denně):</strong>
+- Silně osvětlená nádrž s CO2 a stonkovými rostlinami: 4 ml (dodá 0,14 mg/l Fe a 0,02 mg/l Mn)
+- Běžná rostlinná nádrž s CO2: 2–3 ml
+- Low-tech akvárium bez CO2: 1 ml]]></DESCRIPTION>
+    <URL><![CDATA[https://plnatlamka.cz/obchod/pece-o-vodu/hnojivo-pro-akvarijni-rostilny/aquagrower-micro-complex/?attribute_objem=500+ml]]></URL>
+    <PRICE_VAT>199</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <EAN>8594215800019</EAN>
+    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/05/produktove-foto-500ml-Micro-Complex-1-scaled.png]]></IMGURL>
+    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvarijní rostliny]]></CATEGORYTEXT>
+    <PARAM>
+      <PARAM_NAME><![CDATA[objem]]></PARAM_NAME>
+      <VAL><![CDATA[500 ml]]></VAL>
+    </PARAM>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>67</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+      <DELIVERY_PRICE>65</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>90</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
+      <DELIVERY_PRICE>79</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>78</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
+      <DELIVERY_PRICE>109</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
+      <DELIVERY_PRICE>119</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <ITEMGROUP_ID>528</ITEMGROUP_ID>
+    <MANUFACTURER><![CDATA[Aquagrower]]></MANUFACTURER>
+  </SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>539</ITEM_ID>
+    <PRODUCTNAME><![CDATA[AquaGrower Micro Complex - 1000 ml]]></PRODUCTNAME>
+    <PRODUCT><![CDATA[AquaGrower Micro Complex - 1000 ml]]></PRODUCT>
+    <DESCRIPTION><![CDATA[AquaGrower Micro Complex je profesionální tekuté hnojivo dodávající kompletní škálu stopových prvků (mangan, zinek, bór, molybden, měď, nikl) a železa ve snadno vstřebatelné formě. Obsahuje stabilní chelát DTPA (účinný i v tvrdší vodě) a glukonát železnatý (Fe2+) pro okamžitý příjem rostlinami. Nepoužívá zastaralé zemědělské cheláty na bázi EDTA, které zatěžují akvarijní ekosystém. Vyvážený poměr stopových prvků garantuje 100% bezpečnost pro citlivé krevety a šneky. Účinně potlačuje chlorózu (žloutnutí listů), deformace nových lístků a ztrátu červeného vybarvení. Pro dosažení nejlepších výsledků doporučujeme kombinovat s hnojivem AquaGrower Macro Complex.
+
+<strong>Doporučené dávkování (na 100 l akvarijní vody denně):</strong>
+- Silně osvětlená nádrž s CO2 a stonkovými rostlinami: 4 ml (dodá 0,14 mg/l Fe a 0,02 mg/l Mn)
+- Běžná rostlinná nádrž s CO2: 2–3 ml
+- Low-tech akvárium bez CO2: 1 ml]]></DESCRIPTION>
+    <URL><![CDATA[https://plnatlamka.cz/obchod/pece-o-vodu/hnojivo-pro-akvarijni-rostilny/aquagrower-micro-complex/?attribute_objem=1000+ml]]></URL>
+    <PRICE_VAT>369</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <EAN>8594215800026</EAN>
+    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/05/produktove-foto-1000ml-Micro-Complex-1-scaled.png]]></IMGURL>
+    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvarijní rostliny]]></CATEGORYTEXT>
+    <PARAM>
+      <PARAM_NAME><![CDATA[objem]]></PARAM_NAME>
+      <VAL><![CDATA[1000 ml]]></VAL>
+    </PARAM>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>67</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+      <DELIVERY_PRICE>65</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>90</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
+      <DELIVERY_PRICE>79</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>78</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
+      <DELIVERY_PRICE>109</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
+      <DELIVERY_PRICE>119</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <ITEMGROUP_ID>528</ITEMGROUP_ID>
     <MANUFACTURER><![CDATA[Aquagrower]]></MANUFACTURER>
   </SHOPITEM>
   <SHOPITEM>
