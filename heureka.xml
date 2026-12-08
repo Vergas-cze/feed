@@ -2732,76 +2732,6 @@
     <MANUFACTURER><![CDATA[JBL]]></MANUFACTURER>
   </SHOPITEM>
   <SHOPITEM>
-    <ITEM_ID>1068</ITEM_ID>
-    <PRODUCTNAME><![CDATA[JBL Dvojitý kartáč na hadice Cleany 160 cm]]></PRODUCTNAME>
-    <PRODUCT><![CDATA[JBL Dvojitý kartáč na hadice Cleany 160 cm]]></PRODUCT>
-    <DESCRIPTION><![CDATA[<p data-path-to-node="4"><b data-path-to-node="4" data-index-in-node="0">JBL Cleany</b> je oboustranný čistící kartáč na ohebné ocelové spirále o délce 160 cm, určený pro důkladné a snadné odstraňování řas a nečistot z vnitřku akvarijních hadic.</p>
-
-<h3 data-path-to-node="5">Hlavní vlastnosti a výhody</h3>
-<ul data-path-to-node="6">
- 	<li>
-<p data-path-to-node="6,0,0"><b data-path-to-node="6,0,0" data-index-in-node="0">Obnova výkonu filtru až o 30 %:</b> Zanesené a zařasené hadice výrazně brzdí průtok vody. Pravidelným čištěním předejdete ztrátám výkonu a udržíte biologickou rovnováhu v akváriu.</p>
-</li>
- 	<li>
-<p data-path-to-node="6,1,0"><b data-path-to-node="6,1,0" data-index-in-node="0">Oboustranné provedení:</b> Kartáče na obou koncích spirály mají různé průměry, díky čemuž je nástroj vhodný pro všechny běžné hadice s vnitřním průměrem 12 až 30 mm.</p>
-</li>
- 	<li>
-<p data-path-to-node="6,2,0"><b data-path-to-node="6,2,0" data-index-in-node="0">Dlouhá a flexibilní spirála:</b> Ocelová struna o délce 160 cm je dostatečně pružná a pevná, aby snadno prošla i zakřivenými a dlouhými hadicemi.</p>
-</li>
- 	<li>
-<p data-path-to-node="6,3,0"><b data-path-to-node="6,3,0" data-index-in-node="0">Univerzální kompatibilita:</b> Perfektní pro čištění hadic vnějších filtrů (včetně všech modelů JBL), čerpadel a dalších akvarijních rozvodů.</p>
-</li>
-</ul>
-<h3 data-path-to-node="7">Obsah balení</h3>
-<ul data-path-to-node="8">
- 	<li>
-<p data-path-to-node="8,0,0">1× ocelová pružná spirála (160 cm) s malým a velkým čisticím kartáčem na koncích</p>
-</li>
-</ul>]]></DESCRIPTION>
-    <URL><![CDATA[https://plnatlamka.cz/obchod/prislusenstvi/cistci-kartace/jbl-dvojity-kartac-na-hadice-cleany-160-cm/]]></URL>
-    <PRICE_VAT>200</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <EAN>4014162613615</EAN>
-    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/ProductDetailZoom-10.jpg]]></IMGURL>
-    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvaristické potřeby]]></CATEGORYTEXT>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>67</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-      <DELIVERY_PRICE>65</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>90</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
-      <DELIVERY_PRICE>79</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>78</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
-      <DELIVERY_PRICE>109</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
-      <DELIVERY_PRICE>119</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <MANUFACTURER><![CDATA[JBL]]></MANUFACTURER>
-  </SHOPITEM>
-  <SHOPITEM>
     <ITEM_ID>1072</ITEM_ID>
     <PRODUCTNAME><![CDATA[JBL Síťka na ryby 25 cm hrubá]]></PRODUCTNAME>
     <PRODUCT><![CDATA[JBL Síťka na ryby 25 cm hrubá]]></PRODUCT>
@@ -3027,6 +2957,76 @@
     <DELIVERY_DATE>0</DELIVERY_DATE>
     <EAN>4014162613806</EAN>
     <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/ProductDetailZoom-14.jpg]]></IMGURL>
+    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvaristické potřeby]]></CATEGORYTEXT>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>67</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+      <DELIVERY_PRICE>65</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>90</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
+      <DELIVERY_PRICE>79</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>78</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
+      <DELIVERY_PRICE>109</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
+      <DELIVERY_PRICE>119</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <MANUFACTURER><![CDATA[JBL]]></MANUFACTURER>
+  </SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>1068</ITEM_ID>
+    <PRODUCTNAME><![CDATA[JBL Dvojitý kartáč na hadice Cleany 160 cm]]></PRODUCTNAME>
+    <PRODUCT><![CDATA[JBL Dvojitý kartáč na hadice Cleany 160 cm]]></PRODUCT>
+    <DESCRIPTION><![CDATA[<p data-path-to-node="4"><b data-path-to-node="4" data-index-in-node="0">JBL Cleany</b> je oboustranný čistící kartáč na ohebné ocelové spirále o délce 160 cm, určený pro důkladné a snadné odstraňování řas a nečistot z vnitřku akvarijních hadic.</p>
+
+<h3 data-path-to-node="5">Hlavní vlastnosti a výhody</h3>
+<ul data-path-to-node="6">
+ 	<li>
+<p data-path-to-node="6,0,0"><b data-path-to-node="6,0,0" data-index-in-node="0">Obnova výkonu filtru až o 30 %:</b> Zanesené a zařasené hadice výrazně brzdí průtok vody. Pravidelným čištěním předejdete ztrátám výkonu a udržíte biologickou rovnováhu v akváriu.</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,1,0"><b data-path-to-node="6,1,0" data-index-in-node="0">Oboustranné provedení:</b> Kartáče na obou koncích spirály mají různé průměry, díky čemuž je nástroj vhodný pro všechny běžné hadice s vnitřním průměrem 12 až 30 mm.</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,2,0"><b data-path-to-node="6,2,0" data-index-in-node="0">Dlouhá a flexibilní spirála:</b> Ocelová struna o délce 160 cm je dostatečně pružná a pevná, aby snadno prošla i zakřivenými a dlouhými hadicemi.</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,3,0"><b data-path-to-node="6,3,0" data-index-in-node="0">Univerzální kompatibilita:</b> Perfektní pro čištění hadic vnějších filtrů (včetně všech modelů JBL), čerpadel a dalších akvarijních rozvodů.</p>
+</li>
+</ul>
+<h3 data-path-to-node="7">Obsah balení</h3>
+<ul data-path-to-node="8">
+ 	<li>
+<p data-path-to-node="8,0,0">1× ocelová pružná spirála (160 cm) s malým a velkým čisticím kartáčem na koncích</p>
+</li>
+</ul>]]></DESCRIPTION>
+    <URL><![CDATA[https://plnatlamka.cz/obchod/prislusenstvi/cistci-kartace/jbl-dvojity-kartac-na-hadice-cleany-160-cm/]]></URL>
+    <PRICE_VAT>200</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <EAN>4014162613615</EAN>
+    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/ProductDetailZoom-10.jpg]]></IMGURL>
     <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvaristické potřeby]]></CATEGORYTEXT>
     <DELIVERY>
       <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
