@@ -1403,90 +1403,6 @@
     <MANUFACTURER><![CDATA[Aquael]]></MANUFACTURER>
   </SHOPITEM>
   <SHOPITEM>
-    <ITEM_ID>1994</ITEM_ID>
-    <PRODUCTNAME><![CDATA[JBL Třecí kužel DisCon]]></PRODUCTNAME>
-    <PRODUCT><![CDATA[JBL Třecí kužel DisCon]]></PRODUCT>
-    <DESCRIPTION><![CDATA[<p dir="ltr" data-path-to-node="8">Chovné páry terčovců (<i data-path-to-node="8" data-index-in-node="22">Symphysodon</i>) a skalár (<i data-path-to-node="8" data-index-in-node="45">Pterophyllum</i>) vyhledávají pro kladení jiker šikmé, pevné a mírně drsné plochy. <strong>JBL Třecí kužel DisCon</strong> poskytuje ideální úhel sklonu a texturu povrchu, které chovné ryby přirozeně stimulují ke tření a usnadňují následnou péči o snůšku.</p>
-<p dir="ltr" data-path-to-node="9"><strong>Hlavní výhody třecího kužele JBL DisCon:</strong></p>
-
-<ul>
- 	<li dir="ltr" data-path-to-node="10,0,0"><strong>Ideální struktura povrchu:</strong> Pískovaný (zdrsněný) povrch zabraňuje sklouzávání nakladených jiker a poskytuje pevný bod pro přichycení čerstvě vykuleného potěru.</li>
- 	<li dir="ltr" data-path-to-node="10,1,0"><strong>Nerozbitný a bezpečný materiál:</strong> Na rozdíl od klasických pálených hliněných kuželů se při manipulaci v akváriu nerozbije, neovlivňuje chemismus vody a velmi snadno se dezinfikuje.</li>
- 	<li dir="ltr" data-path-to-node="10,2,0"><strong>Perfektní viditelnost jiker: </strong>Tmavě hnědý / terakotový odstín umožňuje chovateli okamžitě kontrolovat oplozenost jiker a případně včas odstranit zaplísněné kusy.</li>
- 	<li dir="ltr" data-path-to-node="10,3,0"><strong>Vysoká stabilita:</strong> Široká základna zajišťuje, že kužel pevně stojí na dně vytíračky i při prudších pohybech rodičů při ovívání snůšky.</li>
-</ul>
-<p dir="ltr" data-path-to-node="11"><strong>Použití a údržba:</strong> Kužel před vložením do vytírací nádrže opláchněte teplou vodou. Umístěte jej na klidné místo v akváriu s mírným prouděním vody. Po odchovu lze povrch jednoduše očistit kartáčkem a vydezinfikovat.</p>
-<p dir="ltr" data-path-to-node="12"><strong>Parametry balení:</strong></p>
-
-<ul>
- 	<li dir="ltr" data-path-to-node="13,0,0"><strong>Rozměry:</strong> výška cca 25 cm, průměr základny cca 11,5 cm</li>
- 	<li dir="ltr" data-path-to-node="13,1,0"><strong>Materiál:</strong> nerozbitný potravinářský plast (terakotový vzhled)</li>
- 	<li id="p-rc_fe8c1332bcf5965e-135" dir="ltr" data-path-to-node="13,2,0"><span data-path-to-node="13,2,0,0"><strong>Výrobce:</strong> JBL (Německo)</span></li>
-</ul>]]></DESCRIPTION>
-    <URL><![CDATA[https://plnatlamka.cz/obchod/prislusenstvi/jbl-treci-kuzel-discon/]]></URL>
-    <PRICE_VAT>222</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <EAN>4014162613660</EAN>
-    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/11/JBL-Treci-kuzel-DisCon-pro-odchov-tercovcu-a-skalar-v-akvariu.jpeg]]></IMGURL>
-    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvaristické potřeby]]></CATEGORYTEXT>
-    <PARAM>
-      <PARAM_NAME><![CDATA[vyska]]></PARAM_NAME>
-      <VAL><![CDATA[25 cm]]></VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME><![CDATA[prumer-zakladny]]></PARAM_NAME>
-      <VAL><![CDATA[11,5 cm]]></VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME><![CDATA[material]]></PARAM_NAME>
-      <VAL><![CDATA[Nerozbitný plast (zdrsněný povrch)]]></VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME><![CDATA[vhodne-pro]]></PARAM_NAME>
-      <VAL><![CDATA[Terčovci (Symphysodon) | Skalára amazonská (Pterophyllum) | Jiné cichlidy]]></VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME><![CDATA[zeme-puvodu]]></PARAM_NAME>
-      <VAL><![CDATA[Německo]]></VAL>
-    </PARAM>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>67</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-      <DELIVERY_PRICE>65</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>90</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
-      <DELIVERY_PRICE>79</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>78</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
-      <DELIVERY_PRICE>109</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
-      <DELIVERY_PRICE>119</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <MANUFACTURER><![CDATA[JBL]]></MANUFACTURER>
-  </SHOPITEM>
-  <SHOPITEM>
     <ITEM_ID>1989</ITEM_ID>
     <PRODUCTNAME><![CDATA[DENNERLE PowerTabs 30 tablet]]></PRODUCTNAME>
     <PRODUCT><![CDATA[DENNERLE PowerTabs 30 tablet]]></PRODUCT>
@@ -1923,6 +1839,90 @@
     <MANUFACTURER><![CDATA[Aquael]]></MANUFACTURER>
   </SHOPITEM>
   <SHOPITEM>
+    <ITEM_ID>1994</ITEM_ID>
+    <PRODUCTNAME><![CDATA[JBL Třecí kužel DisCon]]></PRODUCTNAME>
+    <PRODUCT><![CDATA[JBL Třecí kužel DisCon]]></PRODUCT>
+    <DESCRIPTION><![CDATA[<p dir="ltr" data-path-to-node="8">Chovné páry terčovců (<i data-path-to-node="8" data-index-in-node="22">Symphysodon</i>) a skalár (<i data-path-to-node="8" data-index-in-node="45">Pterophyllum</i>) vyhledávají pro kladení jiker šikmé, pevné a mírně drsné plochy. <strong>JBL Třecí kužel DisCon</strong> poskytuje ideální úhel sklonu a texturu povrchu, které chovné ryby přirozeně stimulují ke tření a usnadňují následnou péči o snůšku.</p>
+<p dir="ltr" data-path-to-node="9"><strong>Hlavní výhody třecího kužele JBL DisCon:</strong></p>
+
+<ul>
+ 	<li dir="ltr" data-path-to-node="10,0,0"><strong>Ideální struktura povrchu:</strong> Pískovaný (zdrsněný) povrch zabraňuje sklouzávání nakladených jiker a poskytuje pevný bod pro přichycení čerstvě vykuleného potěru.</li>
+ 	<li dir="ltr" data-path-to-node="10,1,0"><strong>Nerozbitný a bezpečný materiál:</strong> Na rozdíl od klasických pálených hliněných kuželů se při manipulaci v akváriu nerozbije, neovlivňuje chemismus vody a velmi snadno se dezinfikuje.</li>
+ 	<li dir="ltr" data-path-to-node="10,2,0"><strong>Perfektní viditelnost jiker: </strong>Tmavě hnědý / terakotový odstín umožňuje chovateli okamžitě kontrolovat oplozenost jiker a případně včas odstranit zaplísněné kusy.</li>
+ 	<li dir="ltr" data-path-to-node="10,3,0"><strong>Vysoká stabilita:</strong> Široká základna zajišťuje, že kužel pevně stojí na dně vytíračky i při prudších pohybech rodičů při ovívání snůšky.</li>
+</ul>
+<p dir="ltr" data-path-to-node="11"><strong>Použití a údržba:</strong> Kužel před vložením do vytírací nádrže opláchněte teplou vodou. Umístěte jej na klidné místo v akváriu s mírným prouděním vody. Po odchovu lze povrch jednoduše očistit kartáčkem a vydezinfikovat.</p>
+<p dir="ltr" data-path-to-node="12"><strong>Parametry balení:</strong></p>
+
+<ul>
+ 	<li dir="ltr" data-path-to-node="13,0,0"><strong>Rozměry:</strong> výška cca 25 cm, průměr základny cca 11,5 cm</li>
+ 	<li dir="ltr" data-path-to-node="13,1,0"><strong>Materiál:</strong> nerozbitný potravinářský plast (terakotový vzhled)</li>
+ 	<li id="p-rc_fe8c1332bcf5965e-135" dir="ltr" data-path-to-node="13,2,0"><span data-path-to-node="13,2,0,0"><strong>Výrobce:</strong> JBL (Německo)</span></li>
+</ul>]]></DESCRIPTION>
+    <URL><![CDATA[https://plnatlamka.cz/obchod/prislusenstvi/jbl-treci-kuzel-discon/]]></URL>
+    <PRICE_VAT>222</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <EAN>4014162613660</EAN>
+    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/11/JBL-Treci-kuzel-DisCon-pro-odchov-tercovcu-a-skalar-v-akvariu.jpeg]]></IMGURL>
+    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvaristické potřeby]]></CATEGORYTEXT>
+    <PARAM>
+      <PARAM_NAME><![CDATA[vyska]]></PARAM_NAME>
+      <VAL><![CDATA[25 cm]]></VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME><![CDATA[prumer-zakladny]]></PARAM_NAME>
+      <VAL><![CDATA[11,5 cm]]></VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME><![CDATA[material]]></PARAM_NAME>
+      <VAL><![CDATA[Nerozbitný plast (zdrsněný povrch)]]></VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME><![CDATA[vhodne-pro]]></PARAM_NAME>
+      <VAL><![CDATA[Terčovci (Symphysodon) | Skalára amazonská (Pterophyllum) | Jiné cichlidy]]></VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME><![CDATA[zeme-puvodu]]></PARAM_NAME>
+      <VAL><![CDATA[Německo]]></VAL>
+    </PARAM>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>67</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+      <DELIVERY_PRICE>65</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>90</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
+      <DELIVERY_PRICE>79</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>78</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
+      <DELIVERY_PRICE>109</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
+      <DELIVERY_PRICE>119</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <MANUFACTURER><![CDATA[JBL]]></MANUFACTURER>
+  </SHOPITEM>
+  <SHOPITEM>
     <ITEM_ID>1044</ITEM_ID>
     <PRODUCTNAME><![CDATA[AQUAEL Teploměr závěsný 6 mm]]></PRODUCTNAME>
     <PRODUCT><![CDATA[AQUAEL Teploměr závěsný 6 mm]]></PRODUCT>
@@ -1978,139 +1978,6 @@
       <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
     </DELIVERY>
     <MANUFACTURER><![CDATA[Aquael]]></MANUFACTURER>
-  </SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>1021</ITEM_ID>
-    <PRODUCTNAME><![CDATA[Pinzeta 27 cm zahnutá Scaper`s Tool]]></PRODUCTNAME>
-    <PRODUCT><![CDATA[Pinzeta 27 cm zahnutá Scaper`s Tool]]></PRODUCT>
-    <DESCRIPTION><![CDATA[<div class="n6owBd awi2gc" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-hveid="CAAIBBAA" data-complete="true" data-processed="true" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 12px 0px 16px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);"><strong><em>Profesionální akvaristická pinzeta se zahnutým koncem pro přesné sázení a manipulaci s rostlinami.</em></strong><!--TgQPHd||[]--></div>
-<div data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-hveid="CAAIBBAA" data-complete="true" data-processed="true" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 12px 0px 16px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);"></div>
-<div class="Fsg96" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-complete="true" data-processed="true" data-sfc-inited="2" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 14px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);"><!--TgQPHd||[]--></div>
-<div class="otQkpb" role="heading" aria-level="3" data-animation-nesting="" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-complete="true" data-processed="true" data-sae="" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 20px; font-weight: 600; margin: 24px 0px 12px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);"><strong>Hlavní vlastnosti a výhody</strong><!--TgQPHd||[]--></div>
-<ul class="KsbFXc U6u95" data-sfc-root="ep" data-sfc-cb="" data-ved="2ahUKEwiGzd_L--WVAxWC9LsIHY8XKBkQ-7AUegYIAAgFEAA" data-hveid="CAAIBRAA" data-complete="true" data-processed="true" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 12px 0px 16px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);">
- 	<li style="list-style-type: none;">
-<ul class="KsbFXc U6u95" data-sfc-root="ep" data-sfc-cb="" data-ved="2ahUKEwiGzd_L--WVAxWC9LsIHY8XKBkQ-7AUegYIAAgFEAA" data-hveid="CAAIBRAA" data-complete="true" data-processed="true" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 12px 0px 16px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);">
- 	<li class="Z1qcYe" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-hveid="CAAIBRAB" data-complete="true" data-sae="" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 0px 0px 12px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);"><span class="iNqyIf" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-complete="true" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);">Zahnuté provedení: Zahnutá špička umožňuje snadný přístup pod kořeny, kameny a dekorace bez poškození okolního uspořádání.<!--TgQPHd||[]--></span><!--TgQPHd||[]--></li>
- 	<li class="Z1qcYe" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-hveid="CAAIBRAC" data-complete="true" data-sae="" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 0px 0px 12px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);"><span class="iNqyIf" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-complete="true" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);">Délka 270 mm: Bezpečně dosáhne na dno běžných i hlubších akvárií a udržuje ruce v suchu během údržby.<!--TgQPHd||[]--></span><!--TgQPHd||[]--></li>
- 	<li class="Z1qcYe" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-hveid="CAAIBRAD" data-complete="true" data-sae="" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 0px 0px 12px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);"><span class="iNqyIf" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-complete="true" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);">Šířka 4 mm: Velmi tenký profil špičky minimalizuje narušení substrátu při vytahování pinzety po zasazení rostliny.<!--TgQPHd||[]--></span><!--TgQPHd||[]--></li>
- 	<li class="Z1qcYe" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-hveid="CAAIBRAE" data-complete="true" data-sae="" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 0px 0px 12px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);"><span class="iNqyIf" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-complete="true" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);">Nerezová ocel: Vysoce odolný materiál nepodléhá korozi a zaručuje dlouhou životnost při stálém kontaktu s akvarijní vodou.<!--TgQPHd||[]--></span><!--TgQPHd||[]--></li>
- 	<li class="Z1qcYe" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-hveid="CAAIBRAF" data-complete="true" data-sae="" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 0px 0px 12px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);"><span class="iNqyIf" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-complete="true" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);">Jemný stisk: Pružnost materiálu poskytuje optimální cit v ruce, takže nedochází k potrhání jemných stonků živých rostlin.<!--TgQPHd||[]--></span><!--TgQPHd||[]--></li>
-</ul>
-</li>
-</ul>
-<!--TgQPHd||[]-->
-<div class="Fsg96" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-complete="true" data-processed="true" data-sfc-inited="2" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 14px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);"><!--TgQPHd||[]--></div>
-<div class="otQkpb" role="heading" aria-level="3" data-animation-nesting="" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-complete="true" data-processed="true" data-sae="" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 20px; font-weight: 600; margin: 24px 0px 12px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);"><strong>Využití</strong><!--TgQPHd||[]--></div>
-<div class="n6owBd awi2gc" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-hveid="CAAIBhAA" data-complete="true" data-processed="true" aria-owns="action-menu-parent-container" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 12px 0px 16px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);">Pinzeta je klíčovým nástrojem pro aquascaping. Je ideální pro precizní sázení kobercových a stonkových rostlin, umisťování hnojivých tablet ke kořenům nebo odstraňování nečistot ze špatně dostupných míst.</div>]]></DESCRIPTION>
-    <URL><![CDATA[https://plnatlamka.cz/obchod/prislusenstvi/nuzky-a-pinzety/pinzeta-27-cm-zahnuta-scapers-tool/]]></URL>
-    <PRICE_VAT>367</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <EAN>4011444800169</EAN>
-    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/D80016.jpg]]></IMGURL>
-    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvaristické potřeby]]></CATEGORYTEXT>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>67</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-      <DELIVERY_PRICE>65</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>90</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
-      <DELIVERY_PRICE>79</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>78</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
-      <DELIVERY_PRICE>109</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
-      <DELIVERY_PRICE>119</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <MANUFACTURER><![CDATA[Dupla]]></MANUFACTURER>
-  </SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>1023</ITEM_ID>
-    <PRODUCTNAME><![CDATA[Pinzeta 27 cm rovná Scaper`s Tool]]></PRODUCTNAME>
-    <PRODUCT><![CDATA[Pinzeta 27 cm rovná Scaper`s Tool]]></PRODUCT>
-    <DESCRIPTION><![CDATA[<div class="n6owBd awi2gc" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-hveid="CAAIBRAA" data-complete="true" data-processed="true" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 12px 0px 16px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);"><strong><em>Profesionální akvaristická pinzeta s rovným koncem pro přesné sázení a manipulaci s rostlinami.</em></strong><!--TgQPHd||[]--></div>
-<div data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-hveid="CAAIBRAA" data-complete="true" data-processed="true" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 12px 0px 16px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);"></div>
-<div class="Fsg96" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-complete="true" data-processed="true" data-sfc-inited="2" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 14px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);"><strong><!--TgQPHd||[]--></strong></div>
-<div class="otQkpb" role="heading" aria-level="3" data-animation-nesting="" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-complete="true" data-processed="true" data-sae="" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 20px; font-weight: 600; margin: 24px 0px 12px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);"><strong>Hlavní vlastnosti a výhody<!--TgQPHd||[]--></strong></div>
-<ul class="KsbFXc U6u95" data-sfc-root="ep" data-sfc-cb="" data-ved="2ahUKEwikzIiTkuaVAxWnR_4FHYkJLnAQ-7AUegYIAAgGEAA" data-hveid="CAAIBhAA" data-processed="true" data-complete="true" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 12px 0px 16px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);">
- 	<li style="list-style-type: none;">
-<ul class="KsbFXc U6u95" data-sfc-root="ep" data-sfc-cb="" data-ved="2ahUKEwikzIiTkuaVAxWnR_4FHYkJLnAQ-7AUegYIAAgGEAA" data-hveid="CAAIBhAA" data-processed="true" data-complete="true" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 12px 0px 16px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);">
- 	<li class="Z1qcYe" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-hveid="CAAIBhAB" data-complete="true" data-sae="" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 0px 0px 12px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);"><span class="iNqyIf" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-complete="true" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);">Rovné provedení: Rovná špička umožňuje přímé a hluboké vtlačení stonkových rostlin do substrátu bez rizika jejich poškození ohybem.<!--TgQPHd||[]--></span><!--TgQPHd||[]--></li>
- 	<li class="Z1qcYe" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-hveid="CAAIBhAC" data-complete="true" data-sae="" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 0px 0px 12px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);"><span class="iNqyIf" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-complete="true" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);">Délka 270 mm: Bezpečně dosáhne na dno běžných i hlubších akvárií a udržuje ruce v suchu během údržby.<!--TgQPHd||[]--></span><!--TgQPHd||[]--></li>
- 	<li class="Z1qcYe" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-hveid="CAAIBhAD" data-complete="true" data-sae="" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 0px 0px 12px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);"><span class="iNqyIf" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-complete="true" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);">Šířka 4 mm: Velmi tenký profil špičky minimalizuje narušení substrátu při vytahování pinzety po zasazení rostliny.<!--TgQPHd||[]--></span><!--TgQPHd||[]--></li>
- 	<li class="Z1qcYe" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-hveid="CAAIBhAE" data-complete="true" data-sae="" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 0px 0px 12px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);"><span class="iNqyIf" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-complete="true" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);">Nerezová ocel: Vysoce odolný materiál nepodléhá korozi a zaručuje dlouhou životnost při stálém kontaktu s akvarijní vodou.<!--TgQPHd||[]--></span><!--TgQPHd||[]--></li>
- 	<li class="Z1qcYe" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-hveid="CAAIBhAF" data-sae="" data-complete="true" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 0px 0px 12px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);"><span class="iNqyIf" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-complete="true" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);">Jemný stisk: Pružnost materiálu poskytuje optimální cit v ruce, takže nedochází k potrhání jemných stonků živých rostlin.<!--TgQPHd||[]--></span><!--TgQPHd||[]--></li>
-</ul>
-</li>
-</ul>
-<!--TgQPHd||[]-->
-<div class="Fsg96" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-complete="true" data-processed="true" data-sfc-inited="2" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 14px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);"><!--TgQPHd||[]--></div>
-<div class="otQkpb" role="heading" aria-level="3" data-animation-nesting="" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-complete="true" data-processed="true" data-sae="" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 20px; font-weight: 600; margin: 24px 0px 12px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);"><strong>Využití</strong><!--TgQPHd||[]--></div>
-<div role="heading" aria-level="3" data-animation-nesting="" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-complete="true" data-processed="true" data-sae="" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 20px; font-weight: 600; margin: 24px 0px 12px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);"></div>
-<div class="n6owBd awi2gc" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-hveid="CAAIBxAA" data-complete="true" data-processed="true" aria-owns="action-menu-parent-container" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 12px 0px 16px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);">Pinzeta je klíčovým nástrojem pro aquascaping. Je ideální pro precizní sázení stonkových a kobercových rostlin do volného prostoru, umisťování hnojivých tablet ke kořenům nebo krmení akvarijních živočichů.</div>]]></DESCRIPTION>
-    <URL><![CDATA[https://plnatlamka.cz/obchod/prislusenstvi/nuzky-a-pinzety/pinzeta-27-cm-rovna-scapers-tool/]]></URL>
-    <PRICE_VAT>367</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <EAN>4011444800152</EAN>
-    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/images.jpg]]></IMGURL>
-    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvaristické potřeby]]></CATEGORYTEXT>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>67</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-      <DELIVERY_PRICE>65</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>90</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
-      <DELIVERY_PRICE>79</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>78</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
-      <DELIVERY_PRICE>109</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
-      <DELIVERY_PRICE>119</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <MANUFACTURER><![CDATA[Dupla]]></MANUFACTURER>
   </SHOPITEM>
   <SHOPITEM>
     <ITEM_ID>1026</ITEM_ID>
@@ -2251,6 +2118,210 @@
     <DELIVERY_DATE>0</DELIVERY_DATE>
     <EAN>4014162056887</EAN>
     <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/ProductDetailZoom-3.jpg]]></IMGURL>
+    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Péče a údržba akvária | Úprava akvarijní vody a testy]]></CATEGORYTEXT>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>67</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+      <DELIVERY_PRICE>65</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>90</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
+      <DELIVERY_PRICE>79</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>78</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
+      <DELIVERY_PRICE>109</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
+      <DELIVERY_PRICE>119</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <MANUFACTURER><![CDATA[JBL]]></MANUFACTURER>
+  </SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>1021</ITEM_ID>
+    <PRODUCTNAME><![CDATA[Pinzeta 27 cm zahnutá Scaper`s Tool]]></PRODUCTNAME>
+    <PRODUCT><![CDATA[Pinzeta 27 cm zahnutá Scaper`s Tool]]></PRODUCT>
+    <DESCRIPTION><![CDATA[<div class="n6owBd awi2gc" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-hveid="CAAIBBAA" data-complete="true" data-processed="true" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 12px 0px 16px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);"><strong><em>Profesionální akvaristická pinzeta se zahnutým koncem pro přesné sázení a manipulaci s rostlinami.</em></strong><!--TgQPHd||[]--></div>
+<div data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-hveid="CAAIBBAA" data-complete="true" data-processed="true" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 12px 0px 16px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);"></div>
+<div class="Fsg96" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-complete="true" data-processed="true" data-sfc-inited="2" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 14px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);"><!--TgQPHd||[]--></div>
+<div class="otQkpb" role="heading" aria-level="3" data-animation-nesting="" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-complete="true" data-processed="true" data-sae="" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 20px; font-weight: 600; margin: 24px 0px 12px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);"><strong>Hlavní vlastnosti a výhody</strong><!--TgQPHd||[]--></div>
+<ul class="KsbFXc U6u95" data-sfc-root="ep" data-sfc-cb="" data-ved="2ahUKEwiGzd_L--WVAxWC9LsIHY8XKBkQ-7AUegYIAAgFEAA" data-hveid="CAAIBRAA" data-complete="true" data-processed="true" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 12px 0px 16px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);">
+ 	<li style="list-style-type: none;">
+<ul class="KsbFXc U6u95" data-sfc-root="ep" data-sfc-cb="" data-ved="2ahUKEwiGzd_L--WVAxWC9LsIHY8XKBkQ-7AUegYIAAgFEAA" data-hveid="CAAIBRAA" data-complete="true" data-processed="true" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 12px 0px 16px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);">
+ 	<li class="Z1qcYe" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-hveid="CAAIBRAB" data-complete="true" data-sae="" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 0px 0px 12px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);"><span class="iNqyIf" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-complete="true" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);">Zahnuté provedení: Zahnutá špička umožňuje snadný přístup pod kořeny, kameny a dekorace bez poškození okolního uspořádání.<!--TgQPHd||[]--></span><!--TgQPHd||[]--></li>
+ 	<li class="Z1qcYe" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-hveid="CAAIBRAC" data-complete="true" data-sae="" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 0px 0px 12px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);"><span class="iNqyIf" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-complete="true" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);">Délka 270 mm: Bezpečně dosáhne na dno běžných i hlubších akvárií a udržuje ruce v suchu během údržby.<!--TgQPHd||[]--></span><!--TgQPHd||[]--></li>
+ 	<li class="Z1qcYe" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-hveid="CAAIBRAD" data-complete="true" data-sae="" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 0px 0px 12px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);"><span class="iNqyIf" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-complete="true" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);">Šířka 4 mm: Velmi tenký profil špičky minimalizuje narušení substrátu při vytahování pinzety po zasazení rostliny.<!--TgQPHd||[]--></span><!--TgQPHd||[]--></li>
+ 	<li class="Z1qcYe" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-hveid="CAAIBRAE" data-complete="true" data-sae="" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 0px 0px 12px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);"><span class="iNqyIf" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-complete="true" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);">Nerezová ocel: Vysoce odolný materiál nepodléhá korozi a zaručuje dlouhou životnost při stálém kontaktu s akvarijní vodou.<!--TgQPHd||[]--></span><!--TgQPHd||[]--></li>
+ 	<li class="Z1qcYe" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-hveid="CAAIBRAF" data-complete="true" data-sae="" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 0px 0px 12px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);"><span class="iNqyIf" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-complete="true" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);">Jemný stisk: Pružnost materiálu poskytuje optimální cit v ruce, takže nedochází k potrhání jemných stonků živých rostlin.<!--TgQPHd||[]--></span><!--TgQPHd||[]--></li>
+</ul>
+</li>
+</ul>
+<!--TgQPHd||[]-->
+<div class="Fsg96" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-complete="true" data-processed="true" data-sfc-inited="2" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 14px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);"><!--TgQPHd||[]--></div>
+<div class="otQkpb" role="heading" aria-level="3" data-animation-nesting="" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-complete="true" data-processed="true" data-sae="" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 20px; font-weight: 600; margin: 24px 0px 12px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);"><strong>Využití</strong><!--TgQPHd||[]--></div>
+<div class="n6owBd awi2gc" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-hveid="CAAIBhAA" data-complete="true" data-processed="true" aria-owns="action-menu-parent-container" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 12px 0px 16px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);">Pinzeta je klíčovým nástrojem pro aquascaping. Je ideální pro precizní sázení kobercových a stonkových rostlin, umisťování hnojivých tablet ke kořenům nebo odstraňování nečistot ze špatně dostupných míst.</div>]]></DESCRIPTION>
+    <URL><![CDATA[https://plnatlamka.cz/obchod/prislusenstvi/nuzky-a-pinzety/pinzeta-27-cm-zahnuta-scapers-tool/]]></URL>
+    <PRICE_VAT>367</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <EAN>4011444800169</EAN>
+    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/D80016.jpg]]></IMGURL>
+    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvaristické potřeby]]></CATEGORYTEXT>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>67</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+      <DELIVERY_PRICE>65</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>90</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
+      <DELIVERY_PRICE>79</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>78</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
+      <DELIVERY_PRICE>109</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
+      <DELIVERY_PRICE>119</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <MANUFACTURER><![CDATA[Dupla]]></MANUFACTURER>
+  </SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>1023</ITEM_ID>
+    <PRODUCTNAME><![CDATA[Pinzeta 27 cm rovná Scaper`s Tool]]></PRODUCTNAME>
+    <PRODUCT><![CDATA[Pinzeta 27 cm rovná Scaper`s Tool]]></PRODUCT>
+    <DESCRIPTION><![CDATA[<div class="n6owBd awi2gc" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-hveid="CAAIBRAA" data-complete="true" data-processed="true" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 12px 0px 16px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);"><strong><em>Profesionální akvaristická pinzeta s rovným koncem pro přesné sázení a manipulaci s rostlinami.</em></strong><!--TgQPHd||[]--></div>
+<div data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-hveid="CAAIBRAA" data-complete="true" data-processed="true" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 12px 0px 16px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);"></div>
+<div class="Fsg96" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-complete="true" data-processed="true" data-sfc-inited="2" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 14px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);"><strong><!--TgQPHd||[]--></strong></div>
+<div class="otQkpb" role="heading" aria-level="3" data-animation-nesting="" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-complete="true" data-processed="true" data-sae="" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 20px; font-weight: 600; margin: 24px 0px 12px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);"><strong>Hlavní vlastnosti a výhody<!--TgQPHd||[]--></strong></div>
+<ul class="KsbFXc U6u95" data-sfc-root="ep" data-sfc-cb="" data-ved="2ahUKEwikzIiTkuaVAxWnR_4FHYkJLnAQ-7AUegYIAAgGEAA" data-hveid="CAAIBhAA" data-processed="true" data-complete="true" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 12px 0px 16px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);">
+ 	<li style="list-style-type: none;">
+<ul class="KsbFXc U6u95" data-sfc-root="ep" data-sfc-cb="" data-ved="2ahUKEwikzIiTkuaVAxWnR_4FHYkJLnAQ-7AUegYIAAgGEAA" data-hveid="CAAIBhAA" data-processed="true" data-complete="true" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 12px 0px 16px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);">
+ 	<li class="Z1qcYe" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-hveid="CAAIBhAB" data-complete="true" data-sae="" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 0px 0px 12px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);"><span class="iNqyIf" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-complete="true" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);">Rovné provedení: Rovná špička umožňuje přímé a hluboké vtlačení stonkových rostlin do substrátu bez rizika jejich poškození ohybem.<!--TgQPHd||[]--></span><!--TgQPHd||[]--></li>
+ 	<li class="Z1qcYe" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-hveid="CAAIBhAC" data-complete="true" data-sae="" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 0px 0px 12px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);"><span class="iNqyIf" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-complete="true" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);">Délka 270 mm: Bezpečně dosáhne na dno běžných i hlubších akvárií a udržuje ruce v suchu během údržby.<!--TgQPHd||[]--></span><!--TgQPHd||[]--></li>
+ 	<li class="Z1qcYe" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-hveid="CAAIBhAD" data-complete="true" data-sae="" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 0px 0px 12px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);"><span class="iNqyIf" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-complete="true" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);">Šířka 4 mm: Velmi tenký profil špičky minimalizuje narušení substrátu při vytahování pinzety po zasazení rostliny.<!--TgQPHd||[]--></span><!--TgQPHd||[]--></li>
+ 	<li class="Z1qcYe" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-hveid="CAAIBhAE" data-complete="true" data-sae="" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 0px 0px 12px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);"><span class="iNqyIf" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-complete="true" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);">Nerezová ocel: Vysoce odolný materiál nepodléhá korozi a zaručuje dlouhou životnost při stálém kontaktu s akvarijní vodou.<!--TgQPHd||[]--></span><!--TgQPHd||[]--></li>
+ 	<li class="Z1qcYe" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-hveid="CAAIBhAF" data-sae="" data-complete="true" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 0px 0px 12px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);"><span class="iNqyIf" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-complete="true" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);">Jemný stisk: Pružnost materiálu poskytuje optimální cit v ruce, takže nedochází k potrhání jemných stonků živých rostlin.<!--TgQPHd||[]--></span><!--TgQPHd||[]--></li>
+</ul>
+</li>
+</ul>
+<!--TgQPHd||[]-->
+<div class="Fsg96" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-complete="true" data-processed="true" data-sfc-inited="2" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 14px; font-weight: 400; margin: 0px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);"><!--TgQPHd||[]--></div>
+<div class="otQkpb" role="heading" aria-level="3" data-animation-nesting="" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-complete="true" data-processed="true" data-sae="" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 20px; font-weight: 600; margin: 24px 0px 12px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);"><strong>Využití</strong><!--TgQPHd||[]--></div>
+<div role="heading" aria-level="3" data-animation-nesting="" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-complete="true" data-processed="true" data-sae="" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 20px; font-weight: 600; margin: 24px 0px 12px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);"></div>
+<div class="n6owBd awi2gc" data-sfc-cp="" data-sfc-root="ep" data-sfc-cb="" data-hveid="CAAIBxAA" data-complete="true" data-processed="true" aria-owns="action-menu-parent-container" data-copy-service-computed-style="font-family: &quot;Google Sans&quot;, Arial, sans-serif; font-size: 16px; font-weight: 400; margin: 12px 0px 16px; text-decoration: none; border-bottom: 0px rgb(230, 232, 240);">Pinzeta je klíčovým nástrojem pro aquascaping. Je ideální pro precizní sázení stonkových a kobercových rostlin do volného prostoru, umisťování hnojivých tablet ke kořenům nebo krmení akvarijních živočichů.</div>]]></DESCRIPTION>
+    <URL><![CDATA[https://plnatlamka.cz/obchod/prislusenstvi/nuzky-a-pinzety/pinzeta-27-cm-rovna-scapers-tool/]]></URL>
+    <PRICE_VAT>367</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <EAN>4011444800152</EAN>
+    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/images.jpg]]></IMGURL>
+    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvaristické potřeby]]></CATEGORYTEXT>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>67</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+      <DELIVERY_PRICE>65</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>90</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
+      <DELIVERY_PRICE>79</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>78</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
+      <DELIVERY_PRICE>109</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
+      <DELIVERY_PRICE>119</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <MANUFACTURER><![CDATA[Dupla]]></MANUFACTURER>
+  </SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>1055</ITEM_ID>
+    <PRODUCTNAME><![CDATA[JBL Test vody PROAQUATEST pH 6.0-7.6 na stanovení pH]]></PRODUCTNAME>
+    <PRODUCT><![CDATA[JBL Test vody PROAQUATEST pH 6.0-7.6 na stanovení pH]]></PRODUCT>
+    <DESCRIPTION><![CDATA[<ul>
+ 	<li>
+<p data-path-to-node="4">Kapkový test <b data-path-to-node="4" data-index-in-node="13">JBL PROAQUATEST pH 6.0–7.6</b> je vysoce přesný indikátor určený k jemně odstupňovanému měření hodnoty pH ve sladkovodních akváriích i zahradních jezírkách.</p>
+
+<h3 data-path-to-node="5">Hlavní vlastnosti a výhody</h3>
+<ul data-path-to-node="6">
+ 	<li>
+<p data-path-to-node="6,0,0"><b data-path-to-node="6,0,0" data-index-in-node="0">Jemné odstupňování (po 0,2 pH):</b> Umožňuje velmi přesné sledování i drobných výkyvů pH v citlivém rozmezí od 6,0 do 7,6.</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,1,0"><b data-path-to-node="6,1,0" data-index-in-node="0">Ideální pro CO2 hnojení:</b> Nezbytný pomocník pro správné nastavení dávkování <span class="math-inline" data-math="CO_2" data-index-in-node="75">$CO_2$</span> a udržení stabilního prostředí pro ryby i rostliny.</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,2,0"><b data-path-to-node="6,2,0" data-index-in-node="0">Komparační systém:</b> Laboratorní blok vyrovnává případné zabarvení akvarijní vody (např. od rašeliny nebo kořenů) a zaručuje tak 100% spolehlivé odečtení výsledku z barevné stupnice.</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,3,0"><b data-path-to-node="6,3,0" data-index-in-node="0">Pro citlivé živočichy:</b> Perfektní volba pro chovatele náročnějších ryb (např. terčovců, cichlidek) a krevetek vyžadujících mírně kyselou až neutrální vodu.</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,4,0"><b data-path-to-node="6,4,0" data-index-in-node="0">Udržitelné řešení:</b> Po spotřebování činidla stačí zakoupit náhradní náplň (refill).</p>
+</li>
+</ul>
+</li>
+</ul>]]></DESCRIPTION>
+    <URL><![CDATA[https://plnatlamka.cz/obchod/pece-o-vodu/testy-akvarijni-vody/jbl-test-vody-proaquatest-ph-6-0-7-6-na-stanoveni-ph/]]></URL>
+    <PRICE_VAT>265</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <EAN>4014162057013</EAN>
+    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/ProductDetailZoom-4.jpg]]></IMGURL>
     <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Péče a údržba akvária | Úprava akvarijní vody a testy]]></CATEGORYTEXT>
     <DELIVERY>
       <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
@@ -2661,77 +2732,6 @@
     <MANUFACTURER><![CDATA[JBL]]></MANUFACTURER>
   </SHOPITEM>
   <SHOPITEM>
-    <ITEM_ID>1055</ITEM_ID>
-    <PRODUCTNAME><![CDATA[JBL Test vody PROAQUATEST pH 6.0-7.6 na stanovení pH]]></PRODUCTNAME>
-    <PRODUCT><![CDATA[JBL Test vody PROAQUATEST pH 6.0-7.6 na stanovení pH]]></PRODUCT>
-    <DESCRIPTION><![CDATA[<ul>
- 	<li>
-<p data-path-to-node="4">Kapkový test <b data-path-to-node="4" data-index-in-node="13">JBL PROAQUATEST pH 6.0–7.6</b> je vysoce přesný indikátor určený k jemně odstupňovanému měření hodnoty pH ve sladkovodních akváriích i zahradních jezírkách.</p>
-
-<h3 data-path-to-node="5">Hlavní vlastnosti a výhody</h3>
-<ul data-path-to-node="6">
- 	<li>
-<p data-path-to-node="6,0,0"><b data-path-to-node="6,0,0" data-index-in-node="0">Jemné odstupňování (po 0,2 pH):</b> Umožňuje velmi přesné sledování i drobných výkyvů pH v citlivém rozmezí od 6,0 do 7,6.</p>
-</li>
- 	<li>
-<p data-path-to-node="6,1,0"><b data-path-to-node="6,1,0" data-index-in-node="0">Ideální pro CO2 hnojení:</b> Nezbytný pomocník pro správné nastavení dávkování <span class="math-inline" data-math="CO_2" data-index-in-node="75">$CO_2$</span> a udržení stabilního prostředí pro ryby i rostliny.</p>
-</li>
- 	<li>
-<p data-path-to-node="6,2,0"><b data-path-to-node="6,2,0" data-index-in-node="0">Komparační systém:</b> Laboratorní blok vyrovnává případné zabarvení akvarijní vody (např. od rašeliny nebo kořenů) a zaručuje tak 100% spolehlivé odečtení výsledku z barevné stupnice.</p>
-</li>
- 	<li>
-<p data-path-to-node="6,3,0"><b data-path-to-node="6,3,0" data-index-in-node="0">Pro citlivé živočichy:</b> Perfektní volba pro chovatele náročnějších ryb (např. terčovců, cichlidek) a krevetek vyžadujících mírně kyselou až neutrální vodu.</p>
-</li>
- 	<li>
-<p data-path-to-node="6,4,0"><b data-path-to-node="6,4,0" data-index-in-node="0">Udržitelné řešení:</b> Po spotřebování činidla stačí zakoupit náhradní náplň (refill).</p>
-</li>
-</ul>
-</li>
-</ul>]]></DESCRIPTION>
-    <URL><![CDATA[https://plnatlamka.cz/obchod/pece-o-vodu/testy-akvarijni-vody/jbl-test-vody-proaquatest-ph-6-0-7-6-na-stanoveni-ph/]]></URL>
-    <PRICE_VAT>265</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <EAN>4014162057013</EAN>
-    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/ProductDetailZoom-4.jpg]]></IMGURL>
-    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Péče a údržba akvária | Úprava akvarijní vody a testy]]></CATEGORYTEXT>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>67</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-      <DELIVERY_PRICE>65</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>90</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
-      <DELIVERY_PRICE>79</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>78</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
-      <DELIVERY_PRICE>109</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
-      <DELIVERY_PRICE>119</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <MANUFACTURER><![CDATA[JBL]]></MANUFACTURER>
-  </SHOPITEM>
-  <SHOPITEM>
     <ITEM_ID>1068</ITEM_ID>
     <PRODUCTNAME><![CDATA[JBL Dvojitý kartáč na hadice Cleany 160 cm]]></PRODUCTNAME>
     <PRODUCT><![CDATA[JBL Dvojitý kartáč na hadice Cleany 160 cm]]></PRODUCT>
@@ -3066,204 +3066,6 @@
     <MANUFACTURER><![CDATA[JBL]]></MANUFACTURER>
   </SHOPITEM>
   <SHOPITEM>
-    <ITEM_ID>1080</ITEM_ID>
-    <PRODUCTNAME><![CDATA[JBL Síťka na ryby 15 cm jemná]]></PRODUCTNAME>
-    <PRODUCT><![CDATA[JBL Síťka na ryby 15 cm jemná]]></PRODUCT>
-    <DESCRIPTION><![CDATA[<p data-path-to-node="4">Prémiový akvarijní podběrák <b data-path-to-node="4" data-index-in-node="28">JBL Síťka na ryby (15 cm, jemná)</b> s velmi hustými oky je navržen pro maximálně šetrný a bezpečný odchyt drobných rybek, potěru i akvarijních krevetek ve sladkovodních i mořských akváriích.</p>
-
-<h3 data-path-to-node="5">Hlavní přednosti produktu</h3>
-<ul data-path-to-node="6">
- 	<li>
-<p data-path-to-node="6,0,0"><b data-path-to-node="6,0,0" data-index-in-node="0">Jemná oka pro maximální šetrnost:</b> Hustá nylonová síťovina zaručuje, že se do ní nezamotají ani ty nejmenší rybky, potěr či krevety. Předchází tak poškození ploutví a citlivé sliznice živočichů.</p>
-</li>
- 	<li>
-<p data-path-to-node="6,1,0"><b data-path-to-node="6,1,0" data-index-in-node="0">Bezstresový odchyt ryb:</b> Černá barva síťoviny je ve vodě pro ryby téměř neviditelná. Zbytečně je neplaší a odchyt je díky tomu výrazně rychlejší a klidnější.</p>
-</li>
- 	<li>
-<p data-path-to-node="6,2,0"><b data-path-to-node="6,2,0" data-index-in-node="0">Odolná a bezpečná konstrukce:</b> Rukojeť i rám mají pevné kovové jádro potažené ochrannou plastovou vrstvou, která brání korozi a chrání ryby před zraněním.</p>
-</li>
- 	<li>
-<p data-path-to-node="6,3,0"><b data-path-to-node="6,3,0" data-index-in-node="0">Skvělý dosah:</b> Šířka síťky 15 cm a celková délka 43 cm umožňují snadné manévrování i v hlubších nádržích.</p>
-</li>
- 	<li>
-<p data-path-to-node="6,4,0"><b data-path-to-node="6,4,0" data-index-in-node="0">Univerzální použití:</b> Pro sladkovodní i mořská akvária.</p>
-</li>
-</ul>]]></DESCRIPTION>
-    <URL><![CDATA[https://plnatlamka.cz/obchod/prislusenstvi/akvarijni-sitky/jbl-sitka-na-ryby-15-cm-jemna/]]></URL>
-    <PRICE_VAT>75</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <EAN>4014162610447</EAN>
-    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/ProductDetailZoom-15.jpg]]></IMGURL>
-    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvaristické potřeby]]></CATEGORYTEXT>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>67</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-      <DELIVERY_PRICE>65</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>90</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
-      <DELIVERY_PRICE>79</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>78</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
-      <DELIVERY_PRICE>109</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
-      <DELIVERY_PRICE>119</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
-    </DELIVERY>
-  </SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>1082</ITEM_ID>
-    <PRODUCTNAME><![CDATA[JBL Síťka na ryby 8 cm jemná]]></PRODUCTNAME>
-    <PRODUCT><![CDATA[JBL Síťka na ryby 8 cm jemná]]></PRODUCT>
-    <DESCRIPTION><![CDATA[<p data-path-to-node="4">Prémiový akvarijní podběrák <b data-path-to-node="4" data-index-in-node="28">JBL Síťka na ryby (8 cm, jemná)</b> s velice hustou síťovinou je určen pro bezpečný a šetrný odchyt nejmenších akvarijních rybek, potěru a krevetek v nano akváriích i klasických nádržích.</p>
-
-<h3 data-path-to-node="5">Hlavní přednosti produktu</h3>
-<ul data-path-to-node="6">
- 	<li>
-<p data-path-to-node="6,0,0"><b data-path-to-node="6,0,0" data-index-in-node="0">Hustá oka pro maximální bezpečnost:</b> Velmi jemná nylonová síťovina zaručuje, že se do ní nezamotají ani ti nejmenší živočichové, potěr či krevety. Předchází tak poškození jemných ploutví a sliznice.</p>
-</li>
- 	<li>
-<p data-path-to-node="6,1,0"><b data-path-to-node="6,1,0" data-index-in-node="0">Bezstresový odchyt:</b> Černá barva síťoviny je ve vodě pro ryby hůře viditelná. Zbytečně je neplaší a odchyt v akváriu je tak výrazně snazší a klidnější.</p>
-</li>
- 	<li>
-<p data-path-to-node="6,2,0"><b data-path-to-node="6,2,0" data-index-in-node="0">Odolná a bezpečná konstrukce:</b> Rukojeť i rám tvoří pevné kovové jádro potažené ochranným plastem, který brání korozi a chráni ryby před poškrábáním.</p>
-</li>
- 	<li>
-<p data-path-to-node="6,3,0"><b data-path-to-node="6,3,0" data-index-in-node="0">Ideální do menších akvárií:</b> Šířka 8 cm je perfektní pro přesné manévrování v nano akváriích, odchovných nádržích nebo členitých aquascapingových akváriích.</p>
-</li>
- 	<li>
-<p data-path-to-node="6,4,0"><b data-path-to-node="6,4,0" data-index-in-node="0">Univerzální použití:</b> Vhodná pro sladkovodní i mořská akvária.</p>
-</li>
-</ul>]]></DESCRIPTION>
-    <URL><![CDATA[https://plnatlamka.cz/obchod/prislusenstvi/akvarijni-sitky/jbl-sitka-na-ryby-8-cm-jemna/]]></URL>
-    <PRICE_VAT>45</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <EAN>4014162610416</EAN>
-    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/jbl-fangnetz-premium-fein-8-cm.webp]]></IMGURL>
-    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvaristické potřeby]]></CATEGORYTEXT>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>67</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-      <DELIVERY_PRICE>65</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>90</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
-      <DELIVERY_PRICE>79</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>78</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
-      <DELIVERY_PRICE>109</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
-      <DELIVERY_PRICE>119</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
-    </DELIVERY>
-  </SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>1085</ITEM_ID>
-    <PRODUCTNAME><![CDATA[JBL Síťka na ryby 8 cm hrubá]]></PRODUCTNAME>
-    <PRODUCT><![CDATA[JBL Síťka na ryby 8 cm hrubá]]></PRODUCT>
-    <DESCRIPTION><![CDATA[<p data-path-to-node="4">Prémiový akvarijní podběrák <b data-path-to-node="4" data-index-in-node="28">JBL Síťka na ryby (8 cm, hrubá)</b> s širokými oky je navržen pro bleskový, bezpečný a šetrný odchyt ryb v menších i nano akváriích.</p>
-
-<h3 data-path-to-node="5">Hlavní přednosti produktu</h3>
-<ul data-path-to-node="6">
- 	<li>
-<p data-path-to-node="6,0,0"><b data-path-to-node="6,0,0" data-index-in-node="0">Bezstresový odchyt ryb:</b> Černá nylonová síťovina je pod vodou pro ryby méně nápadná. Zbytečně je neplaší a odchyt je tak výrazně snazší.</p>
-</li>
- 	<li>
-<p data-path-to-node="6,1,0"><b data-path-to-node="6,1,0" data-index-in-node="0">Minimální odpor vody:</b> Široká hrubá oka síťky kladou při pohybu pod hladinou minimální odpor, což umožňuje bleskurychlé a přesné manévrování v nádrži.</p>
-</li>
- 	<li>
-<p data-path-to-node="6,2,0"><b data-path-to-node="6,2,0" data-index-in-node="0">Odolná a bezpečná konstrukce:</b> Pevné kovové jádro rukojeti a rámu je potaženo ochrannou plastovou vrstvou. Ta brání korozi a zároveň chráni ryby před poškrábáním sliznice či poškozením ploutví.</p>
-</li>
- 	<li>
-<p data-path-to-node="6,3,0"><b data-path-to-node="6,3,0" data-index-in-node="0">Kompaktní rozměry:</b> Šířka síťky 8 cm a celková délka 31 cm zaručují skvělou ovladatelnost i v menších a hustě osázených akváriích.</p>
-</li>
- 	<li>
-<p data-path-to-node="6,4,0"><b data-path-to-node="6,4,0" data-index-in-node="0">Univerzální použití:</b> Vhodná pro sladkovodní i mořská akvária.</p>
-</li>
-</ul>]]></DESCRIPTION>
-    <URL><![CDATA[https://plnatlamka.cz/obchod/prislusenstvi/akvarijni-sitky/jbl-sitka-na-ryby-8-cm-hruba/]]></URL>
-    <PRICE_VAT>48</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <EAN>4014162610331</EAN>
-    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/ProductDetailZoom-16.jpg]]></IMGURL>
-    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvaristické potřeby]]></CATEGORYTEXT>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>67</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-      <DELIVERY_PRICE>65</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>90</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
-      <DELIVERY_PRICE>79</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>78</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
-      <DELIVERY_PRICE>109</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
-      <DELIVERY_PRICE>119</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
-    </DELIVERY>
-  </SHOPITEM>
-  <SHOPITEM>
     <ITEM_ID>1087</ITEM_ID>
     <PRODUCTNAME><![CDATA[JBL Akvarijní teploměr Aquarium Thermometer Mini]]></PRODUCTNAME>
     <PRODUCT><![CDATA[JBL Akvarijní teploměr Aquarium Thermometer Mini]]></PRODUCT>
@@ -3587,6 +3389,273 @@ Dodržujte doporučené dávkování. S přípravkem zacházejte obezřetně, v
     <MANUFACTURER><![CDATA[ESHA]]></MANUFACTURER>
   </SHOPITEM>
   <SHOPITEM>
+    <ITEM_ID>1080</ITEM_ID>
+    <PRODUCTNAME><![CDATA[JBL Síťka na ryby 15 cm jemná]]></PRODUCTNAME>
+    <PRODUCT><![CDATA[JBL Síťka na ryby 15 cm jemná]]></PRODUCT>
+    <DESCRIPTION><![CDATA[<p data-path-to-node="4">Prémiový akvarijní podběrák <b data-path-to-node="4" data-index-in-node="28">JBL Síťka na ryby (15 cm, jemná)</b> s velmi hustými oky je navržen pro maximálně šetrný a bezpečný odchyt drobných rybek, potěru i akvarijních krevetek ve sladkovodních i mořských akváriích.</p>
+
+<h3 data-path-to-node="5">Hlavní přednosti produktu</h3>
+<ul data-path-to-node="6">
+ 	<li>
+<p data-path-to-node="6,0,0"><b data-path-to-node="6,0,0" data-index-in-node="0">Jemná oka pro maximální šetrnost:</b> Hustá nylonová síťovina zaručuje, že se do ní nezamotají ani ty nejmenší rybky, potěr či krevety. Předchází tak poškození ploutví a citlivé sliznice živočichů.</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,1,0"><b data-path-to-node="6,1,0" data-index-in-node="0">Bezstresový odchyt ryb:</b> Černá barva síťoviny je ve vodě pro ryby téměř neviditelná. Zbytečně je neplaší a odchyt je díky tomu výrazně rychlejší a klidnější.</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,2,0"><b data-path-to-node="6,2,0" data-index-in-node="0">Odolná a bezpečná konstrukce:</b> Rukojeť i rám mají pevné kovové jádro potažené ochrannou plastovou vrstvou, která brání korozi a chrání ryby před zraněním.</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,3,0"><b data-path-to-node="6,3,0" data-index-in-node="0">Skvělý dosah:</b> Šířka síťky 15 cm a celková délka 43 cm umožňují snadné manévrování i v hlubších nádržích.</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,4,0"><b data-path-to-node="6,4,0" data-index-in-node="0">Univerzální použití:</b> Pro sladkovodní i mořská akvária.</p>
+</li>
+</ul>]]></DESCRIPTION>
+    <URL><![CDATA[https://plnatlamka.cz/obchod/prislusenstvi/akvarijni-sitky/jbl-sitka-na-ryby-15-cm-jemna/]]></URL>
+    <PRICE_VAT>75</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <EAN>4014162610447</EAN>
+    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/ProductDetailZoom-15.jpg]]></IMGURL>
+    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvaristické potřeby]]></CATEGORYTEXT>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>67</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+      <DELIVERY_PRICE>65</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>90</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
+      <DELIVERY_PRICE>79</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>78</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
+      <DELIVERY_PRICE>109</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
+      <DELIVERY_PRICE>119</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
+    </DELIVERY>
+  </SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>1082</ITEM_ID>
+    <PRODUCTNAME><![CDATA[JBL Síťka na ryby 8 cm jemná]]></PRODUCTNAME>
+    <PRODUCT><![CDATA[JBL Síťka na ryby 8 cm jemná]]></PRODUCT>
+    <DESCRIPTION><![CDATA[<p data-path-to-node="4">Prémiový akvarijní podběrák <b data-path-to-node="4" data-index-in-node="28">JBL Síťka na ryby (8 cm, jemná)</b> s velice hustou síťovinou je určen pro bezpečný a šetrný odchyt nejmenších akvarijních rybek, potěru a krevetek v nano akváriích i klasických nádržích.</p>
+
+<h3 data-path-to-node="5">Hlavní přednosti produktu</h3>
+<ul data-path-to-node="6">
+ 	<li>
+<p data-path-to-node="6,0,0"><b data-path-to-node="6,0,0" data-index-in-node="0">Hustá oka pro maximální bezpečnost:</b> Velmi jemná nylonová síťovina zaručuje, že se do ní nezamotají ani ti nejmenší živočichové, potěr či krevety. Předchází tak poškození jemných ploutví a sliznice.</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,1,0"><b data-path-to-node="6,1,0" data-index-in-node="0">Bezstresový odchyt:</b> Černá barva síťoviny je ve vodě pro ryby hůře viditelná. Zbytečně je neplaší a odchyt v akváriu je tak výrazně snazší a klidnější.</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,2,0"><b data-path-to-node="6,2,0" data-index-in-node="0">Odolná a bezpečná konstrukce:</b> Rukojeť i rám tvoří pevné kovové jádro potažené ochranným plastem, který brání korozi a chráni ryby před poškrábáním.</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,3,0"><b data-path-to-node="6,3,0" data-index-in-node="0">Ideální do menších akvárií:</b> Šířka 8 cm je perfektní pro přesné manévrování v nano akváriích, odchovných nádržích nebo členitých aquascapingových akváriích.</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,4,0"><b data-path-to-node="6,4,0" data-index-in-node="0">Univerzální použití:</b> Vhodná pro sladkovodní i mořská akvária.</p>
+</li>
+</ul>]]></DESCRIPTION>
+    <URL><![CDATA[https://plnatlamka.cz/obchod/prislusenstvi/akvarijni-sitky/jbl-sitka-na-ryby-8-cm-jemna/]]></URL>
+    <PRICE_VAT>45</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <EAN>4014162610416</EAN>
+    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/jbl-fangnetz-premium-fein-8-cm.webp]]></IMGURL>
+    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvaristické potřeby]]></CATEGORYTEXT>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>67</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+      <DELIVERY_PRICE>65</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>90</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
+      <DELIVERY_PRICE>79</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>78</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
+      <DELIVERY_PRICE>109</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
+      <DELIVERY_PRICE>119</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
+    </DELIVERY>
+  </SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>1085</ITEM_ID>
+    <PRODUCTNAME><![CDATA[JBL Síťka na ryby 8 cm hrubá]]></PRODUCTNAME>
+    <PRODUCT><![CDATA[JBL Síťka na ryby 8 cm hrubá]]></PRODUCT>
+    <DESCRIPTION><![CDATA[<p data-path-to-node="4">Prémiový akvarijní podběrák <b data-path-to-node="4" data-index-in-node="28">JBL Síťka na ryby (8 cm, hrubá)</b> s širokými oky je navržen pro bleskový, bezpečný a šetrný odchyt ryb v menších i nano akváriích.</p>
+
+<h3 data-path-to-node="5">Hlavní přednosti produktu</h3>
+<ul data-path-to-node="6">
+ 	<li>
+<p data-path-to-node="6,0,0"><b data-path-to-node="6,0,0" data-index-in-node="0">Bezstresový odchyt ryb:</b> Černá nylonová síťovina je pod vodou pro ryby méně nápadná. Zbytečně je neplaší a odchyt je tak výrazně snazší.</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,1,0"><b data-path-to-node="6,1,0" data-index-in-node="0">Minimální odpor vody:</b> Široká hrubá oka síťky kladou při pohybu pod hladinou minimální odpor, což umožňuje bleskurychlé a přesné manévrování v nádrži.</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,2,0"><b data-path-to-node="6,2,0" data-index-in-node="0">Odolná a bezpečná konstrukce:</b> Pevné kovové jádro rukojeti a rámu je potaženo ochrannou plastovou vrstvou. Ta brání korozi a zároveň chráni ryby před poškrábáním sliznice či poškozením ploutví.</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,3,0"><b data-path-to-node="6,3,0" data-index-in-node="0">Kompaktní rozměry:</b> Šířka síťky 8 cm a celková délka 31 cm zaručují skvělou ovladatelnost i v menších a hustě osázených akváriích.</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,4,0"><b data-path-to-node="6,4,0" data-index-in-node="0">Univerzální použití:</b> Vhodná pro sladkovodní i mořská akvária.</p>
+</li>
+</ul>]]></DESCRIPTION>
+    <URL><![CDATA[https://plnatlamka.cz/obchod/prislusenstvi/akvarijni-sitky/jbl-sitka-na-ryby-8-cm-hruba/]]></URL>
+    <PRICE_VAT>48</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <EAN>4014162610331</EAN>
+    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/ProductDetailZoom-16.jpg]]></IMGURL>
+    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvaristické potřeby]]></CATEGORYTEXT>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>67</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+      <DELIVERY_PRICE>65</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>90</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
+      <DELIVERY_PRICE>79</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>78</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
+      <DELIVERY_PRICE>109</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
+      <DELIVERY_PRICE>119</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
+    </DELIVERY>
+  </SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>1047</ITEM_ID>
+    <PRODUCTNAME><![CDATA[MACENAUER Bioakvacit 32x7x5 cm jemný,PPI 30]]></PRODUCTNAME>
+    <PRODUCT><![CDATA[MACENAUER Bioakvacit 32x7x5 cm jemný,PPI 30]]></PRODUCT>
+    <DESCRIPTION><![CDATA[Filtrační pěna je nejlepší medium pro biologickou filtraci vody v zahradním jezírku, vyniká svou lehkostí a především velkou povrchovou plochou pro usídlení bakterií.
+<ul>
+ 	<li>vyrábí se extrudací polyetherové pěny</li>
+ 	<li>dá se lehce krájet nožem na požadované rozměry filtru</li>
+ 	<li>snadno se čistí a neopotřebovává se, nerozpadá se, má dlouhou životnost</li>
+ 	<li>oproti např. matale se dá zmáčknout při čištění a má větší povrchovou plochu</li>
+</ul>
+&nbsp;
+
+<strong>Dodáváme v hrubosti:</strong>
+
+PPI 10 - hrubší vhodné pro zahradní jezírka
+PPI 20 - pro jezírka a akvaristiku
+PPI 30 - pro akvaristiku
+
+<strong>Použití</strong>
+<ul>
+ 	<li>filtrace pro zahradní jezírka</li>
+ 	<li>filtrace jezírka s Koi kapry</li>
+ 	<li>filtrace pro koupací jezírka</li>
+ 	<li>filtrace pro mořskou a sladkovodní akvaristiku</li>
+</ul>]]></DESCRIPTION>
+    <URL><![CDATA[https://plnatlamka.cz/obchod/technika/filtracni-media/macenauer-bioakvacit-32x7x5-cm-jemnyppi-30/]]></URL>
+    <PRICE_VAT>75</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <EAN>8595092809652</EAN>
+    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/ProductDetailZoom-1.jpg]]></IMGURL>
+    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvaristické potřeby]]></CATEGORYTEXT>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>67</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+      <DELIVERY_PRICE>65</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>90</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
+      <DELIVERY_PRICE>79</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>78</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
+      <DELIVERY_PRICE>109</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
+      <DELIVERY_PRICE>119</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <MANUFACTURER><![CDATA[Macenauer]]></MANUFACTURER>
+  </SHOPITEM>
+  <SHOPITEM>
     <ITEM_ID>1053</ITEM_ID>
     <PRODUCTNAME><![CDATA[HOBBY pružinové nůžky 16 cm obrácené]]></PRODUCTNAME>
     <PRODUCT><![CDATA[HOBBY pružinové nůžky 16 cm obrácené]]></PRODUCT>
@@ -3861,75 +3930,6 @@ Dodržujte doporučené dávkování. S přípravkem zacházejte obezřetně, v
       <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
     </DELIVERY>
     <MANUFACTURER><![CDATA[ESHA]]></MANUFACTURER>
-  </SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>1047</ITEM_ID>
-    <PRODUCTNAME><![CDATA[MACENAUER Bioakvacit 32x7x5 cm jemný,PPI 30]]></PRODUCTNAME>
-    <PRODUCT><![CDATA[MACENAUER Bioakvacit 32x7x5 cm jemný,PPI 30]]></PRODUCT>
-    <DESCRIPTION><![CDATA[Filtrační pěna je nejlepší medium pro biologickou filtraci vody v zahradním jezírku, vyniká svou lehkostí a především velkou povrchovou plochou pro usídlení bakterií.
-<ul>
- 	<li>vyrábí se extrudací polyetherové pěny</li>
- 	<li>dá se lehce krájet nožem na požadované rozměry filtru</li>
- 	<li>snadno se čistí a neopotřebovává se, nerozpadá se, má dlouhou životnost</li>
- 	<li>oproti např. matale se dá zmáčknout při čištění a má větší povrchovou plochu</li>
-</ul>
-&nbsp;
-
-<strong>Dodáváme v hrubosti:</strong>
-
-PPI 10 - hrubší vhodné pro zahradní jezírka
-PPI 20 - pro jezírka a akvaristiku
-PPI 30 - pro akvaristiku
-
-<strong>Použití</strong>
-<ul>
- 	<li>filtrace pro zahradní jezírka</li>
- 	<li>filtrace jezírka s Koi kapry</li>
- 	<li>filtrace pro koupací jezírka</li>
- 	<li>filtrace pro mořskou a sladkovodní akvaristiku</li>
-</ul>]]></DESCRIPTION>
-    <URL><![CDATA[https://plnatlamka.cz/obchod/technika/filtracni-media/macenauer-bioakvacit-32x7x5-cm-jemnyppi-30/]]></URL>
-    <PRICE_VAT>75</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <EAN>8595092809652</EAN>
-    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/ProductDetailZoom-1.jpg]]></IMGURL>
-    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvaristické potřeby]]></CATEGORYTEXT>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>67</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-      <DELIVERY_PRICE>65</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>90</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
-      <DELIVERY_PRICE>79</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>78</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
-      <DELIVERY_PRICE>109</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
-      <DELIVERY_PRICE>119</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <MANUFACTURER><![CDATA[Macenauer]]></MANUFACTURER>
   </SHOPITEM>
   <SHOPITEM>
     <ITEM_ID>861</ITEM_ID>
@@ -6846,6 +6846,112 @@ Výsledkem je <strong>čistá, průzračná voda</strong>, zdravé ryby a dlouh
     <MANUFACTURER><![CDATA[Aquagrower]]></MANUFACTURER>
   </SHOPITEM>
   <SHOPITEM>
+    <ITEM_ID>542</ITEM_ID>
+    <PRODUCTNAME><![CDATA[AquaGrower Micro Complex Light - 500 ml]]></PRODUCTNAME>
+    <PRODUCT><![CDATA[AquaGrower Micro Complex Light - 500 ml]]></PRODUCT>
+    <DESCRIPTION><![CDATA[Dávkování vysoce koncentrovaných hnojiv do malých objemů bývá komplikované. AquaGrower Micro Complex Light tento problém řeší. Poskytuje ideální množství stopových prvků pro vaše nano akvária, podporuje vitalitu rostlin a udržuje stabilní prostředí bez rizika toxicity. Obsahuje shodné špičkové formy živin a železa (bez EDTA) jako klasická řada. Je perfektní pro nano aquascaping a chovné nádrže s krevetkami Caridina a Neocaridina.]]></DESCRIPTION>
+    <URL><![CDATA[https://plnatlamka.cz/obchod/pece-o-vodu/hnojivo-pro-akvarijni-rostilny/aquagrower-micro-complex-light/?attribute_objem=500+ml]]></URL>
+    <PRICE_VAT>179</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <EAN>8594215800132</EAN>
+    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/05/produktove-foto-500ml-Micro-Complex-scaled.png]]></IMGURL>
+    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvarijní rostliny]]></CATEGORYTEXT>
+    <PARAM>
+      <PARAM_NAME><![CDATA[objem]]></PARAM_NAME>
+      <VAL><![CDATA[500 ml]]></VAL>
+    </PARAM>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>67</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+      <DELIVERY_PRICE>65</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>90</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
+      <DELIVERY_PRICE>79</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>78</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
+      <DELIVERY_PRICE>109</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
+      <DELIVERY_PRICE>119</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <ITEMGROUP_ID>530</ITEMGROUP_ID>
+    <MANUFACTURER><![CDATA[Aquagrower]]></MANUFACTURER>
+  </SHOPITEM>
+  <SHOPITEM>
+    <ITEM_ID>543</ITEM_ID>
+    <PRODUCTNAME><![CDATA[AquaGrower Micro Complex Light - 1000 ml]]></PRODUCTNAME>
+    <PRODUCT><![CDATA[AquaGrower Micro Complex Light - 1000 ml]]></PRODUCT>
+    <DESCRIPTION><![CDATA[Dávkování vysoce koncentrovaných hnojiv do malých objemů bývá komplikované. AquaGrower Micro Complex Light tento problém řeší. Poskytuje ideální množství stopových prvků pro vaše nano akvária, podporuje vitalitu rostlin a udržuje stabilní prostředí bez rizika toxicity. Obsahuje shodné špičkové formy živin a železa (bez EDTA) jako klasická řada. Je perfektní pro nano aquascaping a chovné nádrže s krevetkami Caridina a Neocaridina.]]></DESCRIPTION>
+    <URL><![CDATA[https://plnatlamka.cz/obchod/pece-o-vodu/hnojivo-pro-akvarijni-rostilny/aquagrower-micro-complex-light/?attribute_objem=1000+ml]]></URL>
+    <PRICE_VAT>319</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <EAN>8594215800149</EAN>
+    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/05/produktove-foto-1000ml-Micro-Complex-scaled.png]]></IMGURL>
+    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvarijní rostliny]]></CATEGORYTEXT>
+    <PARAM>
+      <PARAM_NAME><![CDATA[objem]]></PARAM_NAME>
+      <VAL><![CDATA[1000 ml]]></VAL>
+    </PARAM>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>67</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+      <DELIVERY_PRICE>65</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>90</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
+      <DELIVERY_PRICE>79</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>78</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
+      <DELIVERY_PRICE>109</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
+      <DELIVERY_PRICE>119</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <ITEMGROUP_ID>530</ITEMGROUP_ID>
+    <MANUFACTURER><![CDATA[Aquagrower]]></MANUFACTURER>
+  </SHOPITEM>
+  <SHOPITEM>
     <ITEM_ID>538</ITEM_ID>
     <PRODUCTNAME><![CDATA[AquaGrower Micro Complex - 500 ml]]></PRODUCTNAME>
     <PRODUCT><![CDATA[AquaGrower Micro Complex - 500 ml]]></PRODUCT>
@@ -7065,112 +7171,6 @@ Výsledkem je <strong>čistá, průzračná voda</strong>, zdravé ryby a dlouh
       <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
     </DELIVERY>
     <ITEMGROUP_ID>529</ITEMGROUP_ID>
-    <MANUFACTURER><![CDATA[Aquagrower]]></MANUFACTURER>
-  </SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>542</ITEM_ID>
-    <PRODUCTNAME><![CDATA[AquaGrower Micro Complex Light - 500 ml]]></PRODUCTNAME>
-    <PRODUCT><![CDATA[AquaGrower Micro Complex Light - 500 ml]]></PRODUCT>
-    <DESCRIPTION><![CDATA[Dávkování vysoce koncentrovaných hnojiv do malých objemů bývá komplikované. AquaGrower Micro Complex Light tento problém řeší. Poskytuje ideální množství stopových prvků pro vaše nano akvária, podporuje vitalitu rostlin a udržuje stabilní prostředí bez rizika toxicity. Obsahuje shodné špičkové formy živin a železa (bez EDTA) jako klasická řada. Je perfektní pro nano aquascaping a chovné nádrže s krevetkami Caridina a Neocaridina.]]></DESCRIPTION>
-    <URL><![CDATA[https://plnatlamka.cz/obchod/pece-o-vodu/hnojivo-pro-akvarijni-rostilny/aquagrower-micro-complex-light/?attribute_objem=500+ml]]></URL>
-    <PRICE_VAT>179</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <EAN>8594215800132</EAN>
-    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/05/produktove-foto-500ml-Micro-Complex-scaled.png]]></IMGURL>
-    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvarijní rostliny]]></CATEGORYTEXT>
-    <PARAM>
-      <PARAM_NAME><![CDATA[objem]]></PARAM_NAME>
-      <VAL><![CDATA[500 ml]]></VAL>
-    </PARAM>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>67</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-      <DELIVERY_PRICE>65</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>90</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
-      <DELIVERY_PRICE>79</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>78</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
-      <DELIVERY_PRICE>109</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
-      <DELIVERY_PRICE>119</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <ITEMGROUP_ID>530</ITEMGROUP_ID>
-    <MANUFACTURER><![CDATA[Aquagrower]]></MANUFACTURER>
-  </SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>543</ITEM_ID>
-    <PRODUCTNAME><![CDATA[AquaGrower Micro Complex Light - 1000 ml]]></PRODUCTNAME>
-    <PRODUCT><![CDATA[AquaGrower Micro Complex Light - 1000 ml]]></PRODUCT>
-    <DESCRIPTION><![CDATA[Dávkování vysoce koncentrovaných hnojiv do malých objemů bývá komplikované. AquaGrower Micro Complex Light tento problém řeší. Poskytuje ideální množství stopových prvků pro vaše nano akvária, podporuje vitalitu rostlin a udržuje stabilní prostředí bez rizika toxicity. Obsahuje shodné špičkové formy živin a železa (bez EDTA) jako klasická řada. Je perfektní pro nano aquascaping a chovné nádrže s krevetkami Caridina a Neocaridina.]]></DESCRIPTION>
-    <URL><![CDATA[https://plnatlamka.cz/obchod/pece-o-vodu/hnojivo-pro-akvarijni-rostilny/aquagrower-micro-complex-light/?attribute_objem=1000+ml]]></URL>
-    <PRICE_VAT>319</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <EAN>8594215800149</EAN>
-    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/05/produktove-foto-1000ml-Micro-Complex-scaled.png]]></IMGURL>
-    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvarijní rostliny]]></CATEGORYTEXT>
-    <PARAM>
-      <PARAM_NAME><![CDATA[objem]]></PARAM_NAME>
-      <VAL><![CDATA[1000 ml]]></VAL>
-    </PARAM>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>67</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-      <DELIVERY_PRICE>65</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>90</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
-      <DELIVERY_PRICE>79</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>78</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
-      <DELIVERY_PRICE>109</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
-      <DELIVERY_PRICE>119</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <ITEMGROUP_ID>530</ITEMGROUP_ID>
     <MANUFACTURER><![CDATA[Aquagrower]]></MANUFACTURER>
   </SHOPITEM>
   <SHOPITEM>
