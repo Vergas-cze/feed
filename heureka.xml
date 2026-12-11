@@ -874,6 +874,90 @@
     <MANUFACTURER><![CDATA[DENNERLE]]></MANUFACTURER>
   </SHOPITEM>
   <SHOPITEM>
+    <ITEM_ID>1996</ITEM_ID>
+    <PRODUCTNAME><![CDATA[JBL Síťka na ryby 25 cm jemná]]></PRODUCTNAME>
+    <PRODUCT><![CDATA[JBL Síťka na ryby 25 cm jemná]]></PRODUCT>
+    <DESCRIPTION><![CDATA[<p id="p-rc_71df4ad93068f068-104" dir="ltr" data-path-to-node="8"><span class="" data-path-to-node="8,0">Při přelovování akvarijních živočichů je klíčové minimalizovat stres a předejít mechanickému poškození ploutví. <strong>JBL Síťka na ryby 25 cm jemná</strong> kombinuje prostorný rám o šířce 25 cm</span><span data-path-to-node="8,2"> se speciální měkkou síťovinou, která je šetrná i k citlivým druhům ryb s dlouhými ploutvemi nebo pancéřníčkům s jemnými vousky.</span></p>
+<p dir="ltr" data-path-to-node="9"><strong>Hlavní výhody síťky JBL:</strong></p>
+
+<ul>
+ 	<li dir="ltr" data-path-to-node="10,0,0"><strong>Extra jemná černá síťovina:</strong> Tmavá barva snižuje stres ryb při odchytu (ryby síťku ve vodě hůře vnímají) a jemná struktura tkaniny brání zachycení ploutví či prsních trnů.</li>
+ 	<li id="p-rc_71df4ad93068f068-105" dir="ltr" data-path-to-node="10,1,0"><span data-path-to-node="10,1,0,0"><strong>Velký záběr 25 cm:</strong> Prostorná plocha síťky usnadňuje odchyt rychlých i větších ryb ve středních a velkých akváriích</span><span data-path-to-node="10,1,0,2">.</span></li>
+ 	<li dir="ltr" data-path-to-node="10,2,0"><strong>Pevná konstrukce a dlouhá rukojeť:</strong> Zesílený drátěný rám se neprohýbá ani pod odporem vody a dostatečně dlouhá rukojeť s očkem na zavěšení zajistí pohodlnou manipulaci až ke dnu.</li>
+ 	<li dir="ltr" data-path-to-node="10,3,0"><strong>Univerzální využití:</strong> Kromě odchytu ryb a krevet se skvěle hodí také k sběru plovoucích rostlin, zbytků krmiva nebo odstřižených listů při údržbě.</li>
+</ul>
+<p dir="ltr" data-path-to-node="11"><strong>Tip pro snadnější odchyt:</strong> Rychlé ryby se snáze loví pomocí dvou sítěk najednou – větší síťku <b data-path-to-node="11" data-index-in-node="93">JBL 25 cm</b> umístěte klidně do rohu akvária a druhou menší síťkou do ní rybu opatrně navedete.</p>
+<p dir="ltr" data-path-to-node="12"><strong>Parametry balení:</strong></p>
+
+<ul>
+ 	<li id="p-rc_71df4ad93068f068-106" dir="ltr" data-path-to-node="13,0,0"><span data-path-to-node="13,0,0,0"><strong>Šířka síťky:</strong> 25 cm</span></li>
+ 	<li dir="ltr" data-path-to-node="13,1,0"><strong>Typ síťoviny:</strong> jemná, černá</li>
+ 	<li id="p-rc_71df4ad93068f068-107" dir="ltr" data-path-to-node="13,2,0"><span data-path-to-node="13,2,0,0"><strong>Výrobce:</strong> JBL (Německo)</span></li>
+</ul>]]></DESCRIPTION>
+    <URL><![CDATA[https://plnatlamka.cz/obchod/prislusenstvi/akvarijni-sitky/jbl-sitka-na-ryby-25-cm-jemna/]]></URL>
+    <PRICE_VAT>108</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <EAN>4014162610461</EAN>
+    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/11/JBL-sitka-na-ryby-25-cm-jemna-cerna-akvarijni-sitka.jpeg]]></IMGURL>
+    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvaristické potřeby]]></CATEGORYTEXT>
+    <PARAM>
+      <PARAM_NAME><![CDATA[sirka-ramu]]></PARAM_NAME>
+      <VAL><![CDATA[25 cm]]></VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME><![CDATA[hrubost-sitoviny]]></PARAM_NAME>
+      <VAL><![CDATA[Jemná]]></VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME><![CDATA[barva-sitoviny]]></PARAM_NAME>
+      <VAL><![CDATA[Černá]]></VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME><![CDATA[vhodne-pro]]></PARAM_NAME>
+      <VAL><![CDATA[Větší akvarijní ryby | Krevety | Sběr nečistot a rostlin]]></VAL>
+    </PARAM>
+    <PARAM>
+      <PARAM_NAME><![CDATA[zeme-puvodu]]></PARAM_NAME>
+      <VAL><![CDATA[Německo]]></VAL>
+    </PARAM>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>67</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+      <DELIVERY_PRICE>65</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>90</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
+      <DELIVERY_PRICE>79</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>78</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
+      <DELIVERY_PRICE>109</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
+      <DELIVERY_PRICE>119</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <MANUFACTURER><![CDATA[JBL]]></MANUFACTURER>
+  </SHOPITEM>
+  <SHOPITEM>
     <ITEM_ID>1997</ITEM_ID>
     <PRODUCTNAME><![CDATA[JBL Čistič stěn akvárií Blanki Set]]></PRODUCTNAME>
     <PRODUCT><![CDATA[JBL Čistič stěn akvárií Blanki Set]]></PRODUCT>
@@ -1276,90 +1360,6 @@
     <PARAM>
       <PARAM_NAME><![CDATA[bezpecne-pro-krevety]]></PARAM_NAME>
       <VAL><![CDATA[Ano]]></VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME><![CDATA[zeme-puvodu]]></PARAM_NAME>
-      <VAL><![CDATA[Německo]]></VAL>
-    </PARAM>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>67</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-      <DELIVERY_PRICE>65</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>90</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
-      <DELIVERY_PRICE>79</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>78</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
-      <DELIVERY_PRICE>109</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
-      <DELIVERY_PRICE>119</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <MANUFACTURER><![CDATA[JBL]]></MANUFACTURER>
-  </SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>1996</ITEM_ID>
-    <PRODUCTNAME><![CDATA[JBL Síťka na ryby 25 cm jemná]]></PRODUCTNAME>
-    <PRODUCT><![CDATA[JBL Síťka na ryby 25 cm jemná]]></PRODUCT>
-    <DESCRIPTION><![CDATA[<p id="p-rc_71df4ad93068f068-104" dir="ltr" data-path-to-node="8"><span class="" data-path-to-node="8,0">Při přelovování akvarijních živočichů je klíčové minimalizovat stres a předejít mechanickému poškození ploutví. <strong>JBL Síťka na ryby 25 cm jemná</strong> kombinuje prostorný rám o šířce 25 cm</span><span data-path-to-node="8,2"> se speciální měkkou síťovinou, která je šetrná i k citlivým druhům ryb s dlouhými ploutvemi nebo pancéřníčkům s jemnými vousky.</span></p>
-<p dir="ltr" data-path-to-node="9"><strong>Hlavní výhody síťky JBL:</strong></p>
-
-<ul>
- 	<li dir="ltr" data-path-to-node="10,0,0"><strong>Extra jemná černá síťovina:</strong> Tmavá barva snižuje stres ryb při odchytu (ryby síťku ve vodě hůře vnímají) a jemná struktura tkaniny brání zachycení ploutví či prsních trnů.</li>
- 	<li id="p-rc_71df4ad93068f068-105" dir="ltr" data-path-to-node="10,1,0"><span data-path-to-node="10,1,0,0"><strong>Velký záběr 25 cm:</strong> Prostorná plocha síťky usnadňuje odchyt rychlých i větších ryb ve středních a velkých akváriích</span><span data-path-to-node="10,1,0,2">.</span></li>
- 	<li dir="ltr" data-path-to-node="10,2,0"><strong>Pevná konstrukce a dlouhá rukojeť:</strong> Zesílený drátěný rám se neprohýbá ani pod odporem vody a dostatečně dlouhá rukojeť s očkem na zavěšení zajistí pohodlnou manipulaci až ke dnu.</li>
- 	<li dir="ltr" data-path-to-node="10,3,0"><strong>Univerzální využití:</strong> Kromě odchytu ryb a krevet se skvěle hodí také k sběru plovoucích rostlin, zbytků krmiva nebo odstřižených listů při údržbě.</li>
-</ul>
-<p dir="ltr" data-path-to-node="11"><strong>Tip pro snadnější odchyt:</strong> Rychlé ryby se snáze loví pomocí dvou sítěk najednou – větší síťku <b data-path-to-node="11" data-index-in-node="93">JBL 25 cm</b> umístěte klidně do rohu akvária a druhou menší síťkou do ní rybu opatrně navedete.</p>
-<p dir="ltr" data-path-to-node="12"><strong>Parametry balení:</strong></p>
-
-<ul>
- 	<li id="p-rc_71df4ad93068f068-106" dir="ltr" data-path-to-node="13,0,0"><span data-path-to-node="13,0,0,0"><strong>Šířka síťky:</strong> 25 cm</span></li>
- 	<li dir="ltr" data-path-to-node="13,1,0"><strong>Typ síťoviny:</strong> jemná, černá</li>
- 	<li id="p-rc_71df4ad93068f068-107" dir="ltr" data-path-to-node="13,2,0"><span data-path-to-node="13,2,0,0"><strong>Výrobce:</strong> JBL (Německo)</span></li>
-</ul>]]></DESCRIPTION>
-    <URL><![CDATA[https://plnatlamka.cz/obchod/prislusenstvi/akvarijni-sitky/jbl-sitka-na-ryby-25-cm-jemna/]]></URL>
-    <PRICE_VAT>108</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <EAN>4014162610461</EAN>
-    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/11/JBL-sitka-na-ryby-25-cm-jemna-cerna-akvarijni-sitka.jpeg]]></IMGURL>
-    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvaristické potřeby]]></CATEGORYTEXT>
-    <PARAM>
-      <PARAM_NAME><![CDATA[sirka-ramu]]></PARAM_NAME>
-      <VAL><![CDATA[25 cm]]></VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME><![CDATA[hrubost-sitoviny]]></PARAM_NAME>
-      <VAL><![CDATA[Jemná]]></VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME><![CDATA[barva-sitoviny]]></PARAM_NAME>
-      <VAL><![CDATA[Černá]]></VAL>
-    </PARAM>
-    <PARAM>
-      <PARAM_NAME><![CDATA[vhodne-pro]]></PARAM_NAME>
-      <VAL><![CDATA[Větší akvarijní ryby | Krevety | Sběr nečistot a rostlin]]></VAL>
     </PARAM>
     <PARAM>
       <PARAM_NAME><![CDATA[zeme-puvodu]]></PARAM_NAME>
@@ -2290,6 +2290,79 @@
     <MANUFACTURER><![CDATA[JBL]]></MANUFACTURER>
   </SHOPITEM>
   <SHOPITEM>
+    <ITEM_ID>1061</ITEM_ID>
+    <PRODUCTNAME><![CDATA[JBL Akvarijní teploměr Float]]></PRODUCTNAME>
+    <PRODUCT><![CDATA[JBL Akvarijní teploměr Float]]></PRODUCT>
+    <DESCRIPTION><![CDATA[<p data-path-to-node="4"><b data-path-to-node="4" data-index-in-node="0">JBL Akvarijní teploměr Float</b> je klasický skleněný teploměr určený k přesnému a spolehlivému sledování teploty vody ve sladkovodních i mořských akváriích.</p>
+
+<h3 data-path-to-node="5">Hlavní vlastnosti a výhody</h3>
+<ul data-path-to-node="6">
+ 	<li>
+<p data-path-to-node="6,0,0"><b data-path-to-node="6,0,0" data-index-in-node="0">Unikátní plovoucí konstrukce:</b> Pokud teploměr neupevníte přísavkou (nebo se uvolní), díky svému vyvážení volně plave ve svislé poloze na hladině a nepotopí se na dno.</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,1,0"><b data-path-to-node="6,1,0" data-index-in-node="0">Snadná instalace:</b> Součástí balení je kvalitní přísavka odolná vůči kyselinám a zásadám, díky které teploměr snadno upevníte na vnitřní stranu skla.</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,2,0"><b data-path-to-node="6,2,0" data-index-in-node="0">Přehledná stupnice:</b> Obsahuje jasně vyznačené optimální teplotní rozmezí, což vám umožní zkontrolovat stav akvária jediným pohledem.</p>
+</li>
+ 	<li>
+<p data-path-to-node="6,3,0"><b data-path-to-node="6,3,0" data-index-in-node="0">Přesné měření pro zdravé ryby:</b> Sledování správné teploty je základním předpokladem pro zdraví ryb, rostlin i užitečných bakterií v akváriu.</p>
+</li>
+</ul>
+<h3 data-path-to-node="7">Obsah balení</h3>
+<ul data-path-to-node="8">
+ 	<li>
+<p data-path-to-node="8,0,0">1× skleněný akvarijní teploměr JBL Float</p>
+</li>
+ 	<li>
+<p data-path-to-node="8,1,0">1× odolná přísavka</p>
+</li>
+</ul>]]></DESCRIPTION>
+    <URL><![CDATA[https://plnatlamka.cz/obchod/prislusenstvi/teplomery/jbl-akvarijni-teplomer-float/]]></URL>
+    <PRICE_VAT>53</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <EAN>4014162614056</EAN>
+    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/ProductDetailZoom-7.jpg]]></IMGURL>
+    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvaristické potřeby]]></CATEGORYTEXT>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>67</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+      <DELIVERY_PRICE>65</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>90</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
+      <DELIVERY_PRICE>79</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>78</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
+      <DELIVERY_PRICE>109</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
+      <DELIVERY_PRICE>119</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <MANUFACTURER><![CDATA[JBL]]></MANUFACTURER>
+  </SHOPITEM>
+  <SHOPITEM>
     <ITEM_ID>1063</ITEM_ID>
     <PRODUCTNAME><![CDATA[JBL Lepidlo na tapety FIXOL 50ml]]></PRODUCTNAME>
     <PRODUCT><![CDATA[JBL Lepidlo na tapety FIXOL 50ml]]></PRODUCT>
@@ -2621,79 +2694,6 @@
     <EAN>4014162056900</EAN>
     <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/ProductDetailZoom-6.jpg]]></IMGURL>
     <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Péče a údržba akvária | Úprava akvarijní vody a testy]]></CATEGORYTEXT>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>67</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-      <DELIVERY_PRICE>65</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>90</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
-      <DELIVERY_PRICE>79</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>78</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
-      <DELIVERY_PRICE>109</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
-      <DELIVERY_PRICE>119</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <MANUFACTURER><![CDATA[JBL]]></MANUFACTURER>
-  </SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>1061</ITEM_ID>
-    <PRODUCTNAME><![CDATA[JBL Akvarijní teploměr Float]]></PRODUCTNAME>
-    <PRODUCT><![CDATA[JBL Akvarijní teploměr Float]]></PRODUCT>
-    <DESCRIPTION><![CDATA[<p data-path-to-node="4"><b data-path-to-node="4" data-index-in-node="0">JBL Akvarijní teploměr Float</b> je klasický skleněný teploměr určený k přesnému a spolehlivému sledování teploty vody ve sladkovodních i mořských akváriích.</p>
-
-<h3 data-path-to-node="5">Hlavní vlastnosti a výhody</h3>
-<ul data-path-to-node="6">
- 	<li>
-<p data-path-to-node="6,0,0"><b data-path-to-node="6,0,0" data-index-in-node="0">Unikátní plovoucí konstrukce:</b> Pokud teploměr neupevníte přísavkou (nebo se uvolní), díky svému vyvážení volně plave ve svislé poloze na hladině a nepotopí se na dno.</p>
-</li>
- 	<li>
-<p data-path-to-node="6,1,0"><b data-path-to-node="6,1,0" data-index-in-node="0">Snadná instalace:</b> Součástí balení je kvalitní přísavka odolná vůči kyselinám a zásadám, díky které teploměr snadno upevníte na vnitřní stranu skla.</p>
-</li>
- 	<li>
-<p data-path-to-node="6,2,0"><b data-path-to-node="6,2,0" data-index-in-node="0">Přehledná stupnice:</b> Obsahuje jasně vyznačené optimální teplotní rozmezí, což vám umožní zkontrolovat stav akvária jediným pohledem.</p>
-</li>
- 	<li>
-<p data-path-to-node="6,3,0"><b data-path-to-node="6,3,0" data-index-in-node="0">Přesné měření pro zdravé ryby:</b> Sledování správné teploty je základním předpokladem pro zdraví ryb, rostlin i užitečných bakterií v akváriu.</p>
-</li>
-</ul>
-<h3 data-path-to-node="7">Obsah balení</h3>
-<ul data-path-to-node="8">
- 	<li>
-<p data-path-to-node="8,0,0">1× skleněný akvarijní teploměr JBL Float</p>
-</li>
- 	<li>
-<p data-path-to-node="8,1,0">1× odolná přísavka</p>
-</li>
-</ul>]]></DESCRIPTION>
-    <URL><![CDATA[https://plnatlamka.cz/obchod/prislusenstvi/teplomery/jbl-akvarijni-teplomer-float/]]></URL>
-    <PRICE_VAT>53</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <EAN>4014162614056</EAN>
-    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/ProductDetailZoom-7.jpg]]></IMGURL>
-    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Doplňky do akvárií | Akvaristické potřeby]]></CATEGORYTEXT>
     <DELIVERY>
       <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
       <DELIVERY_PRICE>67</DELIVERY_PRICE>
@@ -3587,6 +3587,108 @@ Dodržujte doporučené dávkování. S přípravkem zacházejte obezřetně, v
     <MANUFACTURER><![CDATA[ESHA]]></MANUFACTURER>
   </SHOPITEM>
   <SHOPITEM>
+    <ITEM_ID>1102</ITEM_ID>
+    <PRODUCTNAME><![CDATA[eSHa HEXAMITA 20 ml]]></PRODUCTNAME>
+    <PRODUCT><![CDATA[eSHa HEXAMITA 20 ml]]></PRODUCT>
+    <DESCRIPTION><![CDATA[<strong>eSHa Přípravek HEXAMITA 20 ml na 800 l akvarijní vody</strong>
+
+<strong>Schvalovací číslo: 353-22/C</strong>
+
+eSHa HEXAMITA představuje veterinární přípravek, kterého si chovatelé terčovců a cichlid obzvláště cení. Největší problém, se kterým se setkávají pěstitelé cichlid, terčovců, skalárů a tlamovců, jsou jejich často se vyskytující nemoci. Tím, že ryby nežijí v optimální vodě, snižuje se jejich odolnost a stanou se tak snadno obětí nejrůznějších parazitů jako je Octomitus, Hexamita atd. Ti způsobují onemocnění triviálně nazývané “děrovitost”. Přípravek eSHa HEXAMITA pozměňuje vodu akvária v příznivém smyslu pro ryby a má na ně velmi pozitivní vliv.
+
+<strong>1 ml obsahuje: </strong><a name="_Hlk113529350"></a>ethakridin laktát 6,7 mg, Cu2+ 2,8 mg, akriflavin chlorid 2 mg, methylrosanilin chlorid 6,3 µg.
+
+<strong>Návod k použití</strong>
+
+K dávkování po kapkách obraťte lahvičku a stlačujte průhlednou pipetu (20 kapek = 1ml).
+
+První den se dávkuje 25 kapek na 100 litrů vody. Druhý a třetí den 12 kapek na 100 litrů vody. Přípravek musíte použít přímo ve svém akváriu, a nikoliv v separátní nádrži, protože jinak by se symptomy po odeznění mohly opět vrátit. Pokračujte ve filtraci přes filtrační vatu (vyřaďte umělé pryskyřice, iontoměniče a ultrafialové záření).
+
+<strong><span lang="PL">Kdy je vhodné přípravek použít</span></strong>
+
+<span lang="PL">Malá nebo žádná chuť ke krmení, těžkopádné reakce a “vločkovitá kůže” jsou příznaky napadení ryby hexamitou. Jakmile se některá rybka odděluje nebo je ostatními rybkami odpuzována, je důvodné podezření na tuto infekci. Ve druhém stádiu nastupují přehnaná lekavost, tmavé zbarvení a kalné oči. V poslední fázi se objevuje rychle se rozmáhající rozpad kůže a kráterovité otvory na čele.</span>
+
+<span lang="PL">Zmírnit příznaky můžete pomocí přípravku eSHa HEXAMITA.</span>
+
+<span lang="PL">Přípravek eSHa HEXAMITA může být používán společně s přípravkem eSHa EXIT při standardním dávkování. Tím se dosáhne ještě rychlejšího zlepšení stavu ryb.</span>
+
+<strong>Vzájemné interakce s jinými přípravky</strong>
+
+• Můžete pokračovat ve filtrování přes neadsorbující média, jako jsou např. vata, písek, štěrk apod.
+
+• Filtr s adsorbujícími médii vždy vyřaďte (např. aktivní uhlí, jinak by mohlo docházet k reakcím).
+
+• Každý měsíc pravidelně vyměňujte 20-25 % vody v nádrži.
+
+• Jestliže během ošetření tímto přípravkem nebo potom vyměňujete vodu, počítejte s tím, že s vodou odstraňujete také část přípravku! Ztracené množství přípravku pak nahraďte odpovídajícím počtem kapek.
+
+• Obsah filtru je potřeba pravidelně čistit. Filtrujte ve dne v noci! Jestliže vypnete filtr, postarejte se o dodávku kyslíku (např. vzduchováním).
+
+• Umělé pryskyřice a ultrafialové lampy během dávkování přípravku vyřaďte z provozu, neboť mohou za určitých okolností ovlivňovat účinek použitého přípravku.
+
+• Různé přípravky společně používejte pouze když to výrobce doporučuje.
+
+<span lang="NL">• Oxidační činidla (peroxid vodíku, halogeny), kondicionery vody, umělé pryskyřice a ultra- fialové světlo ovlivňují působení mnoha léků v důsledku oxidace, absorpce nebo redukce. Často stačí vyměnit ošetřenou vodu (30-50 %) za obvykle používanou čistou.</span>
+
+<span lang="NL">• Při komplikacích, ať již jakéhokoliv druhu, ihned vyměňte část vody a kontaktujte svůj odborný obchod.</span>
+
+<span lang="NL"><strong>Doporučení:</strong></span>
+
+<span lang="NL">Pro eliminaci nepříznivých faktorů se doporučuje použít přípravek eSHa OPTIMA (kombinace stopových prvků, minerálních látek, atd.). Tím se posílí přirozená odolnost ryb, imunita a urychlí jejich zotavování.</span>
+
+<strong>UPOZORNĚNÍ</strong>
+
+Uchovávejte mimo dohled a dosah dětí. Veterinární přípravek. Pouze pro zvířata.
+
+Lahvičku s přípravkem ukládejte do původního balení, včetně letáčku.
+
+Určeno pouze pro okrasné rybky. Přípravek se nesmí používat k ošetření ryb, včetně jiker a plůdku, určených k produkci potravin.
+
+Dodržujte doporučené dávkování. S přípravkem zacházejte obezřetně, vyvarujte se kontaktu s očima nebo kůží. Nepoužívejte po exspiraci.]]></DESCRIPTION>
+    <URL><![CDATA[https://plnatlamka.cz/obchod/pece-o-vodu/leciva-pro-ryby/esha-hexamita-20-ml/]]></URL>
+    <PRICE_VAT>299</PRICE_VAT>
+    <DELIVERY_DATE>0</DELIVERY_DATE>
+    <EAN>8712592420044</EAN>
+    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/ProductDetail-2.jpg]]></IMGURL>
+    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Péče a údržba akvária | Úprava akvarijní vody a testy]]></CATEGORYTEXT>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>67</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
+      <DELIVERY_PRICE>65</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>90</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
+      <DELIVERY_PRICE>79</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
+      <DELIVERY_PRICE>78</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
+      <DELIVERY_PRICE>109</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <DELIVERY>
+      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
+      <DELIVERY_PRICE>119</DELIVERY_PRICE>
+      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
+    </DELIVERY>
+    <MANUFACTURER><![CDATA[ESHA]]></MANUFACTURER>
+  </SHOPITEM>
+  <SHOPITEM>
     <ITEM_ID>1104</ITEM_ID>
     <PRODUCTNAME><![CDATA[HOBBY Příslušenství Nůžky, přímé, 240 mm]]></PRODUCTNAME>
     <PRODUCT><![CDATA[HOBBY Příslušenství Nůžky, přímé, 240 mm]]></PRODUCT>
@@ -3828,108 +3930,6 @@ PPI 30 - pro akvaristiku
       <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
     </DELIVERY>
     <MANUFACTURER><![CDATA[JBL]]></MANUFACTURER>
-  </SHOPITEM>
-  <SHOPITEM>
-    <ITEM_ID>1102</ITEM_ID>
-    <PRODUCTNAME><![CDATA[eSHa HEXAMITA 20 ml]]></PRODUCTNAME>
-    <PRODUCT><![CDATA[eSHa HEXAMITA 20 ml]]></PRODUCT>
-    <DESCRIPTION><![CDATA[<strong>eSHa Přípravek HEXAMITA 20 ml na 800 l akvarijní vody</strong>
-
-<strong>Schvalovací číslo: 353-22/C</strong>
-
-eSHa HEXAMITA představuje veterinární přípravek, kterého si chovatelé terčovců a cichlid obzvláště cení. Největší problém, se kterým se setkávají pěstitelé cichlid, terčovců, skalárů a tlamovců, jsou jejich často se vyskytující nemoci. Tím, že ryby nežijí v optimální vodě, snižuje se jejich odolnost a stanou se tak snadno obětí nejrůznějších parazitů jako je Octomitus, Hexamita atd. Ti způsobují onemocnění triviálně nazývané “děrovitost”. Přípravek eSHa HEXAMITA pozměňuje vodu akvária v příznivém smyslu pro ryby a má na ně velmi pozitivní vliv.
-
-<strong>1 ml obsahuje: </strong><a name="_Hlk113529350"></a>ethakridin laktát 6,7 mg, Cu2+ 2,8 mg, akriflavin chlorid 2 mg, methylrosanilin chlorid 6,3 µg.
-
-<strong>Návod k použití</strong>
-
-K dávkování po kapkách obraťte lahvičku a stlačujte průhlednou pipetu (20 kapek = 1ml).
-
-První den se dávkuje 25 kapek na 100 litrů vody. Druhý a třetí den 12 kapek na 100 litrů vody. Přípravek musíte použít přímo ve svém akváriu, a nikoliv v separátní nádrži, protože jinak by se symptomy po odeznění mohly opět vrátit. Pokračujte ve filtraci přes filtrační vatu (vyřaďte umělé pryskyřice, iontoměniče a ultrafialové záření).
-
-<strong><span lang="PL">Kdy je vhodné přípravek použít</span></strong>
-
-<span lang="PL">Malá nebo žádná chuť ke krmení, těžkopádné reakce a “vločkovitá kůže” jsou příznaky napadení ryby hexamitou. Jakmile se některá rybka odděluje nebo je ostatními rybkami odpuzována, je důvodné podezření na tuto infekci. Ve druhém stádiu nastupují přehnaná lekavost, tmavé zbarvení a kalné oči. V poslední fázi se objevuje rychle se rozmáhající rozpad kůže a kráterovité otvory na čele.</span>
-
-<span lang="PL">Zmírnit příznaky můžete pomocí přípravku eSHa HEXAMITA.</span>
-
-<span lang="PL">Přípravek eSHa HEXAMITA může být používán společně s přípravkem eSHa EXIT při standardním dávkování. Tím se dosáhne ještě rychlejšího zlepšení stavu ryb.</span>
-
-<strong>Vzájemné interakce s jinými přípravky</strong>
-
-• Můžete pokračovat ve filtrování přes neadsorbující média, jako jsou např. vata, písek, štěrk apod.
-
-• Filtr s adsorbujícími médii vždy vyřaďte (např. aktivní uhlí, jinak by mohlo docházet k reakcím).
-
-• Každý měsíc pravidelně vyměňujte 20-25 % vody v nádrži.
-
-• Jestliže během ošetření tímto přípravkem nebo potom vyměňujete vodu, počítejte s tím, že s vodou odstraňujete také část přípravku! Ztracené množství přípravku pak nahraďte odpovídajícím počtem kapek.
-
-• Obsah filtru je potřeba pravidelně čistit. Filtrujte ve dne v noci! Jestliže vypnete filtr, postarejte se o dodávku kyslíku (např. vzduchováním).
-
-• Umělé pryskyřice a ultrafialové lampy během dávkování přípravku vyřaďte z provozu, neboť mohou za určitých okolností ovlivňovat účinek použitého přípravku.
-
-• Různé přípravky společně používejte pouze když to výrobce doporučuje.
-
-<span lang="NL">• Oxidační činidla (peroxid vodíku, halogeny), kondicionery vody, umělé pryskyřice a ultra- fialové světlo ovlivňují působení mnoha léků v důsledku oxidace, absorpce nebo redukce. Často stačí vyměnit ošetřenou vodu (30-50 %) za obvykle používanou čistou.</span>
-
-<span lang="NL">• Při komplikacích, ať již jakéhokoliv druhu, ihned vyměňte část vody a kontaktujte svůj odborný obchod.</span>
-
-<span lang="NL"><strong>Doporučení:</strong></span>
-
-<span lang="NL">Pro eliminaci nepříznivých faktorů se doporučuje použít přípravek eSHa OPTIMA (kombinace stopových prvků, minerálních látek, atd.). Tím se posílí přirozená odolnost ryb, imunita a urychlí jejich zotavování.</span>
-
-<strong>UPOZORNĚNÍ</strong>
-
-Uchovávejte mimo dohled a dosah dětí. Veterinární přípravek. Pouze pro zvířata.
-
-Lahvičku s přípravkem ukládejte do původního balení, včetně letáčku.
-
-Určeno pouze pro okrasné rybky. Přípravek se nesmí používat k ošetření ryb, včetně jiker a plůdku, určených k produkci potravin.
-
-Dodržujte doporučené dávkování. S přípravkem zacházejte obezřetně, vyvarujte se kontaktu s očima nebo kůží. Nepoužívejte po exspiraci.]]></DESCRIPTION>
-    <URL><![CDATA[https://plnatlamka.cz/obchod/pece-o-vodu/leciva-pro-ryby/esha-hexamita-20-ml/]]></URL>
-    <PRICE_VAT>299</PRICE_VAT>
-    <DELIVERY_DATE>0</DELIVERY_DATE>
-    <EAN>8712592420044</EAN>
-    <IMGURL><![CDATA[https://plnatlamka.cz/wp-content/uploads/2026/07/ProductDetail-2.jpg]]></IMGURL>
-    <CATEGORYTEXT><![CDATA[Heureka.cz | Chovatelské potřeby | Akvaristika | Péče a údržba akvária | Úprava akvarijní vody a testy]]></CATEGORYTEXT>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>67</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>97</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>GLS_PARCELSHOP</DELIVERY_ID>
-      <DELIVERY_PRICE>65</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>95</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>Z_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>90</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>120</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>PPL_PARCELBOX</DELIVERY_ID>
-      <DELIVERY_PRICE>79</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>109</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_BOX</DELIVERY_ID>
-      <DELIVERY_PRICE>78</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>108</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>BALIKOVNA_DEPOTAPI</DELIVERY_ID>
-      <DELIVERY_PRICE>109</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>139</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <DELIVERY>
-      <DELIVERY_ID>WEDO_HOME</DELIVERY_ID>
-      <DELIVERY_PRICE>119</DELIVERY_PRICE>
-      <DELIVERY_PRICE_COD>149</DELIVERY_PRICE_COD>
-    </DELIVERY>
-    <MANUFACTURER><![CDATA[ESHA]]></MANUFACTURER>
   </SHOPITEM>
   <SHOPITEM>
     <ITEM_ID>861</ITEM_ID>
